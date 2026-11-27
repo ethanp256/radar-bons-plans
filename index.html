@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bons plans — agrégateur multi-sources</title>
+  <meta name="description" content="Les meilleurs bons plans du moment, agrégés depuis Dealabs, camelcamelcamel et mydealz. Mise à jour toutes les heures." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' };
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen antialiased">
+  <div class="max-w-6xl mx-auto px-4 py-8 sm:py-12">
+
+    <!-- En-tête -->
+    <header class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
+      <div>
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+          🔥 Bons plans <span class="text-orange-400">du moment</span>
+        </h1>
+        <p class="text-slate-400 mt-2 text-sm">
+          Agrégés depuis Dealabs, camelcamelcamel et mydealz · filtrés et notés automatiquement
+        </p>
+      </div>
+      <div class="flex items-center gap-3">
+        <p id="updated" class="text-xs text-slate-400">Chargement…</p>
+        <button id="refresh"
+          class="text-xs px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 transition">
+          ↻ Actualiser
+        </button>
+      </div>
+    </header>
+
+    <!-- Message d'erreur / vide -->
+    <div id="message" class="hidden mb-8 rounded-xl border border-slate-800 bg-slate-900/60 p-5 text-sm text-slate-300"></div>
+
+    <!-- Pépites hors Dealabs -->
+    <section id="external-section" class="hidden mb-12">
+      <div class="rounded-2xl border border-amber-500/30 bg-gradient-to-br from-amber-500/10 via-slate-900 to-slate-900 p-5 sm:p-6">
+        <h2 class="text-xl font-bold mb-1">💎 Pépites repérées hors Dealabs</h2>
+        <p class="text-xs text-slate-400 mb-5">Les meilleures baisses de prix et offres trouvées sur d'autres sources</p>
+        <div id="external" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
+
+    <!-- Catégories -->
+    <main id="categories" class="space-y-10"></main>
+
+    <footer class="mt-16 pt-6 border-t border-slate-800 text-xs text-slate-500 flex flex-col sm:flex-row gap-2 sm:justify-between">
+      <span>Mise à jour automatique toutes les heures via GitHub Actions.</span>
+      <span>Les prix peuvent évoluer : vérifie toujours l'offre sur le site marchand.</span>
+    </footer>
+  </div>
+
+  <script>
+    const DATA_URL = './public/deals.json';
+
+    const $ = (sel) => document.querySelector(sel);
+
+    // Création d'éléments sans innerHTML pour les données externes (pas d'injection HTML).
+    function el(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined && text !== null) node.textContent = text;
+      return node;
+    }
+
+    function safeUrl(url) {
+      try {
+        const u = new URL(url);
+        return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : '#';
+      } catch { return '#'; }
+    }
+
+    function timeAgo(date) {
+      const diff = Math.round((Date.now() - date.getTime()) / 60000);
+      if (diff < 1) return "à l'instant";
+      if (diff < 60) return `il y a ${diff} min`;
+      const h = Math.floor(diff / 60);
+      if (h < 24) return `il y a ${h} h`;
+      return `il y a ${Math.floor(h / 24)} j`;
+    }
+
+    const SOURCE_STYLES = {
+      'Dealabs': 'bg-orange-500/15 text-orange-300 border-orange-500/30',
+      'camelcamelcamel': 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30',
+      'mydealz': 'bg-sky-500/15 text-sky-300 border-sky-500/30',
+    };
+
+    function card(deal, highlight = false) {
+      const a = el('a',
+        'group flex flex-col justify-between gap-3 rounded-xl border p-4 transition ' +
+        (highlight
+          ? 'border-amber-500/20 bg-slate-900/80 hover:border-amber-400/60'
+          : 'border-slate-800 bg-slate-900 hover:border-slate-600 hover:bg-slate-900/70'));
+      a.href = safeUrl(deal.link);
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+
+      const title = el('h3', 'font-medium leading-snug text-slate-100 group-hover:text-white line-clamp-3', deal.title);
+      a.appendChild(title);
+
+      const bottom = el('div', 'flex flex-wrap items-center gap-2');
+
+      if (deal.price) {
+        bottom.appendChild(el('span', 'text-lg font-bold text-orange-400', deal.price));
+      }
+      if (deal.discount) {
+        bottom.appendChild(el('span', 'text-xs font-semibold px-2 py-0.5 rounded-md bg-red-500/20 text-red-300', `-${deal.discount}%`));
+      }
+
+      const spacer = el('span', 'flex-1');
+      bottom.appendChild(spacer);
+
+      const srcLabel = deal.merchant ? `${deal.source} · ${deal.merchant}` : deal.source;
+      const style = SOURCE_STYLES[deal.source] || 'bg-slate-700/40 text-slate-300 border-slate-600';
+      bottom.appendChild(el('span', `text-[11px] px-2 py-0.5 rounded-full border ${style}`, srcLabel));
+
+      bottom.appendChild(el('span', 'text-xs text-slate-400 group-hover:text-orange-300 transition', "Voir l'offre →"));
+
+      a.appendChild(bottom);
+      return a;
+    }
+
+    function renderExternal(list) {
+      const section = $('#external-section');
+      const grid = $('#external');
+      grid.replaceChildren();
+      if (!list || list.length === 0) { section.classList.add('hidden'); return; }
+      list.forEach((d) => grid.appendChild(card(d, true)));
+      section.classList.remove('hidden');
+    }
+
+    function renderCategories(categories) {
+      const main = $('#categories');
+      main.replaceChildren();
+      (categories || []).forEach((cat) => {
+        const section = el('section');
+        const h2 = el('h2', 'text-xl font-bold mb-4 flex items-center gap-2');
+        h2.append(el('span', '', cat.emoji || '🏷️'), el('span', '', cat.name));
+        section.appendChild(h2);
+
+        const deals = (cat.deals || []).slice(0, 4);
+        if (deals.length === 0) {
+          section.appendChild(el('p', 'text-sm text-slate-500 italic', 'Aucune offre retenue pour le moment.'));
+        } else {
+          const grid = el('div', 'grid gap-4 sm:grid-cols-2 lg:grid-cols-4');
+          deals.forEach((d) => grid.appendChild(card(d)));
+          section.appendChild(grid);
+        }
+        main.appendChild(section);
+      });
+    }
+
+    function renderUpdated(iso) {
+      const node = $('#updated');
+      if (!iso) { node.textContent = 'Pas encore de mise à jour'; return; }
+      const date = new Date(iso);
+      const formatted = date.toLocaleString('fr-FR', {
+        weekday: 'short', day: 'numeric', month: 'short',
+        hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris',
+      });
+      node.textContent = `Mis à jour ${formatted} (${timeAgo(date)})`;
+      node.title = iso;
+    }
+
+    function showMessage(text) {
+      const box = $('#message');
+      box.textContent = text;
+      box.classList.toggle('hidden', !text);
+    }
+
+    async function load() {
+      showMessage('');
+      try {
+        // Paramètre anti-cache pour toujours obtenir le dernier fichier.
+        const res = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+
+        renderUpdated(data.updated_at);
+        renderExternal(data.external);
+        renderCategories(data.categories);
+
+        const total = (data.external || []).length +
+          (data.categories || []).reduce((n, c) => n + (c.deals || []).length, 0);
+        if (total === 0) {
+          showMessage("Aucune offre pour l'instant. Lance le workflow « Mise à jour des bons plans » depuis l'onglet Actions de GitHub pour générer les premières données.");
+        }
+      } catch (err) {
+        $('#updated').textContent = 'Erreur de chargement';
+        showMessage(`Impossible de charger ${DATA_URL} (${err.message}). Si tu ouvres le fichier en local, lance plutôt un petit serveur : python -m http.server`);
+      }
+    }
+
+    $('#refresh').addEventListener('click', load);
+    load();
+  </script>
+</body>
+</html>
