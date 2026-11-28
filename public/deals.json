@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T05:53:26+00:00",
+  "updated_at": "2026-11-28T07:00:09+00:00",
   "external": [
     {
       "title": "HJC, Casque Moto Jet i31 UNI Semi Flat Black, L - down 7.82% (10,00€) to 117,90€ from 127,90€",
@@ -22,7 +22,17 @@
       "score": 13
     },
     {
-      "title": "118° - HBO MAX VPN Polen 50% Rabatt auf die ersten 12 Monate auf alle Abos",
+      "title": "149° - [Netto & Payback] Alnatura Bio-Olivenöl – eff. 3,61 € (= 39,73 % Rabatt) mit 44fach Coupon – Testsieger Stiftung Warentest",
+      "link": "https://www.mydealz.de/deals/netto-payback-alnatura-olivenol-nativ-extra-05l-eff-405-eur-mit-44fach-coupon-2884449",
+      "price": "4,49€",
+      "discount": 73,
+      "merchant": "Netto Marken-Discount",
+      "source": "mydealz",
+      "published": "2026-11-28T06:14:03+00:00",
+      "score": 12
+    },
+    {
+      "title": "126° - HBO MAX VPN Polen 50% Rabatt auf die ersten 12 Monate auf alle Abos",
       "link": "https://www.mydealz.de/deals/hbo-max-vpn-polen-50-rabatt-auf-die-ersten-12-monate-auf-alle-abos-2884314",
       "price": "5,59€",
       "discount": 50,
@@ -50,16 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-11-27T14:20:35+00:00",
       "score": 12
-    },
-    {
-      "title": "Samsung Watch Band - down 5.86% (1,85€) to 29,72€ from 31,57€",
-      "link": "https://fr.camelcamelcamel.com/product/B09B161DRQ",
-      "price": "1,85€",
-      "discount": 86,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-27T10:16:06+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,17 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "153° - Micro-Casque sans fil Steelseries Arctis Nova 7P Gen 2 Blanc -PS5, Switch, PC - jusqu'à 50 heures",
-          "link": "https://www.dealabs.com/bons-plans/casque-gamer-steelseries-arctis-nova-7p-gen-2-blanc-sans-fil-ps5-switch-pc-jusqua-50-heures-3471654",
-          "price": "89,99€",
-          "discount": null,
-          "merchant": "Boulanger",
-          "source": "Dealabs",
-          "published": "2026-11-27T23:33:49+00:00",
-          "score": 15
-        },
-        {
-          "title": "104° - Jeu de société Dice Throne Marvel (via 9.96€ sur la carte) - Thionville (57)",
+          "title": "108° - Jeu de société Dice Throne Marvel (via 9.96€ sur la carte) - Thionville (57)",
           "link": "https://www.dealabs.com/bons-plans/dice-throne-marvel-3472984",
           "price": "14,94€",
           "discount": 40,
@@ -99,7 +89,7 @@
           "score": 10
         },
         {
-          "title": "190° - Manette sans fil Sony DualSense Edge PS5 & PC",
+          "title": "204° - Manette sans fil Sony DualSense Edge PS5 & PC",
           "link": "https://www.dealabs.com/bons-plans/manette-sans-fil-sony-dualsense-edge-ps5-pc-3473150",
           "price": "168,84€",
           "discount": null,
@@ -107,6 +97,16 @@
           "source": "Dealabs",
           "published": "2026-11-27T23:57:53+00:00",
           "score": 10
+        },
+        {
+          "title": "123° - TV 55\" Philips 55OLED801 - OLED, Ambilight, 2026",
+          "link": "https://www.dealabs.com/bons-plans/tv-55-philips-55oled801-oled-ambilight-2026-3473009",
+          "price": "808,48€",
+          "discount": null,
+          "merchant": "Easylounge",
+          "source": "Dealabs",
+          "published": "2026-11-28T05:32:07+00:00",
+          "score": 9
         }
       ]
     },
@@ -115,26 +115,6 @@
       "name": "High-Tech",
       "emoji": "💻",
       "deals": [
-        {
-          "title": "MSI Vector 18 HX AI – 18\" QHD+ – Ultra 9 275HX – RTX 5070 Ti 12 Go – RAM 32 Go DDR5 – SSD 2 To – Windows 11",
-          "link": "https://www.dealabs.com/bons-plans/msi-vector-18-hx-ai-18-qhd-ultra-9-275hx-rtx-5070-ti-12-go-ram-32-go-ddr5-ssd-2-to-windows-11-3473270",
-          "price": "2 299€",
-          "discount": null,
-          "merchant": "Bol",
-          "source": "Dealabs",
-          "published": "2026-11-28T02:57:35+00:00",
-          "score": 14
-        },
-        {
-          "title": "Abonnement 1 an Dashlane Family (10 comptes) avec le code BF60-FF",
-          "link": "https://www.dealabs.com/bons-plans/abonnement-1-an-dashlane-friends-family-gestionnaire-de-mots-de-passe-avec-le-code-bf60-ff-3473263",
-          "price": "34,79€",
-          "discount": 60,
-          "merchant": "Dashlane",
-          "source": "Dealabs",
-          "published": "2026-11-28T01:56:36+00:00",
-          "score": 12
-        },
         {
           "title": "PC de bureau Banger - Ryzen 5 5600, 16 Go Ram, 1 To, RTX 5060",
           "link": "https://www.dealabs.com/bons-plans/pc-banger-geforce-rtx-5060-3473251",
@@ -154,6 +134,26 @@
           "source": "Dealabs",
           "published": "2026-11-28T00:08:00+00:00",
           "score": 12
+        },
+        {
+          "title": "TV 65\" LG OLED AI 2026 OLED65B6E - OLED 4K, 164 cm",
+          "link": "https://www.dealabs.com/bons-plans/tv-65-lg-oled-ai-2026-oled65b6e-oled-4k-164-cm-3473259",
+          "price": "1 199€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-11-28T01:22:51+00:00",
+          "score": 11
+        },
+        {
+          "title": "TV 55\" LG OLED55C6 - OLED",
+          "link": "https://www.dealabs.com/bons-plans/tv-oled-lg55c6-3473212",
+          "price": "1 057€",
+          "discount": null,
+          "merchant": "Ubaldi",
+          "source": "Dealabs",
+          "published": "2026-11-27T23:34:09+00:00",
+          "score": 9
         }
       ]
     },
@@ -183,23 +183,23 @@
           "score": 12
         },
         {
-          "title": "Marsupilami : Le Secret du Sarcophage sur Nintendo Switch",
-          "link": "https://www.dealabs.com/bons-plans/marsupilami-le-secret-du-sarcophage-sur-nintendo-switch-3473183",
-          "price": "13,47€",
+          "title": "Console Nintendo Switch 2 Nouveau modèle 2026 à batterie remplaçable",
+          "link": "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-nouveau-modele-2026-a-batterie-remplacable-3473318",
+          "price": "429€",
           "discount": null,
-          "merchant": "E.Leclerc",
+          "merchant": null,
           "source": "Dealabs",
-          "published": "2026-11-27T23:00:56+00:00",
+          "published": "2026-11-28T06:39:35+00:00",
           "score": 11
         },
         {
-          "title": "The Elder Scrolls V: Skyrim Anniversary Edition + Fallout 4: Anniversary Edition Bundle sur NIntendo Switch 2 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/the-elder-scrolls-v-skyrim-anniversary-edition-fallout-4-anniversary-edition-bundle-3473142",
-          "price": "53,99€",
+          "title": "Manette pro 2 Nintendo pour Nintendo Switch 2",
+          "link": "https://www.dealabs.com/bons-plans/manette-pro-2-nintendo-pour-nintendo-switch-2-3473308",
+          "price": "69,89€",
           "discount": null,
-          "merchant": "Nintendo",
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-27T22:16:22+00:00",
+          "published": "2026-11-28T06:21:53+00:00",
           "score": 11
         }
       ]
@@ -209,6 +209,16 @@
       "name": "Maison",
       "emoji": "🏠",
       "deals": [
+        {
+          "title": "Humidificateur purificateur Dyson",
+          "link": "https://www.dealabs.com/bons-plans/humidificateur-purificateur-dyson-3473325",
+          "price": "599€",
+          "discount": 95,
+          "merchant": "Dyson",
+          "source": "Dealabs",
+          "published": "2026-11-28T06:57:17+00:00",
+          "score": 17
+        },
         {
           "title": "Friteuse sans huile Philips Airfryer Série 1000 NA120/00 - 4,2L",
           "link": "https://www.dealabs.com/bons-plans/friteuse-sans-huile-philips-airfryer-serie-1000-42l-3473237",
@@ -230,17 +240,7 @@
           "score": 12
         },
         {
-          "title": "Batterie de cuisine 15 Pièces Tefal G6 - Tous feux dont induction (Via 49,95€ en crédit fidélité)",
-          "link": "https://www.dealabs.com/bons-plans/batterie-de-cuisine-15-pieces-tefal-g6-tous-feux-dont-induction-via-4995eur-en-credit-fidelite-3472993",
-          "price": "49,95€",
-          "discount": 50,
-          "merchant": "Carrefour",
-          "source": "Dealabs",
-          "published": "2026-11-27T19:49:30+00:00",
-          "score": 12
-        },
-        {
-          "title": "PHILIPS machine à café grain 5500, 20 boissons chaudes & glacées, LatteGo (EP5544/50)",
+          "title": "Machine à Café Grain Philips 5500 - 20 boissons chaudes & glacées, LatteGo, EP5544/50",
           "link": "https://www.dealabs.com/bons-plans/philips-machine-a-cafe-grain-5500-20-boissons-chaudes-glacees-lattego-ep554450-3473277",
           "price": "516,60€",
           "discount": 40,
