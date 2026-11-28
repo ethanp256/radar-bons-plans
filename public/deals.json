@@ -1,25 +1,45 @@
 {
-  "updated_at": "2026-11-28T12:51:50+00:00",
+  "updated_at": "2026-11-28T13:58:19+00:00",
   "external": [
     {
-      "title": "141° - [CB/Labdoo] (eff. 2236,73€) HP HyperX Omen 35L GT16-1772ng Gaming PC | RTX 5070 Ti 16GB | Ryzen 7 9800X3D | 32GB 6000Mhz | 1TB SSD | Win 11",
-      "link": "https://www.mydealz.de/deals/cblabdoo-eff-223673eur-hp-hyperx-omen-35l-gt16-1772ng-gaming-pc-rtx-5070-ti-16gb-ryzen-7-9800x3d-32gb-6000mhz-1tb-ssd-win-11-2883891",
-      "price": "2.379,41€",
-      "discount": 15,
-      "merchant": "HP",
+      "title": "148° - (LOKAL) MEDIMAX Dresden & Leipzig: 20 % auf alles –Switch 2 für 400 € I GTA 6 für 63,99 € I iPhone 18 Pro für 1.159,20 € I Zelda für 51,99 €",
+      "link": "https://www.mydealz.de/deals/medimax-dresden-leipzig-20-auf-alles-switch-2-fur-400-eur-i-gta-6-fur-6399-eur-i-iphone-18-pro-fur-115920-eur-i-zelda-fur-5199-eur-2884800",
+      "price": "63,99€",
+      "discount": 20,
+      "merchant": "MEDIMAX",
       "source": "mydealz",
-      "published": "2026-11-28T12:25:02+00:00",
-      "score": 20
+      "published": "2026-11-28T13:40:30+00:00",
+      "score": 13
     },
     {
-      "title": "DynaVox CS-PA8 Mini amplificat... intégrée et Prise Casque Noir - down 8.40% (7,92€) to 86,41€ from 94,33€",
-      "link": "https://fr.camelcamelcamel.com/product/B084285PXS",
-      "price": "7,92€",
-      "discount": 40,
+      "title": "139° - Edeka Südwest: Lego 75456 StarWars Adventskalender 2026 u.a. mit 30% Rabatt lokal",
+      "link": "https://www.mydealz.de/deals/edeka-sudwest-lego-starwars-adventskalender-2026-ua-mit-30-rabatt-lokal-2884778",
+      "price": "13,99€",
+      "discount": 30,
+      "merchant": "EDEKA",
+      "source": "mydealz",
+      "published": "2026-11-28T13:35:39+00:00",
+      "score": 13
+    },
+    {
+      "title": "165° - Amazon Japan: 10% auf min. 2 von 54 digitalen Nintendo Switch Spielen/DLC - z.B. Legend of Zelda Ocarina of Time und Sports Resort",
+      "link": "https://www.mydealz.de/deals/amazon-japan-10-auf-nintendo-switch-sports-resort-beim-kauf-von-legend-of-zelda-ocarina-of-time-digital-oder-ander-kombi-2884733",
+      "price": "65€",
+      "discount": 10,
+      "merchant": "Amazon.co.jp",
+      "source": "mydealz",
+      "published": "2026-11-28T12:52:52+00:00",
+      "score": 13
+    },
+    {
+      "title": "Einhell Pompe eaux chargées GE-DP 7935 N-A LL 3-en-1 - down 29.50% (46,00€) to 109,95€ from 155,95€",
+      "link": "https://fr.camelcamelcamel.com/product/B0CQK95Y5B",
+      "price": "46,00€",
+      "discount": 50,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-11-27T04:10:20+00:00",
-      "score": 13
+      "published": "2026-11-28T13:44:42+00:00",
+      "score": 12
     },
     {
       "title": "Bosch 18V System scie circulai...d’aspiration, butée parallèle) - down 7.88% (6,50€) to 75,99€ from 82,49€",
@@ -40,26 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-11-27T14:20:35+00:00",
       "score": 12
-    },
-    {
-      "title": "Samsung Watch Band - down 5.86% (1,85€) to 29,72€ from 31,57€",
-      "link": "https://fr.camelcamelcamel.com/product/B09B161DRQ",
-      "price": "1,85€",
-      "discount": 86,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-27T10:16:06+00:00",
-      "score": 12
-    },
-    {
-      "title": "Hikvision Hik White Wall Mount...y 155x183.5x240mm (1473ZJ-155) - down 10.81% (6,01€) to 49,57€ from 55,58€",
-      "link": "https://fr.camelcamelcamel.com/product/B079WNYMDN",
-      "price": "6,01€",
-      "discount": 81,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-27T09:51:20+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,17 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "157° - [Adhérents] PC Portable 16\" IdeaPad Slim 5 16IMH10 - OLED WUXGA, Ultra 9 185H, RAM 32 Go, SSD NVMe 1 To, Intel Arc, Windows 11",
-          "link": "https://www.dealabs.com/bons-plans/adherents-pc-portable-16-ideapad-slim-5-16imh10-oled-wuxga-ultra-9-185h-ram-32-go-ssd-nvme-1-to-intel-arc-windows-11-3473493",
-          "price": "1 026,39€",
-          "discount": null,
-          "merchant": "Fnac",
-          "source": "Dealabs",
-          "published": "2026-11-28T11:29:41+00:00",
-          "score": 16
-        },
-        {
-          "title": "112° - PC Portable 14\" Apple Macbook Pro - Liquid Retina XDR, M6, CPU 12 coeurs, GPU 12 coeurs, 32 Go RAM, SSD 1 To, Noir sidéral",
+          "title": "139° - PC Portable 14\" Apple Macbook Pro - Liquid Retina XDR, M6, CPU 12 coeurs, GPU 12 coeurs, 32 Go RAM, SSD 1 To, Noir sidéral",
           "link": "https://www.dealabs.com/bons-plans/ordinateur-apple-macbook-pro-14-liquid-retina-xdr-m6-cpu-12-coeurs-gpu-12-coeurs-32-go-ram-ssd-1-to-noir-sideral-3471805",
           "price": "2 538€",
           "discount": null,
@@ -89,7 +79,27 @@
           "score": 12
         },
         {
-          "title": "118° - Laika: Aged Through Blood sur Nintendo Switch",
+          "title": "338° - Console Nintendo Switch 2 + jeu The Legend of Zelda (via 50 € de remise fidélité)",
+          "link": "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-jeu-the-legend-of-zelda-via-50-eur-de-remise-fidelite-3473607",
+          "price": "379€",
+          "discount": null,
+          "merchant": "Carrefour",
+          "source": "Dealabs",
+          "published": "2026-11-28T13:22:02+00:00",
+          "score": 11
+        },
+        {
+          "title": "194° - Légendes Pokémon : Z-A sur Nintendo Switch 2 Edition (Via 25,99€ sur la Carte fidélité)",
+          "link": "https://www.dealabs.com/bons-plans/legendes-pokemon-z-a-sur-nintendo-switch-2-edition-via-2599eur-sur-la-carte-fidelite-3473663",
+          "price": "26€",
+          "discount": null,
+          "merchant": "Auchan",
+          "source": "Dealabs",
+          "published": "2026-11-28T13:05:23+00:00",
+          "score": 11
+        },
+        {
+          "title": "134° - Laika: Aged Through Blood sur Nintendo Switch",
           "link": "https://www.dealabs.com/bons-plans/laika-aged-through-blood-3470520",
           "price": "3,99€",
           "discount": null,
@@ -97,16 +107,6 @@
           "source": "Dealabs",
           "published": "2026-11-28T12:15:38+00:00",
           "score": 11
-        },
-        {
-          "title": "163° - TV 77'' LG OLED 4K OLED77B6ELC - AI B6E (Via 320€ sur la carte)",
-          "link": "https://www.dealabs.com/bons-plans/tv-oled-4k-77-195-cm-oled77b6elc-ai-b6e-lg-3473621",
-          "price": "1 279,99€",
-          "discount": null,
-          "merchant": "Carrefour",
-          "source": "Dealabs",
-          "published": "2026-11-28T12:23:49+00:00",
-          "score": 9
         }
       ]
     },
@@ -116,14 +116,14 @@
       "emoji": "💻",
       "deals": [
         {
-          "title": "Écran de Projection 100\" Motorisé ALR - 85% PET Crystal Classic, Vidéoprojecteur UST, gain 0.85",
-          "link": "https://www.dealabs.com/bons-plans/ecran-de-projection-100-sol-motorise-alr-85-pet-crystal-classic-videoprojecteur-ust-gain-085-3473528",
-          "price": "899,10€",
-          "discount": 85,
-          "merchant": "NothingProjector",
+          "title": "Casque gamer Sony Pulse Elite V2 - sans fil, PS5, PC, jusqu'à 30 heures",
+          "link": "https://www.dealabs.com/bons-plans/casque-gamer-sony-pulse-elite-v2-sans-fil-ps5-pc-jusqua-30-heures-3473716",
+          "price": "109,99€",
+          "discount": null,
+          "merchant": "Boulanger",
           "source": "Dealabs",
-          "published": "2026-11-28T09:47:18+00:00",
-          "score": 14
+          "published": "2026-11-28T13:25:03+00:00",
+          "score": 15
         },
         {
           "title": "PC Portable 15.6\" Samsung Galaxy Book4 - Intel Core i5, 8 Go RAM, 256 Go SSD, AZERTY",
@@ -136,23 +136,23 @@
           "score": 13
         },
         {
-          "title": "Mini PC Retro X5 Acemagic - AMD Ryzen AI 9 365, 32 GB LPDDR5X + 1 TB SSD",
-          "link": "https://www.dealabs.com/bons-plans/mini-pc-retro-x5-acemagic-amd-ryzen-ai-9-365-32-gb-lpddr5x-1-tb-ssd-3473546",
-          "price": "899€",
+          "title": "PC Portable 15,6 \" Lenovo IdeaPad Slim 3 15AMN8 - FHD, Ryzen 3 30, RAM 16 Go, SSD 512 Go, AZERTY, Sans OS + Sac à dos",
+          "link": "https://www.dealabs.com/bons-plans/pc-portable-156-lenovo-ideapad-slim-3-15amn8-fhd-ryzen-3-30-ram-16-go-ssd-512-go-azerty-sans-os-sac-a-dos-3473735",
+          "price": "399,99€",
           "discount": null,
-          "merchant": "Acemagic",
+          "merchant": "Cdiscount",
           "source": "Dealabs",
-          "published": "2026-11-28T10:06:00+00:00",
-          "score": 13
+          "published": "2026-11-28T13:48:36+00:00",
+          "score": 12
         },
         {
-          "title": "Station électrique portable EcoFlow DELTA 3 Classic",
-          "link": "https://www.dealabs.com/bons-plans/station-electrique-portable-ecoflow-delta-3-classic-3473678",
-          "price": "474,05€",
-          "discount": 80,
-          "merchant": "Ecoflow",
+          "title": "Abonnement 1 an Dashlane Family (10 comptes)",
+          "link": "https://www.dealabs.com/bons-plans/abonnement-1-an-dashlane-family-10-comptes-avec-le-code-bf60-ff-3473717",
+          "price": "34,79€",
+          "discount": 60,
+          "merchant": "Dashlane",
           "source": "Dealabs",
-          "published": "2026-11-28T12:40:07+00:00",
+          "published": "2026-11-28T13:25:20+00:00",
           "score": 12
         }
       ]
@@ -162,6 +162,16 @@
       "name": "Gaming",
       "emoji": "🎮",
       "deals": [
+        {
+          "title": "Volant + Pédalier G923 - pour PS5, PS4 et PC",
+          "link": "https://www.dealabs.com/bons-plans/logitech-g-g923-volant-de-course-et-pedales-pour-playstation-pc-3473720",
+          "price": "214€",
+          "discount": 46,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-11-28T13:27:44+00:00",
+          "score": 19
+        },
         {
           "title": "Lego Horizons Adventures sur Nintendo Switch",
           "link": "https://www.dealabs.com/bons-plans/lego-horizons-adventures-nintendo-switch-3473393",
@@ -191,16 +201,6 @@
           "source": "Dealabs",
           "published": "2026-11-28T09:47:27+00:00",
           "score": 12
-        },
-        {
-          "title": "Jeu de société Cyberpunk 2077 – Extension Familles et Parias",
-          "link": "https://www.dealabs.com/bons-plans/jeu-de-societe-cyberpunk-2077-extension-familles-et-parias-vf-a-1838-eur-60-3473247",
-          "price": "18,38€",
-          "discount": 60,
-          "merchant": "Philibert Net",
-          "source": "Dealabs",
-          "published": "2026-11-28T00:44:28+00:00",
-          "score": 12
         }
       ]
     },
@@ -210,23 +210,13 @@
       "emoji": "🏠",
       "deals": [
         {
-          "title": "[Carte Leclerc] Machine à café Expresso broyeur Philips EP3329/70 - Noir mat, Série 3300, avec mousseur à lait",
-          "link": "https://www.dealabs.com/bons-plans/expresso-broyeur-philips-ep332970-machine-a-cafe-a-grain-noir-mat-serie-3300-avec-mousseur-a-lait-3473496",
-          "price": "237,59€",
-          "discount": 34,
+          "title": "40% en ticket Leclerc sur une sélection de couettes, oreillers et traversins",
+          "link": "https://www.dealabs.com/bons-plans/40-en-ticket-leclerc-sur-une-selection-de-couettes-oreillers-et-traversins-3473721",
+          "price": null,
+          "discount": 40,
           "merchant": "E.Leclerc",
           "source": "Dealabs",
-          "published": "2026-11-28T09:23:15+00:00",
-          "score": 8
-        },
-        {
-          "title": "Aspirateur Robot laveur Roborock Saros 20X (Vendeur tiers)",
-          "link": "https://www.dealabs.com/bons-plans/roborock-saros-20x-3473483",
-          "price": "701,10€",
-          "discount": 10,
-          "merchant": "La Redoute",
-          "source": "Dealabs",
-          "published": "2026-11-28T09:18:56+00:00",
+          "published": "2026-11-28T13:35:06+00:00",
           "score": 8
         },
         {
@@ -247,6 +237,16 @@
           "merchant": "La Redoute",
           "source": "Dealabs",
           "published": "2026-11-28T10:29:59+00:00",
+          "score": 7
+        },
+        {
+          "title": "Aspirateur laveur sans fil Dyson Clean+Wash Hygiene (Via 99,60€ en crédit fidélité) - Carrefour Lattes (34)",
+          "link": "https://www.dealabs.com/bons-plans/aspirateur-laveur-sans-fil-dyson-cleanwash-hygiene-via-9960eur-en-credit-fidelite-carrefour-lattes-34-3473527",
+          "price": "150,39€",
+          "discount": null,
+          "merchant": "Carrefour",
+          "source": "Dealabs",
+          "published": "2026-11-28T09:46:42+00:00",
           "score": 7
         }
       ]
