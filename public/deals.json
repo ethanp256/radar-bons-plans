@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-28T09:46:53+00:00",
+  "updated_at": "2026-11-28T10:47:04+00:00",
   "external": [
     {
-      "title": "HJC, Casque Moto Jet i31 UNI Semi Flat Black, L - down 7.82% (10,00€) to 117,90€ from 127,90€",
-      "link": "https://fr.camelcamelcamel.com/product/B0DM6KB5C2",
-      "price": "10,00€",
-      "discount": 82,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-27T03:22:39+00:00",
-      "score": 15
+      "title": "110° - Thalia LEGO Star Wars SMART Play kleiner Sammeldeal, z.B. Millennium Falke 75426 (-52% zur UVP) Bestpreise",
+      "link": "https://www.mydealz.de/deals/lego-star-wars-75426-smart-play-millennium-falke-52-zur-uvp-2884484",
+      "price": "47,99€",
+      "discount": 52,
+      "merchant": "Thalia",
+      "source": "mydealz",
+      "published": "2026-11-28T10:24:00+00:00",
+      "score": 17
     },
     {
       "title": "DynaVox CS-PA8 Mini amplificat... intégrée et Prise Casque Noir - down 8.40% (7,92€) to 86,41€ from 94,33€",
@@ -20,16 +20,6 @@
       "source": "camelcamelcamel",
       "published": "2026-11-27T04:10:20+00:00",
       "score": 13
-    },
-    {
-      "title": "100° - Apple MacBook Pro 14,2\" 2026, M5 Pro 15-Core CPU / 16-Core GPU, 24GB RAM, 2TB SSD, 120 Hz, Space Schwarz [Eff. 2438€, 8fach Payback]",
-      "link": "https://www.mydealz.de/deals/apple-macbook-pro-142-2026-m5-pro-15-core-cpu-16-core-gpu-24gb-ram-2tb-ssd-120-hz-space-schwarz-eff-2438eur-8fach-payback-2884485",
-      "price": "2.539,49€",
-      "discount": null,
-      "merchant": "Amazon",
-      "source": "mydealz",
-      "published": "2026-11-28T09:43:48+00:00",
-      "score": 12
     },
     {
       "title": "Bosch 18V System scie circulai...d’aspiration, butée parallèle) - down 7.88% (6,50€) to 75,99€ from 82,49€",
@@ -60,6 +50,16 @@
       "source": "camelcamelcamel",
       "published": "2026-11-27T10:16:06+00:00",
       "score": 12
+    },
+    {
+      "title": "STABILO Stylo scolaire ergonom...r d'écriture bleue (effaçable) - down 6.65% (1,59€) to 22,33€ from 23,92€",
+      "link": "https://fr.camelcamelcamel.com/product/B07MM2D2GQ",
+      "price": "1,59€",
+      "discount": 65,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-11-27T08:47:07+00:00",
+      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "112° - Granblue Fantasy : Relink - Endless Ragnarok Day One Edition sur PS5 (32.99€ Sur Switch 2)",
+          "title": "129° - Granblue Fantasy : Relink - Endless Ragnarok Day One Edition sur PS5 (32.99€ Sur Switch 2)",
           "link": "https://www.dealabs.com/bons-plans/granblue-fantasy-relink-endless-ragnarok-day-one-edition-3299eur-sur-switch-2-3470415",
           "price": "30,99€",
           "discount": null,
@@ -79,7 +79,17 @@
           "score": 12
         },
         {
-          "title": "101° - Rhythm Paradise Groove sur Nintendo Switch",
+          "title": "115° - Hogwarts Legacy : L'héritage de Poudlard sur Nintendo Switch 2",
+          "link": "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-switch-2-3473353",
+          "price": "21,44€",
+          "discount": null,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-11-28T10:16:28+00:00",
+          "score": 11
+        },
+        {
+          "title": "159° - Rhythm Paradise Groove sur Nintendo Switch",
           "link": "https://www.dealabs.com/bons-plans/rhythm-paradise-groove-nintendo-switch-3473306",
           "price": "29,49€",
           "discount": null,
@@ -89,24 +99,14 @@
           "score": 11
         },
         {
-          "title": "132° - SteamWorld Dig sur Nintendo Switch (SteamWorld Dig 2 à 1,99€ - Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/steamworld-dig-sur-nintendo-switch-steamworld-dig-2-a-199eur-dematerialise-3470412",
-          "price": "0,99€",
-          "discount": null,
-          "merchant": "Nintendo",
+          "title": "150° - [Unidays] Casque Bluetooth Sony WH-1000XM4C - Réduction de bruit active, Hi-Res Audio, LDAC, Bluetooth multipoint, autonomie 27 h",
+          "link": "https://www.dealabs.com/bons-plans/casque-bluetooth-sony-wh-1000xm4c-reduction-de-bruit-active-hi-res-audio-ldac-bluetooth-multipoint-autonomie-27-h-3472436",
+          "price": "152,99€",
+          "discount": 10,
+          "merchant": "Sony",
           "source": "Dealabs",
-          "published": "2026-11-28T08:37:27+00:00",
-          "score": 11
-        },
-        {
-          "title": "125° - Demon's Souls sur PS5",
-          "link": "https://www.dealabs.com/bons-plans/demons-souls-sur-ps5-3471497",
-          "price": "29,99€",
-          "discount": null,
-          "merchant": "JoyBuy",
-          "source": "Dealabs",
-          "published": "2026-11-28T08:15:30+00:00",
-          "score": 10
+          "published": "2026-11-28T10:03:28+00:00",
+          "score": 9
         }
       ]
     },
@@ -136,24 +136,24 @@
           "score": 17
         },
         {
-          "title": "Pack PC portable 14\" Zenbook A14 (UX3407) Snapdragon Copilot+ 32 Go LPDDR5X, 1 To SSD (sac a dos + souris offert + 30% via Igraal)",
-          "link": "https://www.dealabs.com/bons-plans/asus-ux3407-32g1t-sac-a-dossouris-offert-cashback-30-igraal-480eur-1120eur-en-total-3473415",
-          "price": "1 599,99€",
-          "discount": 30,
-          "merchant": "ASUS",
+          "title": "Écran de Projection 100\" Motorisé ALR - 85% PET Crystal Classic, Vidéoprojecteur UST, gain 0.85",
+          "link": "https://www.dealabs.com/bons-plans/ecran-de-projection-100-sol-motorise-alr-85-pet-crystal-classic-videoprojecteur-ust-gain-085-3473528",
+          "price": "899,10€",
+          "discount": 85,
+          "merchant": "NothingProjector",
           "source": "Dealabs",
-          "published": "2026-11-28T08:18:57+00:00",
-          "score": 16
+          "published": "2026-11-28T09:47:18+00:00",
+          "score": 14
         },
         {
-          "title": "Objectifs pour smartphone Reeflex Telephoto x2 (Via remise panier) - reeflexstore.com",
-          "link": "https://www.dealabs.com/bons-plans/reeflex-telephoto-x2-3473352",
-          "price": "104,30€",
-          "discount": 50,
-          "merchant": null,
+          "title": "Mini PC Retro X5 Acemagic - AMD Ryzen AI 9 365, 32 GB LPDDR5X + 1 TB SSD",
+          "link": "https://www.dealabs.com/bons-plans/mini-pc-retro-x5-acemagic-amd-ryzen-ai-9-365-32-gb-lpddr5x-1-tb-ssd-3473546",
+          "price": "899€",
+          "discount": null,
+          "merchant": "Acemagic",
           "source": "Dealabs",
-          "published": "2026-11-28T09:09:47+00:00",
-          "score": 12
+          "published": "2026-11-28T10:06:00+00:00",
+          "score": 13
         }
       ]
     },
@@ -173,6 +173,26 @@
           "score": 16
         },
         {
+          "title": "Console Nintendo Switch 2 - Batterie Remplaçable (via 100€ en bons d'achats) E.Leclerc Chambly (60)",
+          "link": "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-batterie-remplacable-via-100eur-en-bons-dachats-eleclerc-chambly-60-3473549",
+          "price": "349€",
+          "discount": null,
+          "merchant": null,
+          "source": "Dealabs",
+          "published": "2026-11-28T10:21:35+00:00",
+          "score": 13
+        },
+        {
+          "title": "Sélection de Jeux Vidéo avec 30% en Avantage Carte : Pokémon Pokopia Switch 2 à 41.3€ - E.Leclerc Cannes la Bocca (06)",
+          "link": "https://www.dealabs.com/bons-plans/selection-de-jeux-video-avec-30-en-avantage-carte-pokemon-pokopia-switch-2-a-413eur-avantage-carte-graphique-177eur-3473530",
+          "price": "41,30€",
+          "discount": 30,
+          "merchant": null,
+          "source": "Dealabs",
+          "published": "2026-11-28T09:47:27+00:00",
+          "score": 12
+        },
+        {
           "title": "Jeu de société Cyberpunk 2077 – Extension Familles et Parias",
           "link": "https://www.dealabs.com/bons-plans/jeu-de-societe-cyberpunk-2077-extension-familles-et-parias-vf-a-1838-eur-60-3473247",
           "price": "18,38€",
@@ -181,26 +201,6 @@
           "source": "Dealabs",
           "published": "2026-11-28T00:44:28+00:00",
           "score": 12
-        },
-        {
-          "title": "Greedfall : The Dying World sur PS5 ou Xbox Series X",
-          "link": "https://www.dealabs.com/bons-plans/greedfall-the-dying-world-sur-ps5-ou-xbox-series-x-3472957",
-          "price": "20,70€",
-          "discount": null,
-          "merchant": "E.Leclerc",
-          "source": "Dealabs",
-          "published": "2026-11-27T19:14:25+00:00",
-          "score": 12
-        },
-        {
-          "title": "Pack Console Nintendo Switch 2 + The Legend of Zelda: Ocarina of Time - vendu avec chargeur",
-          "link": "https://www.dealabs.com/bons-plans/pack-nintendo-console-nintendo-switch-2-the-legend-of-zelda-ocarina-of-time-3473490",
-          "price": "489,99€",
-          "discount": null,
-          "merchant": "Cdiscount",
-          "source": "Dealabs",
-          "published": "2026-11-28T09:22:50+00:00",
-          "score": 11
         }
       ]
     },
@@ -209,26 +209,6 @@
       "name": "Maison",
       "emoji": "🏠",
       "deals": [
-        {
-          "title": "Humidificateur purificateur Dyson Humidify+",
-          "link": "https://www.dealabs.com/bons-plans/humidificateur-purificateur-dyson-3473325",
-          "price": "569,16€",
-          "discount": 95,
-          "merchant": "Dyson",
-          "source": "Dealabs",
-          "published": "2026-11-28T06:57:17+00:00",
-          "score": 17
-        },
-        {
-          "title": "Réfrigérateur de voiture portable LiTHELi Frozen Pack (vendeur tiers)",
-          "link": "https://www.dealabs.com/bons-plans/litheli-refrigerateur-de-voiture-et-glaciere-electrique-portable-frozen-pack-3473337",
-          "price": "214,34€",
-          "discount": 77,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-28T07:09:50+00:00",
-          "score": 12
-        },
         {
           "title": "[Carte Leclerc] Machine à café Expresso broyeur Philips EP3329/70 - Noir mat, Série 3300, avec mousseur à lait",
           "link": "https://www.dealabs.com/bons-plans/expresso-broyeur-philips-ep332970-machine-a-cafe-a-grain-noir-mat-serie-3300-avec-mousseur-a-lait-3473496",
@@ -248,6 +228,26 @@
           "source": "Dealabs",
           "published": "2026-11-28T09:18:56+00:00",
           "score": 8
+        },
+        {
+          "title": "Aspirateur laveur Roborock F25 Select Steam",
+          "link": "https://www.dealabs.com/bons-plans/aspirateur-laveur-roborock-f25-select-steam-3473578",
+          "price": "305,10€",
+          "discount": 5,
+          "merchant": "La Redoute",
+          "source": "Dealabs",
+          "published": "2026-11-28T10:29:59+00:00",
+          "score": 7
+        },
+        {
+          "title": "Aspirateur laveur sans fil Dyson Clean+Wash Hygiene (Via 99,60€ en crédit fidélité) - Carrefour Lattes (34)",
+          "link": "https://www.dealabs.com/bons-plans/aspirateur-laveur-sans-fil-dyson-cleanwash-hygiene-via-9960eur-en-credit-fidelite-carrefour-lattes-34-3473527",
+          "price": "150,39€",
+          "discount": null,
+          "merchant": "Carrefour",
+          "source": "Dealabs",
+          "published": "2026-11-28T09:46:42+00:00",
+          "score": 7
         }
       ]
     }
