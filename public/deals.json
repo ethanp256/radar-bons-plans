@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T21:39:45+00:00",
+  "updated_at": "2026-11-28T22:38:18+00:00",
   "external": [
     {
-      "title": "101° - Samsung Galaxy Book6 Edge 16\" – 3K 120Hz OLED Touch, Snapdragon X2 Elite (18-Core), 16GB RAM, 512GB SSD, Wi-Fi 7, Win 11 (effektiv 924.62€)",
+      "title": "121° - Samsung Galaxy Book6 Edge 16\" – 3K 120Hz OLED Touch, Snapdragon X2 Elite (18-Core), 16GB RAM, 512GB SSD, Wi-Fi 7, Win 11 (effektiv 924.62€)",
       "link": "https://www.mydealz.de/deals/samsung-galaxy-book6-edge-16-120hz-oled-touch-snapdragon-x2-elite-18-core-16gb-ram-512gb-ssd-wi-fi-7-win-11-effektiv-92462eur-2884801",
       "price": "974€",
       "discount": null,
@@ -20,6 +20,16 @@
       "source": "camelcamelcamel",
       "published": "2026-11-28T20:26:52+00:00",
       "score": 14
+    },
+    {
+      "title": "Abattant de toilettes Villeroy...e en D – Blanc alpin, brillant - down 18.73% (40,33€) to 174,99€ from 215,32€",
+      "link": "https://fr.camelcamelcamel.com/product/B07TCYHHJC",
+      "price": "40,33€",
+      "discount": 73,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-11-28T22:13:55+00:00",
+      "score": 12
     },
     {
       "title": "Spax Vis terrasse aluminium 5,...lus, 100 Pièces, 0557000500443 - down 3.73% (0,99€) to 25,55€ from 26,54€",
@@ -50,16 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-11-28T20:21:36+00:00",
       "score": 12
-    },
-    {
-      "title": "Wera 05003744001 8790 HMB HF D...op à emmanchement, Jaune Clair - down 22.56% (4,35€) to 14,93€ from 19,28€",
-      "link": "https://fr.camelcamelcamel.com/product/B07B7VR5PL",
-      "price": "4,35€",
-      "discount": 56,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-28T20:10:33+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "106° - The Rogue Prince of Persia sur Nintendo Switch 2",
+          "title": "119° - The Rogue Prince of Persia sur Nintendo Switch 2",
           "link": "https://www.dealabs.com/bons-plans/the-rogue-prince-of-persia-switch-2-nintendo-switch-2-key-card-3473077",
           "price": "15,68€",
           "discount": null,
@@ -79,17 +79,17 @@
           "score": 11
         },
         {
-          "title": "147° - PC Portable 15,6 \" Lenovo IdeaPad Slim 3 15AMN8 - FHD, Ryzen 3 30, RAM 16 Go, SSD 512 Go, AZERTY, Sans OS + Sac à dos",
-          "link": "https://www.dealabs.com/bons-plans/pc-portable-156-lenovo-ideapad-slim-3-15amn8-fhd-ryzen-3-30-ram-16-go-ssd-512-go-azerty-sans-os-sac-a-dos-3473735",
-          "price": "399,99€",
+          "title": "110° - Marvel's Wolverine sur PS5 (Frontalier Belgique)",
+          "link": "https://www.dealabs.com/bons-plans/marvels-wolverine-ps5-frontalier-3472658",
+          "price": "39,99€",
           "discount": null,
-          "merchant": "Cdiscount",
+          "merchant": "Media Markt",
           "source": "Dealabs",
-          "published": "2026-11-28T20:20:54+00:00",
-          "score": 11
+          "published": "2026-11-28T22:14:26+00:00",
+          "score": 10
         },
         {
-          "title": "115° - Casque Sans Fil Apple AirPods Max - Mauve",
+          "title": "154° - Casque Sans Fil Apple AirPods Max - Mauve",
           "link": "https://www.dealabs.com/bons-plans/airpods-max-usb-c-3473694",
           "price": "399€",
           "discount": null,
@@ -99,7 +99,7 @@
           "score": 9
         },
         {
-          "title": "122° - Coffret Bad Boys Collection 4 Films Blu-ray 4K Ultra HD",
+          "title": "125° - Coffret Bad Boys Collection 4 Films Blu-ray 4K Ultra HD",
           "link": "https://www.dealabs.com/bons-plans/coffret-blu-ray-4k-ultra-hd-bad-boys-collection-4-films-edition-coffret-sony-pictures-3473882",
           "price": "27,99€",
           "discount": 30,
@@ -115,6 +115,16 @@
       "name": "High-Tech",
       "emoji": "💻",
       "deals": [
+        {
+          "title": "PC Portable 15,6'' Lenovo IdeaPad Slim 3 15AMN8 - Full HD IPS, Ryzen 5 40, RAM 16 Go, SSD 512 Go, 47 Wh, Sans OS",
+          "link": "https://www.dealabs.com/bons-plans/pc-portable-156-lenovo-ideapad-slim-3-15amn8-full-hd-ips-ryzen-5-40-ram-16-go-ssd-512-go-47-wh-sans-os-3474092",
+          "price": "449,99€",
+          "discount": null,
+          "merchant": "Cdiscount",
+          "source": "Dealabs",
+          "published": "2026-11-28T22:07:04+00:00",
+          "score": 15
+        },
         {
           "title": "Enceinte portable Bluetooth Bose SoundLink Flex II (Noir)",
           "link": "https://www.dealabs.com/bons-plans/enceinte-portable-bluetooth-bose-soundlink-flex-ii-noir-3474054",
@@ -144,16 +154,6 @@
           "source": "Dealabs",
           "published": "2026-11-28T21:25:48+00:00",
           "score": 11
-        },
-        {
-          "title": "SSD 1To NVMe Fanxiang S880E M.2 PCIe Gen4, jusqu'à 7100 Mo/s (vendeur tiers)",
-          "link": "https://www.dealabs.com/bons-plans/fanxiang-s880e-ssd-1to-nvme-m2-pcie-gen4-jusqua-7100-mos-3474038",
-          "price": "145,34€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-28T20:28:46+00:00",
-          "score": 11
         }
       ]
     },
@@ -171,6 +171,16 @@
           "source": "Dealabs",
           "published": "2026-11-28T13:27:44+00:00",
           "score": 19
+        },
+        {
+          "title": "Switch HDMI bidirectionnel Ugreen – 4K 60Hz, 2 entrées/1 sortie ou 1 entrée/2 sorties, HDR, CEC, Dolby Atmos (vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/switch-hdmi-bidirectionnel-ugreen-4k-60hz-2-entrees1-sortie-ou-1-entree2-sorties-hdr-cec-dolby-atmos-3474105",
+          "price": "7,99€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-11-28T22:30:42+00:00",
+          "score": 13
         },
         {
           "title": "Caméra Konix compatible Nintendo Switch 2 - 1080p, Champ de Vision 120°, Inclinaison Ajustable",
@@ -191,16 +201,6 @@
           "source": "Dealabs",
           "published": "2026-11-28T19:39:02+00:00",
           "score": 11
-        },
-        {
-          "title": "Promenade sur Nintendo Switch",
-          "link": "https://www.dealabs.com/bons-plans/promenade-sur-nintendo-switch-3473671",
-          "price": "19,99€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-28T12:31:19+00:00",
-          "score": 11
         }
       ]
     },
@@ -209,6 +209,16 @@
       "name": "Maison",
       "emoji": "🏠",
       "deals": [
+        {
+          "title": "50% de remise immédiate sur les Sapins et Illuminations de Noël",
+          "link": "https://www.dealabs.com/bons-plans/gifi-50-immediat-sur-les-sapins-et-illuminations-de-noel-3474102",
+          "price": "64.90€",
+          "discount": 50,
+          "merchant": "GiFi",
+          "source": "Dealabs",
+          "published": "2026-11-28T22:26:49+00:00",
+          "score": 12
+        },
         {
           "title": "Lot de 4 panneaux acoustiques 3D à lattes Longking - Coloris Noyer foncé, 30×60 cm",
           "link": "https://www.dealabs.com/bons-plans/lot-de-4-panneaux-acoustiques-3d-a-lattes-longking-noyer-fonce-3060-cm-072-m2-3474040",
@@ -238,16 +248,6 @@
           "source": "Dealabs",
           "published": "2026-11-28T21:23:53+00:00",
           "score": 8
-        },
-        {
-          "title": "Friteuse sans huile Tefal Easy Fry Silence Deluxe EY552D - 5 L, 10 programmes, écran tactile",
-          "link": "https://www.dealabs.com/bons-plans/friteuse-sans-huile-tefal-easy-fry-silence-deluxe-ey552d-5-l-10-programmes-ecran-tactile-outlet-3473937",
-          "price": "59,99€",
-          "discount": null,
-          "merchant": "JoyBuy",
-          "source": "Dealabs",
-          "published": "2026-11-28T17:58:50+00:00",
-          "score": 4
         }
       ]
     }
