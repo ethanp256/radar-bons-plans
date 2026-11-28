@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T04:54:54+00:00",
+  "updated_at": "2026-11-28T05:53:26+00:00",
   "external": [
     {
       "title": "HJC, Casque Moto Jet i31 UNI Semi Flat Black, L - down 7.82% (10,00€) to 117,90€ from 127,90€",
@@ -20,6 +20,16 @@
       "source": "camelcamelcamel",
       "published": "2026-11-27T04:10:20+00:00",
       "score": 13
+    },
+    {
+      "title": "118° - HBO MAX VPN Polen 50% Rabatt auf die ersten 12 Monate auf alle Abos",
+      "link": "https://www.mydealz.de/deals/hbo-max-vpn-polen-50-rabatt-auf-die-ersten-12-monate-auf-alle-abos-2884314",
+      "price": "5,59€",
+      "discount": 50,
+      "merchant": "HBO Max",
+      "source": "mydealz",
+      "published": "2026-11-28T05:21:34+00:00",
+      "score": 12
     },
     {
       "title": "Bosch 18V System scie circulai...d’aspiration, butée parallèle) - down 7.88% (6,50€) to 75,99€ from 82,49€",
@@ -50,16 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-11-27T10:16:06+00:00",
       "score": 12
-    },
-    {
-      "title": "Zéfal ZEFAL Z Adventure C2 - S...o Bikepacking Noir, 2,5l, 155g - down 16.67% (5,00€) to 24,99€ from 29,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0BLWFFNBL",
-      "price": "5,00€",
-      "discount": 67,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-27T08:24:01+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "152° - Micro-Casque sans fil Steelseries Arctis Nova 7P Gen 2 Blanc -PS5, Switch, PC - jusqu'à 50 heures",
+          "title": "153° - Micro-Casque sans fil Steelseries Arctis Nova 7P Gen 2 Blanc -PS5, Switch, PC - jusqu'à 50 heures",
           "link": "https://www.dealabs.com/bons-plans/casque-gamer-steelseries-arctis-nova-7p-gen-2-blanc-sans-fil-ps5-switch-pc-jusqua-50-heures-3471654",
           "price": "89,99€",
           "discount": null,
@@ -79,7 +79,17 @@
           "score": 15
         },
         {
-          "title": "128° - Ecran PC 27\" Asus Rog Strix OLED XG27AQWMG - OLED QHD, 280 Hz, Compatible G-Sync (frontaliers Belgique)",
+          "title": "104° - Jeu de société Dice Throne Marvel (via 9.96€ sur la carte) - Thionville (57)",
+          "link": "https://www.dealabs.com/bons-plans/dice-throne-marvel-3472984",
+          "price": "14,94€",
+          "discount": 40,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-11-28T02:43:54+00:00",
+          "score": 10
+        },
+        {
+          "title": "134° - Ecran PC 27\" Asus Rog Strix OLED XG27AQWMG - OLED QHD, 280 Hz, Compatible G-Sync (frontaliers Belgique)",
           "link": "https://www.dealabs.com/bons-plans/asus-rog-strix-oled-xg27aqwmg-moniteur-de-gaming-oled-qhd-280-hz-compatible-g-sync-27-pouces-3472800",
           "price": "399€",
           "discount": null,
@@ -89,7 +99,7 @@
           "score": 10
         },
         {
-          "title": "175° - Manette sans fil Sony DualSense Edge PS5 & PC",
+          "title": "190° - Manette sans fil Sony DualSense Edge PS5 & PC",
           "link": "https://www.dealabs.com/bons-plans/manette-sans-fil-sony-dualsense-edge-ps5-pc-3473150",
           "price": "168,84€",
           "discount": null,
@@ -97,16 +107,6 @@
           "source": "Dealabs",
           "published": "2026-11-27T23:57:53+00:00",
           "score": 10
-        },
-        {
-          "title": "198° - Ecran PC 27\" Alienware AW2725D - QD-OLED , QHD (2560x1440p), 280Hz, G Sync & FreeSync Premium, HDR",
-          "link": "https://www.dealabs.com/bons-plans/alienware-aw2725d-27-qhd-2560x1440-280hz-qd-oled-3473122",
-          "price": "354,65€",
-          "discount": null,
-          "merchant": "Dell",
-          "source": "Dealabs",
-          "published": "2026-11-28T00:02:45+00:00",
-          "score": 9
         }
       ]
     },
