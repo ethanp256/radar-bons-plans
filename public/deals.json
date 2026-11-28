@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T00:58:57+00:00",
+  "updated_at": "2026-11-28T02:18:29+00:00",
   "external": [
     {
       "title": "HJC, Casque Moto Jet i31 UNI Semi Flat Black, L - down 7.82% (10,00€) to 117,90€ from 127,90€",
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "140° - Micro-Casque sans fil Steelseries Arctis Nova 7P Gen 2 Blanc -PS5, Switch, PC - jusqu'à 50 heures",
+          "title": "147° - Micro-Casque sans fil Steelseries Arctis Nova 7P Gen 2 Blanc -PS5, Switch, PC - jusqu'à 50 heures",
           "link": "https://www.dealabs.com/bons-plans/casque-gamer-steelseries-arctis-nova-7p-gen-2-blanc-sans-fil-ps5-switch-pc-jusqua-50-heures-3471654",
           "price": "89,99€",
           "discount": null,
@@ -79,7 +79,7 @@
           "score": 15
         },
         {
-          "title": "109° - Ecran PC 27\" Asus Rog Strix OLED XG27AQWMG - OLED QHD, 280 Hz, Compatible G-Sync (frontaliers Belgique)",
+          "title": "120° - Ecran PC 27\" Asus Rog Strix OLED XG27AQWMG - OLED QHD, 280 Hz, Compatible G-Sync (frontaliers Belgique)",
           "link": "https://www.dealabs.com/bons-plans/asus-rog-strix-oled-xg27aqwmg-moniteur-de-gaming-oled-qhd-280-hz-compatible-g-sync-27-pouces-3472800",
           "price": "399€",
           "discount": null,
@@ -89,7 +89,7 @@
           "score": 10
         },
         {
-          "title": "133° - Manette sans fil Sony DualSense Edge PS5 & PC",
+          "title": "158° - Manette sans fil Sony DualSense Edge PS5 & PC",
           "link": "https://www.dealabs.com/bons-plans/manette-sans-fil-sony-dualsense-edge-ps5-pc-3473150",
           "price": "168,84€",
           "discount": null,
@@ -99,7 +99,7 @@
           "score": 10
         },
         {
-          "title": "154° - TV 55\" Samsung 4KTQ55S85HAEXXC - Oled (via 170€ cagnottés)",
+          "title": "161° - TV 55\" Samsung 4KTQ55S85HAEXXC - Oled (via 170€ cagnottés)",
           "link": "https://www.dealabs.com/bons-plans/tv-samsung-oled-55-4ktq55s85haexxc-via-170eur-cagnottes-3473030",
           "price": "679,99€",
           "discount": null,
@@ -116,24 +116,14 @@
       "emoji": "💻",
       "deals": [
         {
-          "title": "SSD interne NVMe Netac - 1 To, PCIe 4, Nand QLC",
-          "link": "https://www.dealabs.com/bons-plans/ssd-nvme-netac-1tb-pcie-4-nand-qlc-3473216",
-          "price": "127,67€",
-          "discount": 20,
-          "merchant": "AliExpress",
+          "title": "Abonnement 1 an Dashlane Family (10 comptes) avec le code BF60-FF",
+          "link": "https://www.dealabs.com/bons-plans/abonnement-1-an-dashlane-friends-family-gestionnaire-de-mots-de-passe-avec-le-code-bf60-ff-3473263",
+          "price": "34,79€",
+          "discount": 60,
+          "merchant": "Dashlane",
           "source": "Dealabs",
-          "published": "2026-11-27T23:44:08+00:00",
-          "score": 15
-        },
-        {
-          "title": "PC Portable 16\" Asus Gaming V16 - Intel Core 7 240H, RTX 5050, 16 Go Ram, 1 To SSD",
-          "link": "https://www.dealabs.com/bons-plans/asus-gaming-v16-intel-core-7-240h-rtx-5050-16-go-ram-ddr5-1-to-ssd-3473136",
-          "price": "1 172,42€",
-          "discount": null,
-          "merchant": "JoyBuy",
-          "source": "Dealabs",
-          "published": "2026-11-27T22:11:58+00:00",
-          "score": 13
+          "published": "2026-11-28T01:56:36+00:00",
+          "score": 12
         },
         {
           "title": "PC de bureau Banger - Ryzen 5 5600, 16 Go Ram, 1 To, RTX 5060",
@@ -154,6 +144,16 @@
           "source": "Dealabs",
           "published": "2026-11-28T00:08:00+00:00",
           "score": 12
+        },
+        {
+          "title": "TV 65\" LG OLED AI 2026 OLED65B6E - OLED 4K, 164 cm",
+          "link": "https://www.dealabs.com/bons-plans/tv-65-lg-oled-ai-2026-oled65b6e-oled-4k-164-cm-3473259",
+          "price": "1 199€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-11-28T01:22:51+00:00",
+          "score": 11
         }
       ]
     },
