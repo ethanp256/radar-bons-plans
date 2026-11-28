@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T02:18:29+00:00",
+  "updated_at": "2026-11-28T03:50:57+00:00",
   "external": [
     {
       "title": "HJC, Casque Moto Jet i31 UNI Semi Flat Black, L - down 7.82% (10,00€) to 117,90€ from 127,90€",
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "147° - Micro-Casque sans fil Steelseries Arctis Nova 7P Gen 2 Blanc -PS5, Switch, PC - jusqu'à 50 heures",
+          "title": "149° - Micro-Casque sans fil Steelseries Arctis Nova 7P Gen 2 Blanc -PS5, Switch, PC - jusqu'à 50 heures",
           "link": "https://www.dealabs.com/bons-plans/casque-gamer-steelseries-arctis-nova-7p-gen-2-blanc-sans-fil-ps5-switch-pc-jusqua-50-heures-3471654",
           "price": "89,99€",
           "discount": null,
@@ -79,7 +79,7 @@
           "score": 15
         },
         {
-          "title": "120° - Ecran PC 27\" Asus Rog Strix OLED XG27AQWMG - OLED QHD, 280 Hz, Compatible G-Sync (frontaliers Belgique)",
+          "title": "126° - Ecran PC 27\" Asus Rog Strix OLED XG27AQWMG - OLED QHD, 280 Hz, Compatible G-Sync (frontaliers Belgique)",
           "link": "https://www.dealabs.com/bons-plans/asus-rog-strix-oled-xg27aqwmg-moniteur-de-gaming-oled-qhd-280-hz-compatible-g-sync-27-pouces-3472800",
           "price": "399€",
           "discount": null,
@@ -89,7 +89,7 @@
           "score": 10
         },
         {
-          "title": "158° - Manette sans fil Sony DualSense Edge PS5 & PC",
+          "title": "170° - Manette sans fil Sony DualSense Edge PS5 & PC",
           "link": "https://www.dealabs.com/bons-plans/manette-sans-fil-sony-dualsense-edge-ps5-pc-3473150",
           "price": "168,84€",
           "discount": null,
@@ -99,14 +99,14 @@
           "score": 10
         },
         {
-          "title": "161° - TV 55\" Samsung 4KTQ55S85HAEXXC - Oled (via 170€ cagnottés)",
-          "link": "https://www.dealabs.com/bons-plans/tv-samsung-oled-55-4ktq55s85haexxc-via-170eur-cagnottes-3473030",
-          "price": "679,99€",
+          "title": "194° - Ecran PC 27\" Alienware AW2725D - QD-OLED , QHD (2560x1440p), 280Hz, G Sync & FreeSync Premium, HDR",
+          "link": "https://www.dealabs.com/bons-plans/alienware-aw2725d-27-qhd-2560x1440-280hz-qd-oled-3473122",
+          "price": "354,65€",
           "discount": null,
-          "merchant": "Carrefour",
+          "merchant": "Dell",
           "source": "Dealabs",
-          "published": "2026-11-27T22:28:11+00:00",
-          "score": 10
+          "published": "2026-11-28T00:02:45+00:00",
+          "score": 9
         }
       ]
     },
@@ -115,6 +115,16 @@
       "name": "High-Tech",
       "emoji": "💻",
       "deals": [
+        {
+          "title": "MSI Vector 18 HX AI – 18\" QHD+ – Ultra 9 275HX – RTX 5070 Ti 12 Go – RAM 32 Go DDR5 – SSD 2 To – Windows 11",
+          "link": "https://www.dealabs.com/bons-plans/msi-vector-18-hx-ai-18-qhd-ultra-9-275hx-rtx-5070-ti-12-go-ram-32-go-ddr5-ssd-2-to-windows-11-3473270",
+          "price": "2 299€",
+          "discount": null,
+          "merchant": "Bol",
+          "source": "Dealabs",
+          "published": "2026-11-28T02:57:35+00:00",
+          "score": 14
+        },
         {
           "title": "Abonnement 1 an Dashlane Family (10 comptes) avec le code BF60-FF",
           "link": "https://www.dealabs.com/bons-plans/abonnement-1-an-dashlane-friends-family-gestionnaire-de-mots-de-passe-avec-le-code-bf60-ff-3473263",
@@ -144,16 +154,6 @@
           "source": "Dealabs",
           "published": "2026-11-28T00:08:00+00:00",
           "score": 12
-        },
-        {
-          "title": "TV 65\" LG OLED AI 2026 OLED65B6E - OLED 4K, 164 cm",
-          "link": "https://www.dealabs.com/bons-plans/tv-65-lg-oled-ai-2026-oled65b6e-oled-4k-164-cm-3473259",
-          "price": "1 199€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-28T01:22:51+00:00",
-          "score": 11
         }
       ]
     },
