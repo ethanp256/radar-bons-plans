@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:40:19+00:00",
+  "updated_at": "2026-11-29T18:43:20+00:00",
   "external": [
     {
       "title": "LEGO Technic Batmobile Tumbler...on dès 12 Ans ou Fan Ado 42239 - down 4.73% (6,61€) to 132,99€ from 139,60€",
@@ -10,6 +10,16 @@
       "source": "camelcamelcamel",
       "published": "2026-11-29T15:09:43+00:00",
       "score": 17
+    },
+    {
+      "title": "199° - Lenovo LOQ 17i Gen 10 (17,3\" FHD IPS 165Hz, i7-14700HX, 24GB DDR5, 512GB SSD, RTX 5070 115W,Ohne OS) +Rucksack GB700 -10% Shoop +70€ Rewards",
+      "link": "https://www.mydealz.de/deals/lenovo-loq-17i-gen-10-173-fhd-ips-165hz-i7-14700hx-24gb-ddr5-512gb-ssd-rtx-5070-115w-ohne-os-legion-rucksack-gb700-2885524",
+      "price": "1.399,01€",
+      "discount": 10,
+      "merchant": "Lenovo",
+      "source": "mydealz",
+      "published": "2026-11-29T18:08:34+00:00",
+      "score": 15
     },
     {
       "title": "Sony BRAVIA Theatre Sub 8, Cai...00/ A7100, SA-SW8, modèle 2026 - down 11.93% (83,38€) to 615,62€ from 699,00€",
@@ -50,16 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-11-29T14:52:27+00:00",
       "score": 12
-    },
-    {
-      "title": "Abattant de toilettes Villeroy...e en D – Blanc alpin, brillant - down 18.73% (40,33€) to 174,99€ from 215,32€",
-      "link": "https://fr.camelcamelcamel.com/product/B07TCYHHJC",
-      "price": "40,33€",
-      "discount": 73,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-28T22:13:55+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,44 +69,44 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "146° - Captain Tsubasa: Rise of New Champions sur Nintendo Switch (dématérialisé )",
-          "link": "https://www.dealabs.com/bons-plans/captain-tsubasa-rise-of-new-champions-sur-switch-1i2-dematerialise-3474567",
-          "price": "4,79€",
+          "title": "103° - It Takes Two sur Nintendo Switch",
+          "link": "https://www.dealabs.com/bons-plans/it-takes-two-sur-switch-3467832",
+          "price": "24,99€",
+          "discount": null,
+          "merchant": "Carrefour",
+          "source": "Dealabs",
+          "published": "2026-11-29T18:39:05+00:00",
+          "score": 11
+        },
+        {
+          "title": "113° - Dragon Quest III HD-2D Remake sur Nintendo Switch (Sélection de magasins)",
+          "link": "https://www.dealabs.com/bons-plans/dragon-quest-iii-hd-2d-remake-sur-nintendo-switch-selection-de-magasins-3474703",
+          "price": "21,64€",
+          "discount": null,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-11-29T18:38:31+00:00",
+          "score": 11
+        },
+        {
+          "title": "121° - Celeste sur Nintendo Switch (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/celeste-sur-nintendo-switch-1i2-compatible-dematerialise-3474564",
+          "price": "4,99€",
           "discount": null,
           "merchant": "Nintendo",
           "source": "Dealabs",
-          "published": "2026-11-29T16:44:52+00:00",
+          "published": "2026-11-29T18:20:01+00:00",
           "score": 11
         },
         {
-          "title": "257° - Console Sony Playstation 5 Standard Slim (Sélection de magasins - via 30€ sur la carte)",
-          "link": "https://www.dealabs.com/bons-plans/console-sony-playstation-5-standard-slim-selection-de-magasins-via-bon-dachat-30eur-3474645",
-          "price": "619,99€",
+          "title": "132° - SEGA AGES Out Run sur Nintendo Switch (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/sega-ages-out-run-3474600",
+          "price": "2,09€",
           "discount": null,
-          "merchant": "Auchan",
+          "merchant": "Nintendo",
           "source": "Dealabs",
-          "published": "2026-11-29T16:25:30+00:00",
+          "published": "2026-11-29T18:01:18+00:00",
           "score": 11
-        },
-        {
-          "title": "118° - [Macif] TV 83\" LG OLED evo AI C6 2026 OLED83C64LA - 4K, Smart TV",
-          "link": "https://www.dealabs.com/bons-plans/tv-oled-lg-c6-83-3473600",
-          "price": "2 159,10€",
-          "discount": 5,
-          "merchant": "LG",
-          "source": "Dealabs",
-          "published": "2026-11-29T17:17:33+00:00",
-          "score": 10
-        },
-        {
-          "title": "151° - [MACIF] TV 55\" LG OLED55C64LA - OLED, C6, 165hz, 2026 (Nouveau client + Newsletter 936.43€)",
-          "link": "https://www.dealabs.com/bons-plans/macif-tv-55-lg-oled55c64la-oled-c6-165hz-2026-nouveau-client-newsletter-93643eur-3474289",
-          "price": "1 044,81€",
-          "discount": null,
-          "merchant": "LG",
-          "source": "Dealabs",
-          "published": "2026-11-29T15:28:51+00:00",
-          "score": 9
         }
       ]
     },
@@ -136,16 +136,6 @@
           "score": 17
         },
         {
-          "title": "SSD Interne Acer Predator GM9 M.2 NVMe 1 To PCIe 5.0 – Jusqu’à 14500 Mo/s (vendeur tiers)",
-          "link": "https://www.dealabs.com/bons-plans/acer-predator-gm9-m2-nvme-ssd-1to-pcie-50-jusqua-14500-mos-3474537",
-          "price": "187,99€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-29T13:20:44+00:00",
-          "score": 11
-        },
-        {
           "title": "Écran PC 34\" MPG 341CQPX - QD-OLED, 240Hz, Adaptive Sync, 1800R, 2K",
           "link": "https://www.dealabs.com/bons-plans/ecran-qd-oled-34-3440x1440-uwqhd-hdr-trueblack400-hdr1000-usb-c-98w-msi-mpg-341cqpx-qd-oled-1800r-3474666",
           "price": "649,90€",
@@ -153,6 +143,16 @@
           "merchant": "MSI",
           "source": "Dealabs",
           "published": "2026-11-29T16:33:21+00:00",
+          "score": 9
+        },
+        {
+          "title": "Écran PC 34'' penta tandem QD-OLED MSI MAG 341CQP X28",
+          "link": "https://www.dealabs.com/bons-plans/ecran-pc-34-penta-tandem-qd-oled-msi-mag-341cqp-x28-3474618",
+          "price": "728,99€",
+          "discount": null,
+          "merchant": "Boulanger",
+          "source": "Dealabs",
+          "published": "2026-11-29T15:04:10+00:00",
           "score": 9
         }
       ]
@@ -162,6 +162,16 @@
       "name": "Gaming",
       "emoji": "🎮",
       "deals": [
+        {
+          "title": "Jeux CD Projekt en promo sur PC, Xbox One/Series XIS et PS4/PS5 - Ex: The Witcher 2: Assassins of Kings EE sur PC (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/jeux-cd-projekt-en-promo-sur-pc-xbox-oneseries-xis-et-ps4ps5-ex-the-witcher-2-assassins-of-kings-ee-sur-pc-dematerialise-3474720",
+          "price": "2,99€",
+          "discount": 60,
+          "merchant": "Steam",
+          "source": "Dealabs",
+          "published": "2026-11-29T18:05:12+00:00",
+          "score": 22
+        },
         {
           "title": "Cronos The New Dawn sur PS5 ou Nintendo Switch 2 - retrait en magasin",
           "link": "https://www.dealabs.com/bons-plans/cronos-the-new-dawn-sur-ps5-ou-nintendo-switch-2-en-magasin-3474389",
@@ -191,16 +201,6 @@
           "source": "Dealabs",
           "published": "2026-11-29T13:40:40+00:00",
           "score": 14
-        },
-        {
-          "title": "Hollow Knight Silksong sur PS5 & Xbox Series X",
-          "link": "https://www.dealabs.com/bons-plans/hollow-knight-silksong-sur-ps5-xbox-series-x-3474687",
-          "price": "31,50€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-29T17:19:30+00:00",
-          "score": 12
         }
       ]
     },
@@ -230,24 +230,24 @@
           "score": 12
         },
         {
-          "title": "Radiateur électrique à inertie sèche Noirot Indigo 1000 W – Cœur céramique, Thermostat Électronique, Programmation Hebdomadaire",
-          "link": "https://www.dealabs.com/bons-plans/radiateur-electrique-a-inertie-seche-noirot-indigo-1000-w-coeur-ceramique-thermostat-electronique-programmation-hebdomadaire-3474335",
-          "price": "119€",
-          "discount": 40,
-          "merchant": "Mr Bricolage",
+          "title": "Aspirateur-laveur Roborock Saros 20 Neo, 36 000 Pa, Zéro Emmêlement (via coupon)",
+          "link": "https://www.dealabs.com/bons-plans/aspirateur-laveur-roborock-saros-20-3474418",
+          "price": "675,90€",
+          "discount": 5,
+          "merchant": "Roborock",
           "source": "Dealabs",
-          "published": "2026-11-29T08:51:22+00:00",
-          "score": 10
+          "published": "2026-11-29T18:27:58+00:00",
+          "score": 7
         },
         {
-          "title": "Thermomètre Hygromètre Bluetooth Govee (Vendeur tiers)",
-          "link": "https://www.dealabs.com/bons-plans/thermometre-hygrometre-bluetooth-govee-vendeur-tiers-3474457",
-          "price": "9,99€",
-          "discount": null,
+          "title": "Couteau de chef Victorinox Fibrox 20cm (vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/couteau-de-chef-victorinox-fibrox-20cm-3474708",
+          "price": "32,90€",
+          "discount": 15,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-29T11:23:09+00:00",
-          "score": 3
+          "published": "2026-11-29T17:47:42+00:00",
+          "score": 5
         }
       ]
     }
