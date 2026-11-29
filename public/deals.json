@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T02:08:01+00:00",
+  "updated_at": "2026-11-29T03:53:07+00:00",
   "external": [
     {
       "title": "Hama Support Mural TV Pivotant...âbles, Chevilles Fischer) Noir - down 4.93% (1,57€) to 30,26€ from 31,83€",
@@ -10,16 +10,6 @@
       "source": "camelcamelcamel",
       "published": "2026-11-28T20:26:52+00:00",
       "score": 14
-    },
-    {
-      "title": "303° - Expert 29€ oder Prime 29,99€ Astro Bot PS5 inkl. Versand PlayStation 5",
-      "link": "https://www.mydealz.de/deals/expert-29eur-oder-prime-2999eur-astro-bot-ps5-inkl-versand-playstation-5-2885025",
-      "price": "29€",
-      "discount": null,
-      "merchant": "expert",
-      "source": "mydealz",
-      "published": "2026-11-28T22:53:35+00:00",
-      "score": 13
     },
     {
       "title": "Abattant de toilettes Villeroy...e en D – Blanc alpin, brillant - down 18.73% (40,33€) to 174,99€ from 215,32€",
@@ -60,6 +50,16 @@
       "source": "camelcamelcamel",
       "published": "2026-11-28T20:21:36+00:00",
       "score": 12
+    },
+    {
+      "title": "Wera 05003744001 8790 HMB HF D...op à emmanchement, Jaune Clair - down 22.56% (4,35€) to 14,93€ from 19,28€",
+      "link": "https://fr.camelcamelcamel.com/product/B07B7VR5PL",
+      "price": "4,35€",
+      "discount": 56,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-11-28T20:10:33+00:00",
+      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "122° - It Takes Two - Version numérique sur Xbox One et Xbox Series X|S (Dématérialisé)",
+          "title": "127° - It Takes Two - Version numérique sur Xbox One et Xbox Series X|S (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/it-takes-two-version-numerique-sur-xbox-one-et-xbox-series-xs-dematerialise-3471718",
           "price": "7,99€",
           "discount": 80,
@@ -79,7 +79,7 @@
           "score": 16
         },
         {
-          "title": "148° - PC Portable 15,6'' Lenovo IdeaPad Slim 3 FHD AMD Ryzen 5 40 8/256 Go SSD Windows 11, Azerty",
+          "title": "153° - PC Portable 15,6'' Lenovo IdeaPad Slim 3 FHD AMD Ryzen 5 40 8/256 Go SSD Windows 11, Azerty",
           "link": "https://www.dealabs.com/bons-plans/lenovo-ideapad-slim-3-pc-portable-r5-8go-256go-sans-chargeur-3473803",
           "price": "399,99€",
           "discount": null,
@@ -89,17 +89,7 @@
           "score": 12
         },
         {
-          "title": "133° - Lot de 24 boîtes de pâtée pour chat Purina Gourmet Gold Cœur Doux au poulet – 85 g par boîte, 2,04 kg ( Prévoyez et Économisez)",
-          "link": "https://www.dealabs.com/bons-plans/lot-de-24-boites-de-patee-pour-chat-purina-gourmet-gold-coeur-doux-au-poulet-85-g-par-boite-204-kg-prevoyez-et-economisez-3472847",
-          "price": "11,69€",
-          "discount": 42,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-28T22:45:33+00:00",
-          "score": 10
-        },
-        {
-          "title": "150° - TV 65\" TCL 65P71K - QLED",
+          "title": "163° - TV 65\" TCL 65P71K - QLED",
           "link": "https://www.dealabs.com/bons-plans/tcl-65p71k-3474081",
           "price": "399,99€",
           "discount": null,
@@ -107,6 +97,16 @@
           "source": "Dealabs",
           "published": "2026-11-29T00:48:47+00:00",
           "score": 8
+        },
+        {
+          "title": "116° - [Ulys] TV 55\" Samsung The Frame 2026 - 4K QLED (via Paypal)",
+          "link": "https://www.dealabs.com/bons-plans/ulys-tv-55-samsung-the-frame-4k-qled-2026-via-paypal-3466273",
+          "price": "671,15€",
+          "discount": null,
+          "merchant": null,
+          "source": "Dealabs",
+          "published": "2026-11-29T00:19:06+00:00",
+          "score": 7
         }
       ]
     },
@@ -126,16 +126,6 @@
           "score": 17
         },
         {
-          "title": "SSD Interne M.2 NVMe SanDisk Optimus GX PRO 850X - 2 To",
-          "link": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-2-to-sandisk-optimus-gx-pro-850x-pcie-gen-40-7-300-mos-pc-ps5-3474144",
-          "price": "403,35€",
-          "discount": 25,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-28T23:18:03+00:00",
-          "score": 16
-        },
-        {
           "title": "SSD Interne M.2 NVMe Lexar Thor Pro - 1 To (vendeur tiers)",
           "link": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-1-to-lexar-thor-pro-pcie-gen-40-6-000-mos-compatible-ps5-pc-11999eur-apres-optimisation-3474166",
           "price": "149,99€",
@@ -153,6 +143,16 @@
           "merchant": "Amazon",
           "source": "Dealabs",
           "published": "2026-11-28T23:31:03+00:00",
+          "score": 11
+        },
+        {
+          "title": "SSD Interne M.2 NVMe Crucial P310 - 500 Go",
+          "link": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-500-go-crucial-p310-pcie-gen-40-jusqua-6-600-mos-8849eur-apres-optimisation-3474162",
+          "price": "114,99€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-11-28T23:30:21+00:00",
           "score": 11
         }
       ]
