@@ -1,25 +1,15 @@
 {
-  "updated_at": "2026-11-29T09:49:00+00:00",
+  "updated_at": "2026-11-29T10:49:39+00:00",
   "external": [
     {
-      "title": "189° - Top Games unter 5€ - Xbox, GOG, Nintendo Switch, Playstation 4/5, Steam - Digital - Sammeldeal",
-      "link": "https://www.mydealz.de/deals/top-games-unter-5eur-xbox-gog-nintendo-switch-2-playstation-45-steam-digital-sammeldeal-2885202",
-      "price": "5€",
-      "discount": null,
-      "merchant": "GOG",
-      "source": "mydealz",
-      "published": "2026-11-29T09:12:36+00:00",
-      "score": 20
-    },
-    {
-      "title": "139° - Sony PS5 DualSense Wireless-Controller - Midnight Black [PlayStation 5]",
-      "link": "https://www.mydealz.de/deals/sony-ps5-dualsense-wireless-controller-midnight-black-playstation-5-2885157",
-      "price": "57,99€",
+      "title": "162° - SteelSeries Arctis Nova Pro – Gaming-Headset mit GameDAC Gen 2 für Xbox, PC & PlayStation",
+      "link": "https://www.mydealz.de/deals/steelseries-arctis-nova-pro-wireless-gaming-headset-mit-gamedac-gen-2-fur-xbox-pc-playstation-2885234",
+      "price": "117,99€",
       "discount": null,
       "merchant": "Amazon",
       "source": "mydealz",
-      "published": "2026-11-29T09:14:24+00:00",
-      "score": 15
+      "published": "2026-11-29T10:15:40+00:00",
+      "score": 14
     },
     {
       "title": "Hama Support Mural TV Pivotant...âbles, Chevilles Fischer) Noir - down 4.93% (1,57€) to 30,26€ from 31,83€",
@@ -60,6 +50,16 @@
       "source": "camelcamelcamel",
       "published": "2026-11-28T20:21:56+00:00",
       "score": 12
+    },
+    {
+      "title": "Villeroy & Boch Finion Abattan...ctangulaire, blanc pierre, mat - down 22.66% (55,39€) to 189,10€ from 244,49€",
+      "link": "https://fr.camelcamelcamel.com/product/B07T8RP2YV",
+      "price": "55,39€",
+      "discount": 66,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-11-28T20:21:36+00:00",
+      "score": 12
     }
   ],
   "categories": [
@@ -69,44 +69,44 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "133° - Manette sans fil Subsonic pour Nintendo Switch 2 / Switch - Blanche",
-          "link": "https://www.dealabs.com/bons-plans/subsonic-manette-sans-fil-pour-nintendo-switch-2-switch-blanche-3472464",
-          "price": "19,99€",
+          "title": "140° - Enceinte portable Bluetooth Bose SoundLink Flex II (Noir)",
+          "link": "https://www.dealabs.com/bons-plans/enceinte-portable-bluetooth-bose-soundlink-flex-ii-noir-3474054",
+          "price": "89,99€",
+          "discount": 50,
+          "merchant": "Boulanger",
+          "source": "Dealabs",
+          "published": "2026-11-29T10:15:09+00:00",
+          "score": 15
+        },
+        {
+          "title": "107° - Overcooked! All You Can Eat sur Nintendo Switch",
+          "link": "https://www.dealabs.com/bons-plans/overcooked-all-you-can-eat-nintendo-switch-3474008",
+          "price": "23,79€",
           "discount": null,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-29T08:46:06+00:00",
+          "published": "2026-11-29T10:19:54+00:00",
           "score": 11
         },
         {
-          "title": "117° - TV OLED LG OLED77G64LW 77\" - 195,6 cm, 4K Ultra HD, OLED evo, 120 Hz, webOS 26",
-          "link": "https://www.dealabs.com/bons-plans/lg-oled-77-g6-3474247",
-          "price": "2 279€",
+          "title": "113° - Shadow Man Remastered sur Nintendo Switch (dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/shadow-man-remastered-3470545",
+          "price": "2,65€",
           "discount": null,
-          "merchant": "Planète Technologie",
+          "merchant": "Nintendo",
           "source": "Dealabs",
-          "published": "2026-11-29T09:39:02+00:00",
-          "score": 9
+          "published": "2026-11-29T10:13:28+00:00",
+          "score": 11
         },
         {
-          "title": "106° - Gothic 1 Remake sur PS5",
-          "link": "https://www.dealabs.com/bons-plans/gothic-1-remake-playstation-5-3472849",
-          "price": "24,78€",
+          "title": "131° - Ecran PC 26.5\" Lenovo Legion 27Q-10 OLED - QHD, 240Hz, 0.03ms, HDR10",
+          "link": "https://www.dealabs.com/bons-plans/ecran-pc-265-lenovo-legion-27q-10-oled-qhd-240hz-003ms-hdr10-3472946",
+          "price": "281,52€",
           "discount": null,
           "merchant": "Amazon.es",
           "source": "Dealabs",
-          "published": "2026-11-29T09:47:32+00:00",
-          "score": 8
-        },
-        {
-          "title": "147° - LEGO Speed Champions 77245 - F1 Aston Martin Aramco AMR24",
-          "link": "https://www.dealabs.com/bons-plans/lego-speed-champions-77245-f1-aston-martin-aramco-amr24-3474252",
-          "price": "12,90€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-29T09:05:36+00:00",
-          "score": 7
+          "published": "2026-11-29T10:00:55+00:00",
+          "score": 10
         }
       ]
     },
@@ -116,44 +116,44 @@
       "emoji": "💻",
       "deals": [
         {
-          "title": "Bundle Shelly Smart Light - 3 ampoules connectée et 1 switch connecté",
-          "link": "https://www.dealabs.com/bons-plans/shelly-smart-light-bundle-3-ampoules-connectee-et-1-switch-connecte-3474234",
-          "price": "15,80€",
-          "discount": 60,
-          "merchant": "Shelly",
-          "source": "Dealabs",
-          "published": "2026-11-29T04:53:28+00:00",
-          "score": 16
-        },
-        {
-          "title": "[MACIF] TV 55\" LG OLED55C64LA - OLED, C6, 165hz, 2026 (Nouveau client + Newsletter 936.43€)",
-          "link": "https://www.dealabs.com/bons-plans/macif-tv-55-lg-oled55c64la-oled-c6-165hz-2026-nouveau-client-newsletter-93643eur-3474289",
-          "price": "1 044,81€",
+          "title": "PC portable 17,3\" HP OmniBook 3 17-dp0049nfx - Full HD IPS (1920 x 1080), Ryzen 5 40, 16Go RAM, 512Go SSD, 41 Wh, Windows 11",
+          "link": "https://www.dealabs.com/bons-plans/pc-portable-173-hp-omnibook-3-17-dp0049nfx-fhd-ips-1920-x-1080-ryzen-5-16go-ram-512go-ssd-41-wh-win-11-3474343",
+          "price": "539,99€",
           "discount": 5,
-          "merchant": "LG",
+          "merchant": "Cdiscount",
           "source": "Dealabs",
-          "published": "2026-11-29T08:10:22+00:00",
-          "score": 11
+          "published": "2026-11-29T10:07:17+00:00",
+          "score": 13
         },
         {
-          "title": "[Prime] Mini PC Acemagic F5A AI AMD Ryzen AI 9 HX 470 Radeon 890M (vendeur tiers)",
-          "link": "https://www.dealabs.com/bons-plans/acemagic-f5a-ai-mini-pc-amd-ryzen-ai-9-hx-470-radeon-890m-3474297",
-          "price": "699,99€",
-          "discount": null,
+          "title": "50% en bon d'achat sur une sélection de 30 TV - Pineuilh (33)",
+          "link": "https://www.dealabs.com/bons-plans/50-en-bon-dachat-sur-une-selection-de-30-tv-pineuilh-33-3474346",
+          "price": null,
+          "discount": 50,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-11-29T10:17:30+00:00",
+          "score": 12
+        },
+        {
+          "title": "Reconditionné : Casque sans fil Apple AirPods Max 2 (via remise au panier)",
+          "link": "https://www.dealabs.com/bons-plans/amazon-seconde-main-3474380",
+          "price": "390,13€",
+          "discount": 15,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-29T08:14:13+00:00",
-          "score": 10
+          "published": "2026-11-29T09:49:34+00:00",
+          "score": 12
         },
         {
-          "title": "TV 65\" LG OLED65C6 - OLED Evo, 4K UHD, 165Hz, HDR10, Dolby Vision, VRR & ALLM, FreeSync Premium / G-Sync, Smart TV",
-          "link": "https://www.dealabs.com/bons-plans/tv-65-lg-oled65c6-oled-evo-4k-uhd-165hz-hdr10-dolby-vision-vrr-allm-freesync-premium-g-sync-smart-tv-3474348",
-          "price": "1 333,12€",
+          "title": "PC Portable 15,6\" Lenovo IdeaPad Slim 3 15AMN8 - Full HD IPS, Ryzen 5 40, RAM 16 Go, SSD 512 Go, AZERTY, sans OS",
+          "link": "https://www.dealabs.com/bons-plans/pc-portable-156-lenovo-ideapad-slim-3-15amn8-full-hd-ips-ryzen-5-40-ram-16-go-ssd-512-go-azerty-sans-os-3474417",
+          "price": "439,99€",
           "discount": null,
-          "merchant": "Icoza",
+          "merchant": "Cdiscount",
           "source": "Dealabs",
-          "published": "2026-11-29T09:04:20+00:00",
-          "score": 9
+          "published": "2026-11-29T10:33:00+00:00",
+          "score": 11
         }
       ]
     },
@@ -162,6 +162,16 @@
       "name": "Gaming",
       "emoji": "🎮",
       "deals": [
+        {
+          "title": "Cronos The New Dawn sur PS5 ou Nintendo Switch 2 - retrait en magasin",
+          "link": "https://www.dealabs.com/bons-plans/cronos-the-new-dawn-sur-ps5-ou-nintendo-switch-2-en-magasin-3474389",
+          "price": "19,99€",
+          "discount": null,
+          "merchant": "Micromania Zing",
+          "source": "Dealabs",
+          "published": "2026-11-29T09:58:50+00:00",
+          "score": 17
+        },
         {
           "title": "Switch HDMI bidirectionnel Ugreen – 4K 60Hz, 2 entrées/1 sortie ou 1 entrée/2 sorties, HDR, CEC, Dolby Atmos (vendeur tiers)",
           "link": "https://www.dealabs.com/bons-plans/switch-hdmi-bidirectionnel-ugreen-4k-60hz-2-entrees1-sortie-ou-1-entree2-sorties-hdr-cec-dolby-atmos-3474105",
@@ -191,16 +201,6 @@
           "source": "Dealabs",
           "published": "2026-11-29T06:08:29+00:00",
           "score": 11
-        },
-        {
-          "title": "Pack LOGITECH G335 + Manette PS5 - Casque filaire Noir + manette sans fil Midnight Black",
-          "link": "https://www.dealabs.com/bons-plans/pack-logitech-g-casque-filaire-g335-pc-mac-ps4-ps5-xbox-switch-noir-manette-sans-fil-midnight-black-ps5-et-pc-3474231",
-          "price": "74,99€",
-          "discount": null,
-          "merchant": "Cdiscount",
-          "source": "Dealabs",
-          "published": "2026-11-29T04:20:13+00:00",
-          "score": 11
         }
       ]
     },
@@ -209,6 +209,16 @@
       "name": "Maison",
       "emoji": "🏠",
       "deals": [
+        {
+          "title": "Friteuse à air 5 L Moulinex EZ245320 Easy Fry Vert Forêt (+27,50€ en bon d'achat)",
+          "link": "https://www.dealabs.com/bons-plans/moulinex-friteuse-a-air-5-l-ez245320-easy-fry-vert-foret-2750eur-en-bon-dachat-3474393",
+          "price": "54,99€",
+          "discount": 81,
+          "merchant": "BUT",
+          "source": "Dealabs",
+          "published": "2026-11-29T10:04:39+00:00",
+          "score": 14
+        },
         {
           "title": "Sélection d'articles Emma en promotion (Ex: Matelas Emma Original Lite 140x190 cm)",
           "link": "https://www.dealabs.com/bons-plans/selections-dartices-emma-en-promotion-ex-matelas-emma-original-lite-3470282",
@@ -238,16 +248,6 @@
           "source": "Dealabs",
           "published": "2026-11-28T22:26:49+00:00",
           "score": 12
-        },
-        {
-          "title": "Radiateur électrique à inertie sèche Noirot Indigo 1000 W – Cœur céramique, Thermostat Électronique, Programmation Hebdomadaire",
-          "link": "https://www.dealabs.com/bons-plans/radiateur-electrique-a-inertie-seche-noirot-indigo-1000-w-coeur-ceramique-thermostat-electronique-programmation-hebdomadaire-3474335",
-          "price": "119€",
-          "discount": 40,
-          "merchant": "Mr Bricolage",
-          "source": "Dealabs",
-          "published": "2026-11-29T08:51:22+00:00",
-          "score": 10
         }
       ]
     }
