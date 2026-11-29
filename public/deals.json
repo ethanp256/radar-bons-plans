@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-11-29T11:45:07+00:00",
+  "updated_at": "2026-11-29T12:53:02+00:00",
   "external": [
     {
-      "title": "106° - [Amazon] AKKO 5075 V5 Gaming Tastatur 75% QWERTZ ISO-DE Tri-Mode 8000mAh, ARGB Mechanische Tastatur mit Hot-Swap, Gasket Mount",
+      "title": "122° - Lego Sonnenblumen (11502) bei Amazon und Thalia",
+      "link": "https://www.mydealz.de/deals/lego-sonnenblumen-bei-amazon-und-thalia-2885291",
+      "price": "32,99€",
+      "discount": 42,
+      "merchant": "Amazon",
+      "source": "mydealz",
+      "published": "2026-11-29T12:36:01+00:00",
+      "score": 15
+    },
+    {
+      "title": "118° - [Amazon] AKKO 5075 V5 Gaming Tastatur 75% QWERTZ ISO-DE Tri-Mode 8000mAh, ARGB Mechanische Tastatur mit Hot-Swap, Gasket Mount",
       "link": "https://www.mydealz.de/deals/amazon-akko-5075-v5-gaming-tastatur-75-qwertz-iso-de-tri-mode-8000mah-argb-mechanische-tastatur-mit-hot-swap-gasket-mount-2875510",
       "price": "79,99€",
       "discount": 75,
@@ -20,16 +30,6 @@
       "source": "camelcamelcamel",
       "published": "2026-11-28T20:26:52+00:00",
       "score": 14
-    },
-    {
-      "title": "138° - HSN Milchproteinisolat Geschmackneutral 90% Proteingehalt 3x2kg 1KG/13,86 Euro + Ashwagandha Gratis",
-      "link": "https://www.mydealz.de/deals/hsn-milchproteinisolat-geschmackneutral-90-proteingehalt-3x2kg-1kg1386-euro-ashwagandha-gratis-2885250",
-      "price": "83,14€",
-      "discount": 90,
-      "merchant": "HSN",
-      "source": "mydealz",
-      "published": "2026-11-29T11:02:16+00:00",
-      "score": 12
     },
     {
       "title": "Abattant de toilettes Villeroy...e en D – Blanc alpin, brillant - down 18.73% (40,33€) to 174,99€ from 215,32€",
@@ -69,44 +69,44 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "175° - Enceinte portable Bluetooth Bose SoundLink Flex II (Noir)",
-          "link": "https://www.dealabs.com/bons-plans/enceinte-portable-bluetooth-bose-soundlink-flex-ii-noir-3474054",
-          "price": "89,99€",
-          "discount": 50,
-          "merchant": "Boulanger",
-          "source": "Dealabs",
-          "published": "2026-11-29T10:15:09+00:00",
-          "score": 15
-        },
-        {
-          "title": "129° - Overcooked! All You Can Eat sur Nintendo Switch",
-          "link": "https://www.dealabs.com/bons-plans/overcooked-all-you-can-eat-nintendo-switch-3474008",
-          "price": "23,79€",
+          "title": "126° - Manette sans fil Playstation 5 Sony DualSense - Cobalt Blue, PS5 et PC",
+          "link": "https://www.dealabs.com/bons-plans/playstation-sony-manette-5-officielle-dualsense-sans-fil-ps5pccobalt-blue-3471695",
+          "price": "57,99€",
           "discount": null,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-29T10:19:54+00:00",
+          "published": "2026-11-29T11:49:16+00:00",
+          "score": 15
+        },
+        {
+          "title": "102° - Lot de 4 panneaux acoustiques 3D à lattes Longking - Coloris Noyer foncé, 30×60 cm",
+          "link": "https://www.dealabs.com/bons-plans/lot-de-4-panneaux-acoustiques-3d-a-lattes-longking-noyer-fonce-3060-cm-072-m2-3474040",
+          "price": "14,99€",
+          "discount": 54,
+          "merchant": "JoyBuy",
+          "source": "Dealabs",
+          "published": "2026-11-29T12:51:48+00:00",
+          "score": 12
+        },
+        {
+          "title": "112° - Promenade sur Nintendo Switch",
+          "link": "https://www.dealabs.com/bons-plans/promenade-sur-nintendo-switch-3473671",
+          "price": "19,99€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-11-29T11:51:31+00:00",
           "score": 11
         },
         {
-          "title": "142° - Shadow Man Remastered sur Nintendo Switch (dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/shadow-man-remastered-3470545",
-          "price": "2,65€",
+          "title": "183° - Call Of Duty Black Ops 6 PS5",
+          "link": "https://www.dealabs.com/bons-plans/call-of-duty-black-ops-6-ps5-3474341",
+          "price": "14,99€",
           "discount": null,
-          "merchant": "Nintendo",
+          "merchant": "Micromania Zing",
           "source": "Dealabs",
-          "published": "2026-11-29T10:13:28+00:00",
-          "score": 11
-        },
-        {
-          "title": "149° - Ecran PC 26.5\" Lenovo Legion 27Q-10 OLED - QHD, 240Hz, 0.03ms, HDR10",
-          "link": "https://www.dealabs.com/bons-plans/ecran-pc-265-lenovo-legion-27q-10-oled-qhd-240hz-003ms-hdr10-3472946",
-          "price": "281,52€",
-          "discount": null,
-          "merchant": "Amazon.es",
-          "source": "Dealabs",
-          "published": "2026-11-29T10:00:55+00:00",
-          "score": 10
+          "published": "2026-11-29T10:41:36+00:00",
+          "score": 8
         }
       ]
     },
@@ -116,14 +116,24 @@
       "emoji": "💻",
       "deals": [
         {
-          "title": "PC portable 17,3\" HP OmniBook 3 17-dp0049nfx - Full HD IPS (1920 x 1080), Ryzen 5 40, 16Go RAM, 512Go SSD, 41 Wh, Windows 11",
-          "link": "https://www.dealabs.com/bons-plans/pc-portable-173-hp-omnibook-3-17-dp0049nfx-fhd-ips-1920-x-1080-ryzen-5-16go-ram-512go-ssd-41-wh-win-11-3474343",
-          "price": "539,99€",
-          "discount": 5,
-          "merchant": "Cdiscount",
+          "title": "PC portable 16\" OLED Asus Vivobook S16 S5608QA-U3443W - Snapdragon X, 8 Go RAM, 256 Go SSD (Copilot+ PC)",
+          "link": "https://www.dealabs.com/bons-plans/pc-portable-asus-vivobook-s16-s5608qa-u3443w-16-oled-60-hz-snapdragon-x-8-go-ram-256-go-ssd-gris-3474491",
+          "price": "419,99€",
+          "discount": null,
+          "merchant": "Darty",
           "source": "Dealabs",
-          "published": "2026-11-29T10:07:17+00:00",
+          "published": "2026-11-29T12:13:10+00:00",
           "score": 13
+        },
+        {
+          "title": "[MACIF] TV 55\" LG OLED55G66LS - OLED, G6, 2026 (Nouveaux clients + Newsletter 1203.05€)",
+          "link": "https://www.dealabs.com/bons-plans/macif-tv-55-lg-lg-oled55g66ls-oled-g6-2026-nouveau-client-newsletter-120305eur-3474503",
+          "price": "1 361,43€",
+          "discount": 10,
+          "merchant": "LG",
+          "source": "Dealabs",
+          "published": "2026-11-29T12:26:57+00:00",
+          "score": 12
         },
         {
           "title": "50% en bon d'achat sur une sélection de 30 TV - Pineuilh (33)",
@@ -133,16 +143,6 @@
           "merchant": "E.Leclerc",
           "source": "Dealabs",
           "published": "2026-11-29T10:17:30+00:00",
-          "score": 12
-        },
-        {
-          "title": "Reconditionné : Casque sans fil Apple AirPods Max 2 (via remise au panier)",
-          "link": "https://www.dealabs.com/bons-plans/amazon-seconde-main-3474380",
-          "price": "390,13€",
-          "discount": 15,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-29T09:49:34+00:00",
           "score": 12
         },
         {
@@ -183,6 +183,16 @@
           "score": 13
         },
         {
+          "title": "Console Nintendo Switch 2 (via 150€ en bons d'achats) - Leclerc Colmar (68)",
+          "link": "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-via-150eur-en-bons-dachats-colmar-68-3474459",
+          "price": "299€",
+          "discount": null,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-11-29T11:52:55+00:00",
+          "score": 11
+        },
+        {
           "title": "Animal Crossing: New Horizons Edition Upgrade Pack sur Nintendo Switch 2 (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/animal-crossing-new-horizons-nintendo-switch-2-edition-upgrade-pack-switch-2-3474325",
           "price": "3,46€",
@@ -190,16 +200,6 @@
           "merchant": "Instant Gaming",
           "source": "Dealabs",
           "published": "2026-11-29T08:43:44+00:00",
-          "score": 11
-        },
-        {
-          "title": "Toy Story : Retro Roundup ! + Toy Story 3 Complete Edition Double Pack sur Nintendo Switch",
-          "link": "https://www.dealabs.com/bons-plans/toy-story-retro-roundup-toy-story-3-complete-edition-double-pack-switch-atari-3474245",
-          "price": "24,99€",
-          "discount": null,
-          "merchant": "Carrefour",
-          "source": "Dealabs",
-          "published": "2026-11-29T06:08:29+00:00",
           "score": 11
         }
       ]
