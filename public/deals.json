@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:39:36+00:00",
+  "updated_at": "2026-11-29T16:41:06+00:00",
   "external": [
     {
       "title": "LEGO Technic Batmobile Tumbler...on dès 12 Ans ou Fan Ado 42239 - down 4.73% (6,61€) to 132,99€ from 139,60€",
@@ -32,6 +32,26 @@
       "score": 14
     },
     {
+      "title": "LEGO Technic La moto Ducati Desmo450 MX Factory 42238 - down 4.31% (1,80€) to 39,99€ from 41,79€",
+      "link": "https://fr.camelcamelcamel.com/product/B0GGSN9TB3",
+      "price": "1,80€",
+      "discount": 31,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-11-29T15:56:46+00:00",
+      "score": 13
+    },
+    {
+      "title": "109° - HSN Blackfriday Deal",
+      "link": "https://www.mydealz.de/deals/hsn-blackfriday-deal-2884224",
+      "price": "4,86€",
+      "discount": 50,
+      "merchant": "HSN",
+      "source": "mydealz",
+      "published": "2026-11-29T15:09:30+00:00",
+      "score": 12
+    },
+    {
       "title": "BLANCO Faron XL 6 S Évier en g...sin, surface facile à nettoyer - down 20.52% (122,51€) to 474,47€ from 596,98€",
       "link": "https://fr.camelcamelcamel.com/product/B0DXVQW27H",
       "price": "122,51€",
@@ -39,26 +59,6 @@
       "merchant": null,
       "source": "camelcamelcamel",
       "published": "2026-11-29T14:52:27+00:00",
-      "score": 12
-    },
-    {
-      "title": "Abattant de toilettes Villeroy...e en D – Blanc alpin, brillant - down 18.73% (40,33€) to 174,99€ from 215,32€",
-      "link": "https://fr.camelcamelcamel.com/product/B07TCYHHJC",
-      "price": "40,33€",
-      "discount": 73,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-28T22:13:55+00:00",
-      "score": 12
-    },
-    {
-      "title": "Spax Vis terrasse aluminium 5,...lus, 100 Pièces, 0557000500443 - down 3.73% (0,99€) to 25,55€ from 26,54€",
-      "link": "https://fr.camelcamelcamel.com/product/B01GHYCWDK",
-      "price": "0,99€",
-      "discount": 73,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-28T20:58:25+00:00",
       "score": 12
     }
   ],
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "141° - Lot de 16 Briques d'1L de Lait Vitaminé Viva Candia (0,85€/L)",
+          "title": "234° - Lot de 16 Briques d'1L de Lait Vitaminé Viva Candia (0,85€/L)",
           "link": "https://www.dealabs.com/bons-plans/lot-de-16-briques-d1l-de-lait-vitamine-viva-candia-085eurl-3474469",
           "price": "13,71€",
           "discount": 50,
@@ -79,17 +79,17 @@
           "score": 12
         },
         {
-          "title": "111° - 50% remise fidélité sur les produits Tefal (hors promotions)",
-          "link": "https://www.dealabs.com/bons-plans/50-deconomies-sur-tous-les-produits-de-la-marque-tefal-3448633",
-          "price": null,
-          "discount": 50,
-          "merchant": "Carrefour",
+          "title": "143° - Console Sony Playstation 5 Standard Slim (Sélection de magasins - via 30€ sur la carte)",
+          "link": "https://www.dealabs.com/bons-plans/console-sony-playstation-5-standard-slim-selection-de-magasins-via-bon-dachat-30eur-3474645",
+          "price": "619,99€",
+          "discount": null,
+          "merchant": "Auchan",
           "source": "Dealabs",
-          "published": "2026-11-29T14:33:08+00:00",
-          "score": 10
+          "published": "2026-11-29T16:25:30+00:00",
+          "score": 11
         },
         {
-          "title": "103° - [MACIF] TV 55\" LG OLED55C64LA - OLED, C6, 165hz, 2026 (Nouveau client + Newsletter 936.43€)",
+          "title": "130° - [MACIF] TV 55\" LG OLED55C64LA - OLED, C6, 165hz, 2026 (Nouveau client + Newsletter 936.43€)",
           "link": "https://www.dealabs.com/bons-plans/macif-tv-55-lg-oled55c64la-oled-c6-165hz-2026-nouveau-client-newsletter-93643eur-3474289",
           "price": "1 044,81€",
           "discount": null,
@@ -99,7 +99,7 @@
           "score": 9
         },
         {
-          "title": "133° - TV 65\" LG OLED65C6 - OLED Evo, 4K UHD, 165Hz, HDR10, Dolby Vision, VRR & ALLM, FreeSync Premium / G-Sync, Smart TV",
+          "title": "155° - TV 65\" LG OLED65C6 - OLED Evo, 4K UHD, 165Hz, HDR10, Dolby Vision, VRR & ALLM, FreeSync Premium / G-Sync, Smart TV",
           "link": "https://www.dealabs.com/bons-plans/tv-65-lg-oled65c6-oled-evo-4k-uhd-165hz-hdr10-dolby-vision-vrr-allm-freesync-premium-g-sync-smart-tv-3474348",
           "price": "1 333,12€",
           "discount": null,
@@ -136,24 +136,24 @@
           "score": 17
         },
         {
-          "title": "PC portable 16\" OLED Asus Vivobook S16 S5608QA-U3443W - Snapdragon X, 8 Go RAM, 256 Go SSD (Copilot+ PC)",
-          "link": "https://www.dealabs.com/bons-plans/pc-portable-asus-vivobook-s16-s5608qa-u3443w-16-oled-60-hz-snapdragon-x-8-go-ram-256-go-ssd-gris-3474491",
-          "price": "419,99€",
+          "title": "SSD Interne Acer Predator GM9 M.2 NVMe 1 To PCIe 5.0 – Jusqu’à 14500 Mo/s (vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/acer-predator-gm9-m2-nvme-ssd-1to-pcie-50-jusqua-14500-mos-3474537",
+          "price": "187,99€",
           "discount": null,
-          "merchant": "Darty",
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-29T12:13:10+00:00",
-          "score": 13
+          "published": "2026-11-29T13:20:44+00:00",
+          "score": 11
         },
         {
-          "title": "[MACIF] TV 55\" LG OLED55G66LS - OLED, G6, 2026 (Nouveaux clients + Newsletter 1203.05€)",
-          "link": "https://www.dealabs.com/bons-plans/macif-tv-55-lg-lg-oled55g66ls-oled-g6-2026-nouveau-client-newsletter-120305eur-3474503",
-          "price": "1 361,43€",
-          "discount": 10,
-          "merchant": "LG",
+          "title": "Écran PC 34\" MPG 341CQPX - QD-OLED, 240Hz, Adaptive Sync, 1800R, 2K",
+          "link": "https://www.dealabs.com/bons-plans/ecran-qd-oled-34-3440x1440-uwqhd-hdr-trueblack400-hdr1000-usb-c-98w-msi-mpg-341cqpx-qd-oled-1800r-3474666",
+          "price": "649,90€",
+          "discount": null,
+          "merchant": "MSI",
           "source": "Dealabs",
-          "published": "2026-11-29T12:26:57+00:00",
-          "score": 12
+          "published": "2026-11-29T16:33:21+00:00",
+          "score": 9
         }
       ]
     },
@@ -173,6 +173,16 @@
           "score": 17
         },
         {
+          "title": "Volant Logitech G920 ou G29 + Levier de vitesse offert + une paire de gants offerte",
+          "link": "https://www.dealabs.com/bons-plans/pack-logitech-g29-g920-pedalier-3-pedales-levier-de-vitesse-gants-trueforce-a-16199-eur-au-lieu-de-42497-eur-62-3474602",
+          "price": "179,99€",
+          "discount": 62,
+          "merchant": "Logitech G",
+          "source": "Dealabs",
+          "published": "2026-11-29T14:46:25+00:00",
+          "score": 15
+        },
+        {
           "title": "Console Nintendo Switch 2 + Nintendo Switch Sports Resort (dématérialisé) + 3 mois d'abonnement individuel Nintendo Switch Online",
           "link": "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-nintendo-switch-sports-resort-dematerialise-3-mois-dabonnement-individuel-nintendo-switch-online-3474546",
           "price": "433,41€",
@@ -183,23 +193,13 @@
           "score": 14
         },
         {
-          "title": "SEGA AGES Out Run sur Nintendo Switch (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/sega-ages-out-run-3474600",
-          "price": "2,09€",
+          "title": "Darksiders II Deathinitive Edition sur Nintendo Switch (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/darksiders-ii-deathinitive-edition-sur-nintendo-switch-dematerialise-3474661",
+          "price": "5,99€",
           "discount": null,
           "merchant": "Nintendo",
           "source": "Dealabs",
-          "published": "2026-11-29T14:52:09+00:00",
-          "score": 11
-        },
-        {
-          "title": "Yakuza Kiwami & Yakuza Kiwami 2 Bundle sur Nintendo Switch 2 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/yakuza-kiwami-yakuza-kiwami-2-bundle-3474591",
-          "price": "24,99€",
-          "discount": null,
-          "merchant": "Nintendo",
-          "source": "Dealabs",
-          "published": "2026-11-29T14:37:21+00:00",
+          "published": "2026-11-29T16:28:08+00:00",
           "score": 11
         }
       ]
