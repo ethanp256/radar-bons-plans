@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-11-29T08:45:36+00:00",
+  "updated_at": "2026-11-29T09:49:00+00:00",
   "external": [
+    {
+      "title": "189° - Top Games unter 5€ - Xbox, GOG, Nintendo Switch, Playstation 4/5, Steam - Digital - Sammeldeal",
+      "link": "https://www.mydealz.de/deals/top-games-unter-5eur-xbox-gog-nintendo-switch-2-playstation-45-steam-digital-sammeldeal-2885202",
+      "price": "5€",
+      "discount": null,
+      "merchant": "GOG",
+      "source": "mydealz",
+      "published": "2026-11-29T09:12:36+00:00",
+      "score": 20
+    },
+    {
+      "title": "139° - Sony PS5 DualSense Wireless-Controller - Midnight Black [PlayStation 5]",
+      "link": "https://www.mydealz.de/deals/sony-ps5-dualsense-wireless-controller-midnight-black-playstation-5-2885157",
+      "price": "57,99€",
+      "discount": null,
+      "merchant": "Amazon",
+      "source": "mydealz",
+      "published": "2026-11-29T09:14:24+00:00",
+      "score": 15
+    },
     {
       "title": "Hama Support Mural TV Pivotant...âbles, Chevilles Fischer) Noir - down 4.93% (1,57€) to 30,26€ from 31,83€",
       "link": "https://fr.camelcamelcamel.com/product/B0CP8629NQ",
@@ -10,26 +30,6 @@
       "source": "camelcamelcamel",
       "published": "2026-11-28T20:26:52+00:00",
       "score": 14
-    },
-    {
-      "title": "135° - (eff. 2104,38€) Lenovo Legion Pro 5i Gaming Laptop | 16\" WQXGA OLED 240Hz | RTX 5070 Ti 12GB | Ultra 9 275HX | 32GB 6400Mhz | 1TB | ohne OS",
-      "link": "https://www.mydealz.de/deals/eff-210438eur-lenovo-legion-pro-5i-gaming-laptop-16-wqxga-oled-240hz-rtx-5070-ti-12gb-ultra-9-275hx-32gb-6400mhz-1tb-ohne-os-2885159",
-      "price": "2.297,44€",
-      "discount": null,
-      "merchant": "Lenovo",
-      "source": "mydealz",
-      "published": "2026-11-29T08:26:01+00:00",
-      "score": 13
-    },
-    {
-      "title": "179° - MSI MAG A850GLS PCIE5 - 850W 80 Plus Gold Netzteil",
-      "link": "https://www.mydealz.de/deals/msi-mag-a850gls-pcie5-850w-80-plus-gold-netzteil-2885103",
-      "price": "84,99€",
-      "discount": 90,
-      "merchant": "Amazon",
-      "source": "mydealz",
-      "published": "2026-11-29T07:14:27+00:00",
-      "score": 12
     },
     {
       "title": "Abattant de toilettes Villeroy...e en D – Blanc alpin, brillant - down 18.73% (40,33€) to 174,99€ from 215,32€",
@@ -69,43 +69,43 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "169° - Sélection de formations moto en promotion - Ex : Permis A2 traditionnel (easymonneret.com)",
-          "link": "https://www.dealabs.com/bons-plans/30-a-50-sur-une-selection-de-formations-moto-3473924",
-          "price": "629,30€",
-          "discount": 50,
-          "merchant": null,
-          "source": "Dealabs",
-          "published": "2026-11-29T07:18:18+00:00",
-          "score": 12
-        },
-        {
-          "title": "168° - Carte mémoire microSD Express Samsung - 256 Go Édition Nintendo Switch 2",
-          "link": "https://www.dealabs.com/bons-plans/carte-memoire-microsd-express-256-go-samsung-4679eur-apres-optimisation-edition-nintendo-switch-2-3474152",
-          "price": "51,99€",
+          "title": "133° - Manette sans fil Subsonic pour Nintendo Switch 2 / Switch - Blanche",
+          "link": "https://www.dealabs.com/bons-plans/subsonic-manette-sans-fil-pour-nintendo-switch-2-switch-blanche-3472464",
+          "price": "19,99€",
           "discount": null,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-29T07:09:07+00:00",
+          "published": "2026-11-29T08:46:06+00:00",
           "score": 11
         },
         {
-          "title": "143° - Manette sans fil DualSense - Édition spéciale Icon Blue, pour PS5, PC, MAC et Mobile",
-          "link": "https://www.dealabs.com/bons-plans/manette-sans-fil-dualsense-edition-speciale-icon-blue-pour-ps5-pc-mac-et-mobile-3473539",
-          "price": "64,99€",
+          "title": "117° - TV OLED LG OLED77G64LW 77\" - 195,6 cm, 4K Ultra HD, OLED evo, 120 Hz, webOS 26",
+          "link": "https://www.dealabs.com/bons-plans/lg-oled-77-g6-3474247",
+          "price": "2 279€",
           "discount": null,
-          "merchant": "PlayStation Store",
+          "merchant": "Planète Technologie",
           "source": "Dealabs",
-          "published": "2026-11-29T07:16:28+00:00",
-          "score": 10
+          "published": "2026-11-29T09:39:02+00:00",
+          "score": 9
         },
         {
-          "title": "201° - Casque bluetooth Sony WH-1000XM6 - Réduction de Bruit (via remise au panier)",
-          "link": "https://www.dealabs.com/bons-plans/casque-bluetooth-sony-wh-1000xm6-reduction-de-bruit-via-remise-au-panier-3474118",
-          "price": "266,99€",
+          "title": "106° - Gothic 1 Remake sur PS5",
+          "link": "https://www.dealabs.com/bons-plans/gothic-1-remake-playstation-5-3472849",
+          "price": "24,78€",
+          "discount": null,
+          "merchant": "Amazon.es",
+          "source": "Dealabs",
+          "published": "2026-11-29T09:47:32+00:00",
+          "score": 8
+        },
+        {
+          "title": "147° - LEGO Speed Champions 77245 - F1 Aston Martin Aramco AMR24",
+          "link": "https://www.dealabs.com/bons-plans/lego-speed-champions-77245-f1-aston-martin-aramco-amr24-3474252",
+          "price": "12,90€",
           "discount": null,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-29T07:14:06+00:00",
+          "published": "2026-11-29T09:05:36+00:00",
           "score": 7
         }
       ]
@@ -115,16 +115,6 @@
       "name": "High-Tech",
       "emoji": "💻",
       "deals": [
-        {
-          "title": "PC de bureau - Ryzen 5 5500, 16 Go Ram DDR4, 500 Go SSD, RTX 5060, Alim 500W",
-          "link": "https://www.dealabs.com/bons-plans/pc-gamer-rtx-5060-ryzen-5-5500-16go-ddr4-3200mhz-500mo-ssd-nvme-alim-500w-6-ventilateurs-rgb-3474193",
-          "price": "869,99€",
-          "discount": null,
-          "merchant": "JoyBuy",
-          "source": "Dealabs",
-          "published": "2026-11-29T00:10:59+00:00",
-          "score": 17
-        },
         {
           "title": "Bundle Shelly Smart Light - 3 ampoules connectée et 1 switch connecté",
           "link": "https://www.dealabs.com/bons-plans/shelly-smart-light-bundle-3-ampoules-connectee-et-1-switch-connecte-3474234",
@@ -154,6 +144,16 @@
           "source": "Dealabs",
           "published": "2026-11-29T08:14:13+00:00",
           "score": 10
+        },
+        {
+          "title": "TV 65\" LG OLED65C6 - OLED Evo, 4K UHD, 165Hz, HDR10, Dolby Vision, VRR & ALLM, FreeSync Premium / G-Sync, Smart TV",
+          "link": "https://www.dealabs.com/bons-plans/tv-65-lg-oled65c6-oled-evo-4k-uhd-165hz-hdr10-dolby-vision-vrr-allm-freesync-premium-g-sync-smart-tv-3474348",
+          "price": "1 333,12€",
+          "discount": null,
+          "merchant": "Icoza",
+          "source": "Dealabs",
+          "published": "2026-11-29T09:04:20+00:00",
+          "score": 9
         }
       ]
     },
@@ -240,14 +240,14 @@
           "score": 12
         },
         {
-          "title": "Lot de 4 panneaux acoustiques 3D à lattes Longking - Coloris Noyer foncé, 30×60 cm",
-          "link": "https://www.dealabs.com/bons-plans/lot-de-4-panneaux-acoustiques-3d-a-lattes-longking-noyer-fonce-3060-cm-072-m2-3474040",
-          "price": "14,99€",
-          "discount": 54,
-          "merchant": "JoyBuy",
+          "title": "Radiateur électrique à inertie sèche Noirot Indigo 1000 W – Cœur céramique, Thermostat Électronique, Programmation Hebdomadaire",
+          "link": "https://www.dealabs.com/bons-plans/radiateur-electrique-a-inertie-seche-noirot-indigo-1000-w-coeur-ceramique-thermostat-electronique-programmation-hebdomadaire-3474335",
+          "price": "119€",
+          "discount": 40,
+          "merchant": "Mr Bricolage",
           "source": "Dealabs",
-          "published": "2026-11-28T20:31:56+00:00",
-          "score": 12
+          "published": "2026-11-29T08:51:22+00:00",
+          "score": 10
         }
       ]
     }
