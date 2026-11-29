@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T03:53:07+00:00",
+  "updated_at": "2026-11-29T04:59:53+00:00",
   "external": [
     {
       "title": "Hama Support Mural TV Pivotant...âbles, Chevilles Fischer) Noir - down 4.93% (1,57€) to 30,26€ from 31,83€",
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "127° - It Takes Two - Version numérique sur Xbox One et Xbox Series X|S (Dématérialisé)",
+          "title": "132° - It Takes Two - Version numérique sur Xbox One et Xbox Series X|S (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/it-takes-two-version-numerique-sur-xbox-one-et-xbox-series-xs-dematerialise-3471718",
           "price": "7,99€",
           "discount": 80,
@@ -79,7 +79,7 @@
           "score": 16
         },
         {
-          "title": "153° - PC Portable 15,6'' Lenovo IdeaPad Slim 3 FHD AMD Ryzen 5 40 8/256 Go SSD Windows 11, Azerty",
+          "title": "154° - PC Portable 15,6'' Lenovo IdeaPad Slim 3 FHD AMD Ryzen 5 40 8/256 Go SSD Windows 11, Azerty",
           "link": "https://www.dealabs.com/bons-plans/lenovo-ideapad-slim-3-pc-portable-r5-8go-256go-sans-chargeur-3473803",
           "price": "399,99€",
           "discount": null,
@@ -89,7 +89,7 @@
           "score": 12
         },
         {
-          "title": "163° - TV 65\" TCL 65P71K - QLED",
+          "title": "172° - TV 65\" TCL 65P71K - QLED",
           "link": "https://www.dealabs.com/bons-plans/tcl-65p71k-3474081",
           "price": "399,99€",
           "discount": null,
@@ -99,7 +99,7 @@
           "score": 8
         },
         {
-          "title": "116° - [Ulys] TV 55\" Samsung The Frame 2026 - 4K QLED (via Paypal)",
+          "title": "117° - [Ulys] TV 55\" Samsung The Frame 2026 - 4K QLED (via Paypal)",
           "link": "https://www.dealabs.com/bons-plans/ulys-tv-55-samsung-the-frame-4k-qled-2026-via-paypal-3466273",
           "price": "671,15€",
           "discount": null,
@@ -126,6 +126,16 @@
           "score": 17
         },
         {
+          "title": "Shelly Smart Light Bundle (3 ampoules connectée et 1 switch connecté)",
+          "link": "https://www.dealabs.com/bons-plans/shelly-smart-light-bundle-3-ampoules-connectee-et-1-switch-connecte-3474234",
+          "price": "15,80€",
+          "discount": 60,
+          "merchant": "Shelly",
+          "source": "Dealabs",
+          "published": "2026-11-29T04:53:28+00:00",
+          "score": 16
+        },
+        {
           "title": "SSD Interne M.2 NVMe Lexar Thor Pro - 1 To (vendeur tiers)",
           "link": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-1-to-lexar-thor-pro-pcie-gen-40-6-000-mos-compatible-ps5-pc-11999eur-apres-optimisation-3474166",
           "price": "149,99€",
@@ -144,16 +154,6 @@
           "source": "Dealabs",
           "published": "2026-11-28T23:31:03+00:00",
           "score": 11
-        },
-        {
-          "title": "SSD Interne M.2 NVMe Crucial P310 - 500 Go",
-          "link": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-500-go-crucial-p310-pcie-gen-40-jusqua-6-600-mos-8849eur-apres-optimisation-3474162",
-          "price": "114,99€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-28T23:30:21+00:00",
-          "score": 11
         }
       ]
     },
@@ -162,6 +162,16 @@
       "name": "Gaming",
       "emoji": "🎮",
       "deals": [
+        {
+          "title": "Pack - LOGITECH G - Casque filaire - G335 - PC, Mac, PS4, PS5, Xbox, Switch - Noir + Manette sans fil - Midnight Black - PS5 et PC",
+          "link": "https://www.dealabs.com/bons-plans/pack-logitech-g-casque-filaire-g335-pc-mac-ps4-ps5-xbox-switch-noir-manette-sans-fil-midnight-black-ps5-et-pc-3474231",
+          "price": "74,99€",
+          "discount": null,
+          "merchant": "Cdiscount",
+          "source": "Dealabs",
+          "published": "2026-11-29T04:20:13+00:00",
+          "score": 19
+        },
         {
           "title": "Volant + Pédalier G923 - pour PS5, PS4 et PC",
           "link": "https://www.dealabs.com/bons-plans/logitech-g-g923-volant-de-course-et-pedales-pour-playstation-pc-3473720",
@@ -190,16 +200,6 @@
           "merchant": "Nintendo",
           "source": "Dealabs",
           "published": "2026-11-29T00:28:52+00:00",
-          "score": 11
-        },
-        {
-          "title": "Ape Out sur Nintendo Switch (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/ape-out-switch-3474139",
-          "price": "1,99€",
-          "discount": null,
-          "merchant": "Nintendo",
-          "source": "Dealabs",
-          "published": "2026-11-28T23:11:49+00:00",
           "score": 11
         }
       ]
