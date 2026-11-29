@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T21:42:17+00:00",
+  "updated_at": "2026-11-29T22:41:37+00:00",
   "external": [
     {
       "title": "LEGO Technic Batmobile Tumbler...on dès 12 Ans ou Fan Ado 42239 - down 4.73% (6,61€) to 132,99€ from 139,60€",
@@ -32,16 +32,6 @@
       "score": 13
     },
     {
-      "title": "198° - Macbook Neo 13'' A18 6-Core CPU 5-Core GPU - 8 GB - 256 GB SSD - Rosa - 2026 - Kein Netzteil MHFH4D/A (Finanzierung)",
-      "link": "https://www.mydealz.de/deals/macbook-neo-13-a18-6-core-cpu-5-core-gpu-8-gb-256-gb-ssd-rosa-2026-kein-netzteil-mhfh4da-finanzierung-2885592",
-      "price": "646,95€",
-      "discount": null,
-      "merchant": "MacTrade",
-      "source": "mydealz",
-      "published": "2026-11-29T20:13:56+00:00",
-      "score": 12
-    },
-    {
       "title": "Einhell Professional Ponceuse ...mm, sans batterie ni chargeur) - down 7.66% (10,56€) to 127,27€ from 137,83€",
       "link": "https://fr.camelcamelcamel.com/product/B0BS3H5SHL",
       "price": "10,56€",
@@ -60,6 +50,16 @@
       "source": "camelcamelcamel",
       "published": "2026-11-29T14:52:27+00:00",
       "score": 12
+    },
+    {
+      "title": "Abattant de toilettes Villeroy...e en D – Blanc alpin, brillant - down 18.73% (40,33€) to 174,99€ from 215,32€",
+      "link": "https://fr.camelcamelcamel.com/product/B07TCYHHJC",
+      "price": "40,33€",
+      "discount": 73,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-11-28T22:13:55+00:00",
+      "score": 12
     }
   ],
   "categories": [
@@ -69,17 +69,17 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "150° - Abonnement au Google Play Pass à 1€/mois pendant 3 mois (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/80-abonnement-play-pass-3474047",
-          "price": "1€",
-          "discount": 80,
-          "merchant": "Google Play",
+          "title": "103° - [Prime] Monopoly Star Wars Heroes vs villains nintendo switch 2",
+          "link": "https://www.dealabs.com/bons-plans/prime-monopoly-star-wars-heroes-vs-villains-nintendo-switch-2-3474721",
+          "price": "12,01€",
+          "discount": null,
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-29T20:12:32+00:00",
-          "score": 12
+          "published": "2026-11-29T22:15:33+00:00",
+          "score": 11
         },
         {
-          "title": "119° - LEGO SEGA 40926 - Console SEGA Mega Drive , 479 pièces",
+          "title": "175° - LEGO SEGA 40926 - Console SEGA Mega Drive , 479 pièces",
           "link": "https://www.dealabs.com/bons-plans/lego-sega-40926-console-sega-mega-drive-479-pieces-3474802",
           "price": "31,99€",
           "discount": 20,
@@ -89,7 +89,7 @@
           "score": 11
         },
         {
-          "title": "120° - Camera Nintendo switch 2",
+          "title": "125° - Camera Nintendo switch 2",
           "link": "https://www.dealabs.com/bons-plans/camera-nintendo-switch-2-officiel-3473625",
           "price": "24,99€",
           "discount": null,
@@ -99,14 +99,14 @@
           "score": 11
         },
         {
-          "title": "132° - Elder Scrolls V : Skyrim sur Nintendo Switch 2 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/elder-scrolls-v-skyrim-switch-2-dematerialise-3471502",
+          "title": "157° - Avatar Frontiers of Pandora Edition D’entre Les Cendres Sur Ps5",
+          "link": "https://www.dealabs.com/bons-plans/avatar-frontiers-of-pandora-edition-dentre-les-cendres-sur-ps5-3474730",
           "price": "19,99€",
           "discount": null,
-          "merchant": "Nintendo",
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-29T20:30:53+00:00",
-          "score": 11
+          "published": "2026-11-29T20:52:16+00:00",
+          "score": 8
         }
       ]
     },
@@ -173,26 +173,6 @@
           "score": 22
         },
         {
-          "title": "Resonance : A Plague Tale Legacy sur PS5",
-          "link": "https://www.dealabs.com/bons-plans/resonance-a-plague-tale-legacy-sur-ps5-vendu-et-expedie-par-amazon-3474762",
-          "price": "29,99€",
-          "discount": 50,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-29T19:29:32+00:00",
-          "score": 18
-        },
-        {
-          "title": "Cronos The New Dawn sur PS5 ou Nintendo Switch 2 - retrait en magasin",
-          "link": "https://www.dealabs.com/bons-plans/cronos-the-new-dawn-sur-ps5-ou-nintendo-switch-2-en-magasin-3474389",
-          "price": "19,99€",
-          "discount": null,
-          "merchant": "Micromania Zing",
-          "source": "Dealabs",
-          "published": "2026-11-29T09:58:50+00:00",
-          "score": 17
-        },
-        {
           "title": "Hogwarts Legacy: L'Héritage de Poudlard sur Xbox Series X|S et PC (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-sur-xbox-series-xs-et-pc-dematerialise-3474776",
           "price": "7,49€",
@@ -201,6 +181,26 @@
           "source": "Dealabs",
           "published": "2026-11-29T19:49:02+00:00",
           "score": 16
+        },
+        {
+          "title": "Mortal Kombat 11 sur Xbox One, Xbox Series X|S et PC (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/mortal-kombat-11-sur-xbox-one-xbox-series-xs-et-pc-dematerialise-3474772",
+          "price": "4,99€",
+          "discount": 90,
+          "merchant": "Xbox Store",
+          "source": "Dealabs",
+          "published": "2026-11-29T19:46:03+00:00",
+          "score": 16
+        },
+        {
+          "title": "Volant Logitech G920 ou G29 + Levier de vitesse offert + une paire de gants offerte",
+          "link": "https://www.dealabs.com/bons-plans/pack-logitech-g29-g920-pedalier-3-pedales-levier-de-vitesse-gants-trueforce-a-16199-eur-au-lieu-de-42497-eur-62-3474602",
+          "price": "179,99€",
+          "discount": 62,
+          "merchant": "Logitech G",
+          "source": "Dealabs",
+          "published": "2026-11-29T14:46:25+00:00",
+          "score": 15
         }
       ]
     },
@@ -240,13 +240,13 @@
           "score": 5
         },
         {
-          "title": "Bureau Électrique Réglable en Hauteur Vasagle - 160 x 80 cm, Support d'Écran, Tiroir, USB-C, marron (vendeur tiers)",
-          "link": "https://www.dealabs.com/bons-plans/bureau-electrique-reglable-en-hauteur-vasagle-160-x-80-cm-support-decran-tiroir-usb-c-marron-vendeur-tiers-3474738",
-          "price": "119,31€",
+          "title": "Reconditionné : Aspirateur anti-acariens Jigoo J200 - 13 000 Pa, Lampe UV, Air chaud à 60°C, Écran LED",
+          "link": "https://www.dealabs.com/bons-plans/reconditionne-aspirateur-anti-acariens-jigoo-j200-13-000-pa-lampe-uv-air-chaud-a-60c-ecran-led-3474861",
+          "price": "29€",
           "discount": null,
-          "merchant": "Amazon",
+          "merchant": "Geekbuying",
           "source": "Dealabs",
-          "published": "2026-11-29T18:52:11+00:00",
+          "published": "2026-11-29T22:21:28+00:00",
           "score": 4
         }
       ]
