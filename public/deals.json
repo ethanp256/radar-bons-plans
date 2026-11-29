@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-11-28T23:37:03+00:00",
+  "updated_at": "2026-11-29T00:53:00+00:00",
   "external": [
-    {
-      "title": "130° - Samsung Galaxy Book6 Edge 16\" – 3K 120Hz OLED Touch, Snapdragon X2 Elite (18-Core), 16GB RAM, 512GB SSD, Wi-Fi 7, Win 11 (effektiv 924.62€)",
-      "link": "https://www.mydealz.de/deals/samsung-galaxy-book6-edge-16-120hz-oled-touch-snapdragon-x2-elite-18-core-16gb-ram-512gb-ssd-wi-fi-7-win-11-effektiv-92462eur-2884801",
-      "price": "974€",
-      "discount": null,
-      "merchant": "Cyberport",
-      "source": "mydealz",
-      "published": "2026-11-28T21:36:58+00:00",
-      "score": 15
-    },
     {
       "title": "Hama Support Mural TV Pivotant...âbles, Chevilles Fischer) Noir - down 4.93% (1,57€) to 30,26€ from 31,83€",
       "link": "https://fr.camelcamelcamel.com/product/B0CP8629NQ",
@@ -22,7 +12,7 @@
       "score": 14
     },
     {
-      "title": "186° - Expert 29€ oder Prime 29,99€ Astro Bot PS5 inkl. Versand PlayStation 5",
+      "title": "271° - Expert 29€ oder Prime 29,99€ Astro Bot PS5 inkl. Versand PlayStation 5",
       "link": "https://www.mydealz.de/deals/expert-29eur-oder-prime-2999eur-astro-bot-ps5-inkl-versand-playstation-5-2885025",
       "price": "29€",
       "discount": null,
@@ -60,6 +50,16 @@
       "source": "camelcamelcamel",
       "published": "2026-11-28T20:21:56+00:00",
       "score": 12
+    },
+    {
+      "title": "Villeroy & Boch Finion Abattan...ctangulaire, blanc pierre, mat - down 22.66% (55,39€) to 189,10€ from 244,49€",
+      "link": "https://fr.camelcamelcamel.com/product/B07T8RP2YV",
+      "price": "55,39€",
+      "discount": 66,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-11-28T20:21:36+00:00",
+      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,17 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "128° - PC Portable 15,6'' Lenovo IdeaPad Slim 3 FHD AMD Ryzen 5 40 8/256 Go SSD Windows 11, Azerty",
+          "title": "113° - It Takes Two - Version numérique sur Xbox One et Xbox Series X|S (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/it-takes-two-version-numerique-sur-xbox-one-et-xbox-series-xs-dematerialise-3471718",
+          "price": "7,99€",
+          "discount": 80,
+          "merchant": "Xbox Store",
+          "source": "Dealabs",
+          "published": "2026-11-29T00:31:05+00:00",
+          "score": 16
+        },
+        {
+          "title": "141° - PC Portable 15,6'' Lenovo IdeaPad Slim 3 FHD AMD Ryzen 5 40 8/256 Go SSD Windows 11, Azerty",
           "link": "https://www.dealabs.com/bons-plans/lenovo-ideapad-slim-3-pc-portable-r5-8go-256go-sans-chargeur-3473803",
           "price": "399,99€",
           "discount": null,
@@ -79,7 +89,7 @@
           "score": 12
         },
         {
-          "title": "124° - Lot de 24 boîtes de pâtée pour chat Purina Gourmet Gold Cœur Doux au poulet – 85 g par boîte, 2,04 kg ( Prévoyez et Économisez)",
+          "title": "127° - Lot de 24 boîtes de pâtée pour chat Purina Gourmet Gold Cœur Doux au poulet – 85 g par boîte, 2,04 kg ( Prévoyez et Économisez)",
           "link": "https://www.dealabs.com/bons-plans/lot-de-24-boites-de-patee-pour-chat-purina-gourmet-gold-coeur-doux-au-poulet-85-g-par-boite-204-kg-prevoyez-et-economisez-3472847",
           "price": "11,69€",
           "discount": 42,
@@ -89,23 +99,13 @@
           "score": 10
         },
         {
-          "title": "117° - Marvel's Wolverine sur PS5 (Frontalier Belgique)",
-          "link": "https://www.dealabs.com/bons-plans/marvels-wolverine-ps5-frontalier-3472658",
-          "price": "39,99€",
+          "title": "105° - TV 65\" TCL 65P71K - QLED",
+          "link": "https://www.dealabs.com/bons-plans/tcl-65p71k-3474081",
+          "price": "399,99€",
           "discount": null,
-          "merchant": "Media Markt",
+          "merchant": "BUT",
           "source": "Dealabs",
-          "published": "2026-11-28T22:14:26+00:00",
-          "score": 10
-        },
-        {
-          "title": "125° - TV 85\" Hisense 85E7S - QLED, 4K UHD, 144 Hz (via 298.50 € cagnottés)",
-          "link": "https://www.dealabs.com/bons-plans/tv-85-hisense-85e7s-pro-qled-4k-uhd-144hz-hdr10-dolby-vision-iq-vrr-allm-freesync-premium-smart-tv-via-29850-eur-cagnottes-3471422",
-          "price": "696,50€",
-          "discount": null,
-          "merchant": "E.Leclerc",
-          "source": "Dealabs",
-          "published": "2026-11-28T22:50:58+00:00",
+          "published": "2026-11-29T00:48:47+00:00",
           "score": 8
         }
       ]
@@ -116,13 +116,13 @@
       "emoji": "💻",
       "deals": [
         {
-          "title": "SSD Interne M.2 NVMe 1 To Lexar Thor Pro - PCIe Gen 4.0, 6 000 Mo/s, compatible PS5 & PC (119,99€ après optimisation)",
-          "link": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-1-to-lexar-thor-pro-pcie-gen-40-6-000-mos-compatible-ps5-pc-11999eur-apres-optimisation-3474166",
-          "price": "149,99€",
+          "title": "PC de bureau - Ryzen 5 5500, 16 Go Ram DDR4, 500 Go SSD, RTX 5060, Alim 500W",
+          "link": "https://www.dealabs.com/bons-plans/pc-gamer-rtx-5060-ryzen-5-5500-16go-ddr4-3200mhz-500mo-ssd-nvme-alim-500w-6-ventilateurs-rgb-3474193",
+          "price": "869,99€",
           "discount": null,
-          "merchant": "Amazon",
+          "merchant": "JoyBuy",
           "source": "Dealabs",
-          "published": "2026-11-28T23:31:42+00:00",
+          "published": "2026-11-29T00:10:59+00:00",
           "score": 17
         },
         {
@@ -136,17 +136,17 @@
           "score": 16
         },
         {
-          "title": "PC Portable 15,6'' Lenovo IdeaPad Slim 3 15AMN8 - Full HD IPS, Ryzen 5 40, RAM 16 Go, SSD 512 Go, 47 Wh, Sans OS",
-          "link": "https://www.dealabs.com/bons-plans/pc-portable-156-lenovo-ideapad-slim-3-15amn8-full-hd-ips-ryzen-5-40-ram-16-go-ssd-512-go-47-wh-sans-os-3474092",
-          "price": "449,99€",
+          "title": "SSD Interne M.2 NVMe Lexar Thor Pro - 1 To (vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-1-to-lexar-thor-pro-pcie-gen-40-6-000-mos-compatible-ps5-pc-11999eur-apres-optimisation-3474166",
+          "price": "149,99€",
           "discount": null,
-          "merchant": "Cdiscount",
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-28T22:07:04+00:00",
-          "score": 15
+          "published": "2026-11-28T23:31:42+00:00",
+          "score": 11
         },
         {
-          "title": "SSD Interne M.2 NVMe 1 To MSI SPATIUM M461 - PCIe Gen 4.0, jusqu'à 5 000 Mo/s (119,91€ après optimisation)",
+          "title": "SSD Interne M.2 NVMe MSI Spatium M461 - 1 To",
           "link": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-1-to-msi-spatium-m461-pcie-gen-40-jusqua-5-000-mos-11991eur-apres-optimisation-3474164",
           "price": "149,90€",
           "discount": null,
@@ -183,6 +183,16 @@
           "score": 13
         },
         {
+          "title": "Moving Out sur Nintendo Switch (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/moving-out-sur-nintendo-switch-dematerialise-3474199",
+          "price": "2,49€",
+          "discount": null,
+          "merchant": "Nintendo",
+          "source": "Dealabs",
+          "published": "2026-11-29T00:28:52+00:00",
+          "score": 11
+        },
+        {
           "title": "Ape Out sur Nintendo Switch (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/ape-out-switch-3474139",
           "price": "1,99€",
@@ -190,16 +200,6 @@
           "merchant": "Nintendo",
           "source": "Dealabs",
           "published": "2026-11-28T23:11:49+00:00",
-          "score": 11
-        },
-        {
-          "title": "Caméra Konix compatible Nintendo Switch 2 - 1080p, Champ de Vision 120°, Inclinaison Ajustable",
-          "link": "https://www.dealabs.com/bons-plans/konix-camera-pour-console-nintendo-switch-2-resolution-1-080-px-champ-de-vision-120-inclinaison-ajustable-noir-3474029",
-          "price": "17,95€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-28T20:17:11+00:00",
           "score": 11
         }
       ]
