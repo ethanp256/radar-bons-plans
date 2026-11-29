@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T05:59:11+00:00",
+  "updated_at": "2026-11-29T07:09:26+00:00",
   "external": [
     {
       "title": "Hama Support Mural TV Pivotant...âbles, Chevilles Fischer) Noir - down 4.93% (1,57€) to 30,26€ from 31,83€",
@@ -10,6 +10,16 @@
       "source": "camelcamelcamel",
       "published": "2026-11-28T20:26:52+00:00",
       "score": 14
+    },
+    {
+      "title": "103° - [Müller] Let's Sing 2026 + 2 Mikrofone (PS5) für 34,99 € – Lieferung in die Filiale kostenlos",
+      "link": "https://www.mydealz.de/deals/muller-lets-sing-2026-2-mikrofone-ps5-fur-3499-eur-lieferung-in-die-filiale-kostenlos-2885047",
+      "price": "34,99€",
+      "discount": null,
+      "merchant": "Müller",
+      "source": "mydealz",
+      "published": "2026-11-29T07:03:31+00:00",
+      "score": 12
     },
     {
       "title": "Abattant de toilettes Villeroy...e en D – Blanc alpin, brillant - down 18.73% (40,33€) to 174,99€ from 215,32€",
@@ -50,16 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-11-28T20:21:36+00:00",
       "score": 12
-    },
-    {
-      "title": "Wera 05003744001 8790 HMB HF D...op à emmanchement, Jaune Clair - down 22.56% (4,35€) to 14,93€ from 19,28€",
-      "link": "https://fr.camelcamelcamel.com/product/B07B7VR5PL",
-      "price": "4,35€",
-      "discount": 56,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-28T20:10:33+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "142° - It Takes Two - Version numérique sur Xbox One et Xbox Series X|S (Dématérialisé)",
+          "title": "146° - It Takes Two - Version numérique sur Xbox One et Xbox Series X|S (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/it-takes-two-version-numerique-sur-xbox-one-et-xbox-series-xs-dematerialise-3471718",
           "price": "7,99€",
           "discount": 80,
@@ -79,17 +79,7 @@
           "score": 16
         },
         {
-          "title": "163° - PC Portable 15,6'' Lenovo IdeaPad Slim 3 FHD AMD Ryzen 5 40 8/256 Go SSD Windows 11, Azerty",
-          "link": "https://www.dealabs.com/bons-plans/lenovo-ideapad-slim-3-pc-portable-r5-8go-256go-sans-chargeur-3473803",
-          "price": "399,99€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-28T23:03:22+00:00",
-          "score": 12
-        },
-        {
-          "title": "183° - TV 65\" TCL 65P71K - QLED",
+          "title": "208° - TV 65\" TCL 65P71K - QLED",
           "link": "https://www.dealabs.com/bons-plans/tcl-65p71k-3474081",
           "price": "399,99€",
           "discount": null,
@@ -99,7 +89,7 @@
           "score": 8
         },
         {
-          "title": "120° - [Ulys] TV 55\" Samsung The Frame 2026 - 4K QLED (via Paypal)",
+          "title": "134° - [Ulys] TV 55\" Samsung The Frame 2026 - 4K QLED (via Paypal)",
           "link": "https://www.dealabs.com/bons-plans/ulys-tv-55-samsung-the-frame-4k-qled-2026-via-paypal-3466273",
           "price": "671,15€",
           "discount": null,
@@ -107,6 +97,16 @@
           "source": "Dealabs",
           "published": "2026-11-29T00:19:06+00:00",
           "score": 7
+        },
+        {
+          "title": "131° - Cafetière à capsules L'Or Barista Original Philips LM8012/60 Noire (via 12.99€ sur la carte et ODR de 5€)",
+          "link": "https://www.dealabs.com/bons-plans/cafetiere-a-capsules-lor-barista-original-lm801260-noire-philips-3472978",
+          "price": "46,99€",
+          "discount": 20,
+          "merchant": "Carrefour",
+          "source": "Dealabs",
+          "published": "2026-11-29T04:49:43+00:00",
+          "score": 6
         }
       ]
     },
@@ -126,7 +126,7 @@
           "score": 17
         },
         {
-          "title": "Shelly Smart Light Bundle (3 ampoules connectée et 1 switch connecté)",
+          "title": "Bundle Shelly Smart Light - 3 ampoules connectée et 1 switch connecté",
           "link": "https://www.dealabs.com/bons-plans/shelly-smart-light-bundle-3-ampoules-connectee-et-1-switch-connecte-3474234",
           "price": "15,80€",
           "discount": 60,
@@ -163,16 +163,6 @@
       "emoji": "🎮",
       "deals": [
         {
-          "title": "Pack - LOGITECH G - Casque filaire - G335 - PC, Mac, PS4, PS5, Xbox, Switch - Noir + Manette sans fil - Midnight Black - PS5 et PC",
-          "link": "https://www.dealabs.com/bons-plans/pack-logitech-g-casque-filaire-g335-pc-mac-ps4-ps5-xbox-switch-noir-manette-sans-fil-midnight-black-ps5-et-pc-3474231",
-          "price": "74,99€",
-          "discount": null,
-          "merchant": "Cdiscount",
-          "source": "Dealabs",
-          "published": "2026-11-29T04:20:13+00:00",
-          "score": 19
-        },
-        {
           "title": "Volant + Pédalier G923 - pour PS5, PS4 et PC",
           "link": "https://www.dealabs.com/bons-plans/logitech-g-g923-volant-de-course-et-pedales-pour-playstation-pc-3473720",
           "price": "214€",
@@ -193,13 +183,23 @@
           "score": 13
         },
         {
-          "title": "Moving Out sur Nintendo Switch (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/moving-out-sur-nintendo-switch-dematerialise-3474199",
-          "price": "2,49€",
+          "title": "Toy Story : Retro Roundup ! + Toy Story 3 Complete Edition Double Pack sur Nintendo Switch",
+          "link": "https://www.dealabs.com/bons-plans/toy-story-retro-roundup-toy-story-3-complete-edition-double-pack-switch-atari-3474245",
+          "price": "24,99€",
           "discount": null,
-          "merchant": "Nintendo",
+          "merchant": "Carrefour",
           "source": "Dealabs",
-          "published": "2026-11-29T00:28:52+00:00",
+          "published": "2026-11-29T06:08:29+00:00",
+          "score": 11
+        },
+        {
+          "title": "Pack LOGITECH G335 + Manette PS5 - Casque filaire Noir + manette sans fil Midnight Black",
+          "link": "https://www.dealabs.com/bons-plans/pack-logitech-g-casque-filaire-g335-pc-mac-ps4-ps5-xbox-switch-noir-manette-sans-fil-midnight-black-ps5-et-pc-3474231",
+          "price": "74,99€",
+          "discount": null,
+          "merchant": "Cdiscount",
+          "source": "Dealabs",
+          "published": "2026-11-29T04:20:13+00:00",
           "score": 11
         }
       ]
