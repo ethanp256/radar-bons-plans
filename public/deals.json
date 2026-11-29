@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:41:06+00:00",
+  "updated_at": "2026-11-29T17:40:19+00:00",
   "external": [
     {
       "title": "LEGO Technic Batmobile Tumbler...on dès 12 Ans ou Fan Ado 42239 - down 4.73% (6,61€) to 132,99€ from 139,60€",
@@ -22,16 +22,6 @@
       "score": 14
     },
     {
-      "title": "Hama Support Mural TV Pivotant...âbles, Chevilles Fischer) Noir - down 4.93% (1,57€) to 30,26€ from 31,83€",
-      "link": "https://fr.camelcamelcamel.com/product/B0CP8629NQ",
-      "price": "1,57€",
-      "discount": 93,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-28T20:26:52+00:00",
-      "score": 14
-    },
-    {
       "title": "LEGO Technic La moto Ducati Desmo450 MX Factory 42238 - down 4.31% (1,80€) to 39,99€ from 41,79€",
       "link": "https://fr.camelcamelcamel.com/product/B0GGSN9TB3",
       "price": "1,80€",
@@ -42,13 +32,13 @@
       "score": 13
     },
     {
-      "title": "109° - HSN Blackfriday Deal",
-      "link": "https://www.mydealz.de/deals/hsn-blackfriday-deal-2884224",
-      "price": "4,86€",
-      "discount": 50,
-      "merchant": "HSN",
-      "source": "mydealz",
-      "published": "2026-11-29T15:09:30+00:00",
+      "title": "Einhell Professional Ponceuse ...mm, sans batterie ni chargeur) - down 7.66% (10,56€) to 127,27€ from 137,83€",
+      "link": "https://fr.camelcamelcamel.com/product/B0BS3H5SHL",
+      "price": "10,56€",
+      "discount": 66,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-11-29T16:46:00+00:00",
       "score": 12
     },
     {
@@ -60,6 +50,16 @@
       "source": "camelcamelcamel",
       "published": "2026-11-29T14:52:27+00:00",
       "score": 12
+    },
+    {
+      "title": "Abattant de toilettes Villeroy...e en D – Blanc alpin, brillant - down 18.73% (40,33€) to 174,99€ from 215,32€",
+      "link": "https://fr.camelcamelcamel.com/product/B07TCYHHJC",
+      "price": "40,33€",
+      "discount": 73,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-11-28T22:13:55+00:00",
+      "score": 12
     }
   ],
   "categories": [
@@ -69,17 +69,17 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "234° - Lot de 16 Briques d'1L de Lait Vitaminé Viva Candia (0,85€/L)",
-          "link": "https://www.dealabs.com/bons-plans/lot-de-16-briques-d1l-de-lait-vitamine-viva-candia-085eurl-3474469",
-          "price": "13,71€",
-          "discount": 50,
-          "merchant": "Auchan",
+          "title": "146° - Captain Tsubasa: Rise of New Champions sur Nintendo Switch (dématérialisé )",
+          "link": "https://www.dealabs.com/bons-plans/captain-tsubasa-rise-of-new-champions-sur-switch-1i2-dematerialise-3474567",
+          "price": "4,79€",
+          "discount": null,
+          "merchant": "Nintendo",
           "source": "Dealabs",
-          "published": "2026-11-29T15:04:48+00:00",
-          "score": 12
+          "published": "2026-11-29T16:44:52+00:00",
+          "score": 11
         },
         {
-          "title": "143° - Console Sony Playstation 5 Standard Slim (Sélection de magasins - via 30€ sur la carte)",
+          "title": "257° - Console Sony Playstation 5 Standard Slim (Sélection de magasins - via 30€ sur la carte)",
           "link": "https://www.dealabs.com/bons-plans/console-sony-playstation-5-standard-slim-selection-de-magasins-via-bon-dachat-30eur-3474645",
           "price": "619,99€",
           "discount": null,
@@ -89,23 +89,23 @@
           "score": 11
         },
         {
-          "title": "130° - [MACIF] TV 55\" LG OLED55C64LA - OLED, C6, 165hz, 2026 (Nouveau client + Newsletter 936.43€)",
+          "title": "118° - [Macif] TV 83\" LG OLED evo AI C6 2026 OLED83C64LA - 4K, Smart TV",
+          "link": "https://www.dealabs.com/bons-plans/tv-oled-lg-c6-83-3473600",
+          "price": "2 159,10€",
+          "discount": 5,
+          "merchant": "LG",
+          "source": "Dealabs",
+          "published": "2026-11-29T17:17:33+00:00",
+          "score": 10
+        },
+        {
+          "title": "151° - [MACIF] TV 55\" LG OLED55C64LA - OLED, C6, 165hz, 2026 (Nouveau client + Newsletter 936.43€)",
           "link": "https://www.dealabs.com/bons-plans/macif-tv-55-lg-oled55c64la-oled-c6-165hz-2026-nouveau-client-newsletter-93643eur-3474289",
           "price": "1 044,81€",
           "discount": null,
           "merchant": "LG",
           "source": "Dealabs",
           "published": "2026-11-29T15:28:51+00:00",
-          "score": 9
-        },
-        {
-          "title": "155° - TV 65\" LG OLED65C6 - OLED Evo, 4K UHD, 165Hz, HDR10, Dolby Vision, VRR & ALLM, FreeSync Premium / G-Sync, Smart TV",
-          "link": "https://www.dealabs.com/bons-plans/tv-65-lg-oled65c6-oled-evo-4k-uhd-165hz-hdr10-dolby-vision-vrr-allm-freesync-premium-g-sync-smart-tv-3474348",
-          "price": "1 333,12€",
-          "discount": null,
-          "merchant": "Icoza",
-          "source": "Dealabs",
-          "published": "2026-11-29T15:09:11+00:00",
           "score": 9
         }
       ]
@@ -193,14 +193,14 @@
           "score": 14
         },
         {
-          "title": "Darksiders II Deathinitive Edition sur Nintendo Switch (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/darksiders-ii-deathinitive-edition-sur-nintendo-switch-dematerialise-3474661",
-          "price": "5,99€",
+          "title": "Hollow Knight Silksong sur PS5 & Xbox Series X",
+          "link": "https://www.dealabs.com/bons-plans/hollow-knight-silksong-sur-ps5-xbox-series-x-3474687",
+          "price": "31,50€",
           "discount": null,
-          "merchant": "Nintendo",
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-29T16:28:08+00:00",
-          "score": 11
+          "published": "2026-11-29T17:19:30+00:00",
+          "score": 12
         }
       ]
     },
@@ -220,23 +220,13 @@
           "score": 14
         },
         {
-          "title": "Batterie 8 Pièces Revêtement Anti-adhésif Ingenio Emotion",
+          "title": "Batterie 8 Pièces Revêtement Anti-adhésif Ingenio Emotion (Via 37,5€ sur la carte)",
           "link": "https://www.dealabs.com/bons-plans/50-de-reduction-sur-une-selection-de-produits-tefal-ex-batterie-8-pieces-revetement-anti-adhesif-ingenio-emotion-via-50-fidelite-3474547",
           "price": "37,50€",
           "discount": 50,
           "merchant": "Carrefour",
           "source": "Dealabs",
           "published": "2026-11-29T13:39:18+00:00",
-          "score": 12
-        },
-        {
-          "title": "Sélection d'articles Emma en promotion (Ex: Matelas Emma Original Lite 140x190 cm)",
-          "link": "https://www.dealabs.com/bons-plans/selections-dartices-emma-en-promotion-ex-matelas-emma-original-lite-3470282",
-          "price": "386,82€",
-          "discount": 50,
-          "merchant": "Emma Matelas",
-          "source": "Dealabs",
-          "published": "2026-11-29T08:02:00+00:00",
           "score": 12
         },
         {
@@ -248,6 +238,16 @@
           "source": "Dealabs",
           "published": "2026-11-29T08:51:22+00:00",
           "score": 10
+        },
+        {
+          "title": "Thermomètre Hygromètre Bluetooth Govee (Vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/thermometre-hygrometre-bluetooth-govee-vendeur-tiers-3474457",
+          "price": "9,99€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-11-29T11:23:09+00:00",
+          "score": 3
         }
       ]
     }
