@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T23:40:25+00:00",
+  "updated_at": "2026-11-30T00:59:04+00:00",
   "external": [
     {
       "title": "LEGO Technic Batmobile Tumbler...on dès 12 Ans ou Fan Ado 42239 - down 4.73% (6,61€) to 132,99€ from 139,60€",
@@ -12,6 +12,16 @@
       "score": 17
     },
     {
+      "title": "104° - [Amazon] Corsair K65 Plus Wireless Tastatur | 75%, MLX Red, Hot-Swap, 2,4GHz + Bluetooth, DE-Layout | 89€ (Vsk-frei)",
+      "link": "https://www.mydealz.de/deals/amazon-corsair-k65-plus-wireless-75-mlx-red-hot-swap-24ghz-bluetooth-de-layout-89eur-vsk-frei-2880249",
+      "price": "89€",
+      "discount": 75,
+      "merchant": "Amazon",
+      "source": "mydealz",
+      "published": "2026-11-29T23:48:53+00:00",
+      "score": 15
+    },
+    {
       "title": "Sony BRAVIA Theatre Sub 8, Cai...00/ A7100, SA-SW8, modèle 2026 - down 11.93% (83,38€) to 615,62€ from 699,00€",
       "link": "https://fr.camelcamelcamel.com/product/B0GT16P3YS",
       "price": "83,38€",
@@ -22,6 +32,26 @@
       "score": 14
     },
     {
+      "title": "170° - Death Stranding 2: On the Beach ►19,99€ | Disc | PlayStation 5 (PS5) | Physisch | Otto Up+",
+      "link": "https://www.mydealz.de/deals/death-stranding-2-on-the-beach-disc-playstation-5-ps5-physisch-ottoup-2885713",
+      "price": "19,99€",
+      "discount": null,
+      "merchant": "OTTO",
+      "source": "mydealz",
+      "published": "2026-11-30T00:06:07+00:00",
+      "score": 13
+    },
+    {
+      "title": "274° - Astro Bot ~ 24,99€ | PlayStation 5 (PS5) | Otto Up+",
+      "link": "https://www.mydealz.de/deals/astro-bot-2499eur-playstation-5-otto-up-2885707",
+      "price": "24,99€",
+      "discount": null,
+      "merchant": "OTTO",
+      "source": "mydealz",
+      "published": "2026-11-29T23:44:09+00:00",
+      "score": 13
+    },
+    {
       "title": "LEGO Technic La moto Ducati Desmo450 MX Factory 42238 - down 4.31% (1,80€) to 39,99€ from 41,79€",
       "link": "https://fr.camelcamelcamel.com/product/B0GGSN9TB3",
       "price": "1,80€",
@@ -30,36 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-11-29T15:56:46+00:00",
       "score": 13
-    },
-    {
-      "title": "111° - Samsung 9100 PRO NVMe M.2 SSD, 1 TB, PCIe 5.0, 14.700 MB/s Lesen, 13.300 MB/s Schreiben, Festplatte für Gaming (5% TCB)",
-      "link": "https://www.mydealz.de/deals/samsung-9100-pro-nvme-m2-ssd-1-tb-pcie-50-14700-mbs-lesen-13300-mbs-schreiben-festplatte-fur-gaming-5-tcb-2885661",
-      "price": "184,99€",
-      "discount": 5,
-      "merchant": "Cyberport",
-      "source": "mydealz",
-      "published": "2026-11-29T23:29:43+00:00",
-      "score": 12
-    },
-    {
-      "title": "ACT Lecteur de Carte Eid Belgi...d'identité 2, Power LED AC6020 - down 4.59% (1,38€) to 28,69€ from 30,07€",
-      "link": "https://fr.camelcamelcamel.com/product/B09L8GM1H1",
-      "price": "1,38€",
-      "discount": 59,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-29T23:15:25+00:00",
-      "score": 12
-    },
-    {
-      "title": "Einhell Professional Ponceuse ...mm, sans batterie ni chargeur) - down 7.66% (10,56€) to 127,27€ from 137,83€",
-      "link": "https://fr.camelcamelcamel.com/product/B0BS3H5SHL",
-      "price": "10,56€",
-      "discount": 66,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-29T16:46:00+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,17 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "107° - [Prime] Monopoly Star Wars Heroes vs villains nintendo switch 2",
+          "title": "137° - Pack Console Nintendo Switch + le jeu Mario Kart 8 Deluxe - Espace culturel Leclerc, Concarneau et Saint Etienne du Rouvray (29, 76)",
+          "link": "https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-le-jeu-mario-kart-8-deluxe-3474841",
+          "price": "179€",
+          "discount": null,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-11-30T00:21:12+00:00",
+          "score": 11
+        },
+        {
+          "title": "121° - [Prime] Monopoly Star Wars Heroes vs villains nintendo switch 2",
           "link": "https://www.dealabs.com/bons-plans/prime-monopoly-star-wars-heroes-vs-villains-nintendo-switch-2-3474721",
           "price": "12,01€",
           "discount": null,
@@ -79,7 +89,7 @@
           "score": 11
         },
         {
-          "title": "244° - LEGO SEGA 40926 - Console SEGA Mega Drive , 479 pièces",
+          "title": "251° - LEGO SEGA 40926 - Console SEGA Mega Drive , 479 pièces",
           "link": "https://www.dealabs.com/bons-plans/lego-sega-40926-console-sega-mega-drive-479-pieces-3474802",
           "price": "31,99€",
           "discount": 20,
@@ -89,7 +99,7 @@
           "score": 11
         },
         {
-          "title": "133° - Casque sans fil Bluetooth à réduction de bruit Sennheiser Momentum 4 Wireless - Noir",
+          "title": "138° - Casque sans fil Bluetooth à réduction de bruit Sennheiser Momentum 4 Wireless - Noir",
           "link": "https://www.dealabs.com/bons-plans/casque-sans-fil-bluetooth-a-reduction-de-bruit-sennheiser-momentum-4-wireless-noir-3473174",
           "price": "155,47€",
           "discount": null,
@@ -97,16 +107,6 @@
           "source": "Dealabs",
           "published": "2026-11-29T21:32:01+00:00",
           "score": 5
-        },
-        {
-          "title": "124° - Platine Vinyle Sony PS-LX3BT - Bluetooth, Connexion sans fil, Lecture entièrement automatique (Via Générateur de Code en Description)",
-          "link": "https://www.dealabs.com/bons-plans/sony-ps-lx3bt-platine-connexion-sans-fil-lecture-entierement-automatique-3469303",
-          "price": "170,10€",
-          "discount": null,
-          "merchant": "Sony",
-          "source": "Dealabs",
-          "published": "2026-11-29T22:25:07+00:00",
-          "score": 4
         }
       ]
     },
