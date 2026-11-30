@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T00:59:04+00:00",
+  "updated_at": "2026-11-30T02:24:25+00:00",
   "external": [
     {
       "title": "LEGO Technic Batmobile Tumbler...on dès 12 Ans ou Fan Ado 42239 - down 4.73% (6,61€) to 132,99€ from 139,60€",
@@ -32,23 +32,13 @@
       "score": 14
     },
     {
-      "title": "170° - Death Stranding 2: On the Beach ►19,99€ | Disc | PlayStation 5 (PS5) | Physisch | Otto Up+",
+      "title": "200° - Death Stranding 2: On the Beach ►19,99€ | Disc | PlayStation 5 (PS5) | Physisch | Otto Up+",
       "link": "https://www.mydealz.de/deals/death-stranding-2-on-the-beach-disc-playstation-5-ps5-physisch-ottoup-2885713",
       "price": "19,99€",
       "discount": null,
       "merchant": "OTTO",
       "source": "mydealz",
       "published": "2026-11-30T00:06:07+00:00",
-      "score": 13
-    },
-    {
-      "title": "274° - Astro Bot ~ 24,99€ | PlayStation 5 (PS5) | Otto Up+",
-      "link": "https://www.mydealz.de/deals/astro-bot-2499eur-playstation-5-otto-up-2885707",
-      "price": "24,99€",
-      "discount": null,
-      "merchant": "OTTO",
-      "source": "mydealz",
-      "published": "2026-11-29T23:44:09+00:00",
       "score": 13
     },
     {
@@ -60,6 +50,16 @@
       "source": "camelcamelcamel",
       "published": "2026-11-29T15:56:46+00:00",
       "score": 13
+    },
+    {
+      "title": "ACT Lecteur de Carte Eid Belgi...d'identité 2, Power LED AC6020 - down 4.59% (1,38€) to 28,69€ from 30,07€",
+      "link": "https://fr.camelcamelcamel.com/product/B09L8GM1H1",
+      "price": "1,38€",
+      "discount": 59,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-11-29T23:15:25+00:00",
+      "score": 12
     }
   ],
   "categories": [
@@ -69,17 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "137° - Pack Console Nintendo Switch + le jeu Mario Kart 8 Deluxe - Espace culturel Leclerc, Concarneau et Saint Etienne du Rouvray (29, 76)",
-          "link": "https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-le-jeu-mario-kart-8-deluxe-3474841",
-          "price": "179€",
-          "discount": null,
-          "merchant": "E.Leclerc",
-          "source": "Dealabs",
-          "published": "2026-11-30T00:21:12+00:00",
-          "score": 11
-        },
-        {
-          "title": "121° - [Prime] Monopoly Star Wars Heroes vs villains nintendo switch 2",
+          "title": "123° - [Prime] Monopoly Star Wars Heroes vs villains nintendo switch 2",
           "link": "https://www.dealabs.com/bons-plans/prime-monopoly-star-wars-heroes-vs-villains-nintendo-switch-2-3474721",
           "price": "12,01€",
           "discount": null,
@@ -89,7 +79,7 @@
           "score": 11
         },
         {
-          "title": "251° - LEGO SEGA 40926 - Console SEGA Mega Drive , 479 pièces",
+          "title": "267° - LEGO SEGA 40926 - Console SEGA Mega Drive , 479 pièces",
           "link": "https://www.dealabs.com/bons-plans/lego-sega-40926-console-sega-mega-drive-479-pieces-3474802",
           "price": "31,99€",
           "discount": 20,
@@ -99,14 +89,24 @@
           "score": 11
         },
         {
-          "title": "138° - Casque sans fil Bluetooth à réduction de bruit Sennheiser Momentum 4 Wireless - Noir",
-          "link": "https://www.dealabs.com/bons-plans/casque-sans-fil-bluetooth-a-reduction-de-bruit-sennheiser-momentum-4-wireless-noir-3473174",
-          "price": "155,47€",
+          "title": "109° - Lego Star Wars 75449 - Pack de Combat Le Siège de Mandalore",
+          "link": "https://www.dealabs.com/bons-plans/lego-star-wars-75449-pack-de-combat-le-siege-de-mandalore-3474409",
+          "price": "12€",
           "discount": null,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-29T21:32:01+00:00",
-          "score": 5
+          "published": "2026-11-30T01:31:09+00:00",
+          "score": 7
+        },
+        {
+          "title": "103° - Jouet Lego City 60373 Le Bateau de Sauvetage des Pompiers ou Le Food-Truck de Frites 60488 (via 3.5€ cagnottés)",
+          "link": "https://www.dealabs.com/bons-plans/lego-city-60373-le-bateau-de-sauvetage-des-pompiers-via-350eur-cagnottes-3468138",
+          "price": "10,49€",
+          "discount": null,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-11-30T00:55:58+00:00",
+          "score": 7
         }
       ]
     },
@@ -193,14 +193,14 @@
           "score": 16
         },
         {
-          "title": "Volant Logitech G920 ou G29 + Levier de vitesse offert + une paire de gants offerte",
-          "link": "https://www.dealabs.com/bons-plans/pack-logitech-g29-g920-pedalier-3-pedales-levier-de-vitesse-gants-trueforce-a-16199-eur-au-lieu-de-42497-eur-62-3474602",
-          "price": "179,99€",
-          "discount": 62,
-          "merchant": "Logitech G",
+          "title": "Pack Console Nintendo Switch + le jeu Mario Kart 8 Deluxe - Espace culturel Leclerc, Concarneau et Saint Etienne du Rouvray (29, 76)",
+          "link": "https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-le-jeu-mario-kart-8-deluxe-3474841",
+          "price": "179€",
+          "discount": null,
+          "merchant": "E.Leclerc",
           "source": "Dealabs",
-          "published": "2026-11-29T14:46:25+00:00",
-          "score": 15
+          "published": "2026-11-29T21:34:04+00:00",
+          "score": 12
         }
       ]
     },
@@ -230,16 +230,6 @@
           "score": 7
         },
         {
-          "title": "Couteau de chef Victorinox Fibrox 20cm (vendeur tiers)",
-          "link": "https://www.dealabs.com/bons-plans/couteau-de-chef-victorinox-fibrox-20cm-3474708",
-          "price": "32,90€",
-          "discount": 15,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-29T17:47:42+00:00",
-          "score": 5
-        },
-        {
           "title": "Reconditionné : Aspirateur anti-acariens Jigoo J200 - 13 000 Pa, Lampe UV, Air chaud à 60°C, Écran LED",
           "link": "https://www.dealabs.com/bons-plans/reconditionne-aspirateur-anti-acariens-jigoo-j200-13-000-pa-lampe-uv-air-chaud-a-60c-ecran-led-3474861",
           "price": "29€",
@@ -247,6 +237,16 @@
           "merchant": "Geekbuying",
           "source": "Dealabs",
           "published": "2026-11-29T22:21:28+00:00",
+          "score": 4
+        },
+        {
+          "title": "Bureau Électrique Réglable en Hauteur Vasagle - 160 x 80 cm, Support d'Écran, Tiroir, USB-C, marron (vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/bureau-electrique-reglable-en-hauteur-vasagle-160-x-80-cm-support-decran-tiroir-usb-c-marron-vendeur-tiers-3474738",
+          "price": "119,31€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-11-29T18:52:11+00:00",
           "score": 4
         }
       ]
