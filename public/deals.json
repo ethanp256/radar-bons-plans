@@ -1,15 +1,35 @@
 {
-  "updated_at": "2026-11-30T21:50:44+00:00",
+  "updated_at": "2026-11-30T23:02:44+00:00",
   "external": [
     {
-      "title": "155° - LEGO PlayStation Bauset für Erwachsene 72306 | ggf. CB -11% Müller Geschenkgutscheine effektiver Endpreis ca. 113 €",
-      "link": "https://www.mydealz.de/deals/lego-playstation-bauset-fur-erwachsene-72306-ggf-cb-11-muller-geschenkgutscheine-effektiver-endpreis-ca-113-eur-2885805",
-      "price": "127,20€",
-      "discount": 11,
-      "merchant": "Müller",
+      "title": "118° - Farmagia (PS5 / PlayStation 5, Monster-Farm-RPG, dt. Untertitel) für 18,45 € inkl. Versand [Coolshop]",
+      "link": "https://www.mydealz.de/deals/farmagia-ps5-playstation-5-monster-farm-rpg-dt-untertitel-fur-1845-eur-inkl-versand-coolshop-2886453",
+      "price": "18,45€",
+      "discount": null,
+      "merchant": "Coolshop",
       "source": "mydealz",
-      "published": "2026-11-30T20:38:53+00:00",
-      "score": 14
+      "published": "2026-11-30T22:57:00+00:00",
+      "score": 13
+    },
+    {
+      "title": "130° - [Corporate Benefits] Heide Park Resort - 50% auf flexible Frühbucher-Tageskarten für die Saison 2027",
+      "link": "https://www.mydealz.de/deals/corporate-benefits-heide-park-resort-50-auf-flexible-fruhbucher-tageskarten-fur-die-saison-2027-2886130",
+      "price": "32€",
+      "discount": 50,
+      "merchant": "Heide Park",
+      "source": "mydealz",
+      "published": "2026-11-30T22:11:21+00:00",
+      "score": 12
+    },
+    {
+      "title": "Trimits Kits de Broderie - Kit...ls, Aiguille & Support - Plage - down 19.94% (3,11€) to 12,49€ from 15,60€",
+      "link": "https://fr.camelcamelcamel.com/product/B0CL4RRKP2",
+      "price": "3,11€",
+      "discount": 94,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-11-30T21:54:25+00:00",
+      "score": 12
     },
     {
       "title": "Dunlop 549P073 Médiators Flow ...andard Grip 0,73mm sachet de 6 - down 39.52% (4,90€) to 7,50€ from 12,40€",
@@ -40,26 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-11-30T21:38:25+00:00",
       "score": 12
-    },
-    {
-      "title": "Park Tool Haken, Ecrin pour Mo... Adulte, Bleu, Einheitsgröße - - down 69.81% (11,86€) to 5,13€ from 16,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B009F96U7Y",
-      "price": "11,86€",
-      "discount": 81,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-30T21:18:50+00:00",
-      "score": 12
-    },
-    {
-      "title": "deuter Weybridge 20+5 Sacoche de Porte-Bagage, étanche - down 13.64% (11,24€) to 71,16€ from 82,40€",
-      "link": "https://fr.camelcamelcamel.com/product/B0C7L4M9PN",
-      "price": "11,24€",
-      "discount": 64,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-30T21:18:44+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,17 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "122° - PC gamer fixe prémonté - Intel Core i5-14400F, RTX 5070 12 Go, 16 Go RAM DDR4, SSD NVMe 480 Go, Win11",
-          "link": "https://www.dealabs.com/bons-plans/pc-gamer-premonte-intel-core-i5-14400f-rtx-5070-12-go-16-go-ram-ddr4-ssd-nvme-480-go-3475216",
-          "price": "1 507,99€",
-          "discount": null,
-          "merchant": "JoyBuy",
-          "source": "Dealabs",
-          "published": "2026-11-30T21:06:57+00:00",
-          "score": 20
-        },
-        {
-          "title": "111° - Figurines Stranger Things Lego - Onze, Max, Démogorgon et Holly",
+          "title": "112° - Figurines Stranger Things Lego - Onze, Max, Démogorgon et Holly",
           "link": "https://www.dealabs.com/bons-plans/figurines-lego-de-onze-max-demogorgon-et-holly-3473363",
           "price": "27,99€",
           "discount": 30,
@@ -89,7 +79,17 @@
           "score": 13
         },
         {
-          "title": "106° - Astérix & Obélix Baffez-les tous sur Nintendo Switch (Dématérialisé)",
+          "title": "109° - Dragon Quest I & II HD-2D Remake sur Nintendo Switch 2 (Sélection de magasins)",
+          "link": "https://www.dealabs.com/bons-plans/dragon-quest-i-ii-hd-2d-remake-sur-nintendo-switch-2-selection-de-magasins-3475026",
+          "price": "33,68€",
+          "discount": null,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-11-30T21:59:33+00:00",
+          "score": 11
+        },
+        {
+          "title": "128° - Astérix & Obélix Baffez-les tous sur Nintendo Switch (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/asterix-obelix-baffez-les-tous-sur-nintendo-switch-dematerialise-3472653",
           "price": "4,99€",
           "discount": null,
@@ -99,7 +99,7 @@
           "score": 11
         },
         {
-          "title": "107° - Ninja Gaiden Ragebound sur Nintendo Switch",
+          "title": "112° - Ninja Gaiden Ragebound sur Nintendo Switch",
           "link": "https://www.dealabs.com/bons-plans/ninja-gaiden-ragebound-nintendo-switch-3473081",
           "price": "20,99€",
           "discount": null,
@@ -126,16 +126,6 @@
           "score": 19
         },
         {
-          "title": "PC Portable 16\" Acer Predator PHN16-I31-95PT - IPS 180 Hz, i9 14900HX, 32 Go RAM DDR5, RTX 5070, SSD 512 Go, Windows 11",
-          "link": "https://www.dealabs.com/bons-plans/pc-portable-acer-3475572",
-          "price": "2 099,99€",
-          "discount": null,
-          "merchant": "Boulanger",
-          "source": "Dealabs",
-          "published": "2026-11-30T17:34:57+00:00",
-          "score": 13
-        },
-        {
           "title": "Écouteurs clip Soundcore C50i",
           "link": "https://www.dealabs.com/bons-plans/soundcore-c50i-ecouteurs-clip-flexbiles-et-confortables-3475702",
           "price": "35,99€",
@@ -153,6 +143,16 @@
           "merchant": "Darty",
           "source": "Dealabs",
           "published": "2026-11-30T21:09:27+00:00",
+          "score": 12
+        },
+        {
+          "title": "[ULYS/Orange bleue] TV 55\" LG OLED55C64LA - OLED, C6, 165hz, 2026",
+          "link": "https://www.dealabs.com/bons-plans/ulysorange-bleue-tv-55-lg-oled55c64la-oled-c6-165hz-2026-3475616",
+          "price": "936,43€",
+          "discount": 15,
+          "merchant": "LG",
+          "source": "Dealabs",
+          "published": "2026-11-30T18:40:39+00:00",
           "score": 12
         }
       ]
