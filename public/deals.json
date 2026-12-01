@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-01T09:31:37+00:00",
+  "updated_at": "2026-12-01T12:03:29+00:00",
   "external": [
+    {
+      "title": "Sebamed Baby l'oréal Shampoing 500 ml - down 46.84% (13,17€) to 14,95€ from 28,12€",
+      "link": "https://fr.camelcamelcamel.com/product/B008KKZVWE",
+      "price": "13,17€",
+      "discount": 84,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-01T10:48:24+00:00",
+      "score": 12
+    },
     {
       "title": "PETER THOMAS ROTH Water Drench...ic Cloud Hydra Gel Eye Patches - down 29.66% (16,30€) to 38,65€ from 54,95€",
       "link": "https://fr.camelcamelcamel.com/product/B00YP3RZAG",
@@ -50,16 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-01T03:07:31+00:00",
       "score": 12
-    },
-    {
-      "title": "Émetteur sans Fil supplémentai...20, WL-20L, WL-50 & Katana-Air - down 15.65% (21,90€) to 118,00€ from 139,90€",
-      "link": "https://fr.camelcamelcamel.com/product/B07DVZH2LN",
-      "price": "21,90€",
-      "discount": 65,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-01T03:01:34+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,43 +69,43 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "377° - PC Portable 13\" Apple MacBook Neo - Puce A18 Pro, RAM 8 Go, SSD 256 Go (Via 139,8€ en Bon d'Achat) - La Montagne (44)",
-          "link": "https://www.dealabs.com/bons-plans/pc-portable-13-apple-macbook-neo-puce-a18-pro-8-go-ram-256-go-ssd-via-13980eur-en-bon-dchat-hyper-u-la-montagne-44-3475869",
-          "price": "559,20€",
+          "title": "108° - Lego Icons 72306 PlayStation",
+          "link": "https://www.dealabs.com/bons-plans/lego-72306-playstation-3475983",
+          "price": "129,99€",
           "discount": null,
-          "merchant": "Magasins U",
+          "merchant": "tsoto",
           "source": "Dealabs",
-          "published": "2026-12-01T07:12:57+00:00",
+          "published": "2026-12-01T11:40:23+00:00",
           "score": 12
         },
         {
-          "title": "149° - Mouse: P.I. For Hire sur Nintendo Switch 2",
-          "link": "https://www.dealabs.com/bons-plans/mouse-pi-for-hire-sur-switch-2-3475744",
-          "price": "28,24€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-01T08:44:15+00:00",
-          "score": 11
-        },
-        {
-          "title": "160° - Lot de 32 Rouleaux de Papier Hygiénique Lotus Confort (0,20€/rouleau - Via 4,27€ sur la Carte de Fidélité)",
-          "link": "https://www.dealabs.com/bons-plans/lot-de-32-rouleaux-de-papier-hygienique-lotus-confort-soit-020eurrouleau-via-427eur-sur-carte-fidelite-3475855",
-          "price": "6,40€",
-          "discount": 40,
-          "merchant": "Intermarché",
-          "source": "Dealabs",
-          "published": "2026-12-01T08:58:16+00:00",
-          "score": 10
-        },
-        {
-          "title": "108° - The Karate Kid sur PS5",
-          "link": "https://www.dealabs.com/bons-plans/jeu-ps5-the-karate-kid-3474888",
-          "price": "12,90€",
+          "title": "118° - Console Sony Playstation 5 Standard Slim (Sélection de magasins)",
+          "link": "https://www.dealabs.com/bons-plans/ps5-649-stock-en-magasin-03-allier-et-37-indre-et-loire-3469895",
+          "price": "649€",
           "discount": null,
           "merchant": "E.Leclerc",
           "source": "Dealabs",
-          "published": "2026-12-01T09:00:50+00:00",
+          "published": "2026-12-01T11:50:09+00:00",
+          "score": 11
+        },
+        {
+          "title": "100° - [PS+] Children of Morta: Complete Edition sur PS4 & PS5 (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/ps-children-of-morta-complete-edition-sur-ps4-ps5-dematerialise-3475802",
+          "price": "2,69€",
+          "discount": null,
+          "merchant": "PlayStation Store",
+          "source": "Dealabs",
+          "published": "2026-12-01T12:00:07+00:00",
+          "score": 10
+        },
+        {
+          "title": "102° - Uncharted Legacy of Thieves Collection sur PS5",
+          "link": "https://www.dealabs.com/bons-plans/uncharted-legacy-of-thieves-collection-jeu-ps5-3476079",
+          "price": "16,99€",
+          "discount": null,
+          "merchant": "Cdiscount",
+          "source": "Dealabs",
+          "published": "2026-12-01T12:01:06+00:00",
           "score": 8
         }
       ]
@@ -116,44 +116,44 @@
       "emoji": "💻",
       "deals": [
         {
-          "title": "[Précommande] Console Sony Playstation 5 - avec 2 Manettes DualSense PS5, Casque filaire Turtle Beach Atlas 200, Wolverine & Gran Turismo 7",
-          "link": "https://www.dealabs.com/bons-plans/pack-ps5-3475985",
-          "price": "914,95€",
+          "title": "Pc de bureau Black Oreo - Ryzen 5 5500F, Rx 6600, 16 Go RAM DDR4, SSD 500 Go, sans OS",
+          "link": "https://www.dealabs.com/bons-plans/pc-gamer-black-oreo-ryzen-5-5500f-rx-6600-16go-ddr4-ssd-500go-sans-os-3476113",
+          "price": "779€",
           "discount": null,
-          "merchant": "Micromania Zing",
+          "merchant": "Déclic Info",
           "source": "Dealabs",
-          "published": "2026-12-01T08:50:39+00:00",
-          "score": 18
+          "published": "2026-12-01T11:32:58+00:00",
+          "score": 13
         },
         {
-          "title": "PC Portable 17,3\" Full HD Lenovo IPS3, Intel Core 3 304, 8 Go RAM, 256 Go SSD",
-          "link": "https://www.dealabs.com/bons-plans/pc-portable-lenovo-ips3-173-full-hd-intel-core-3-304-8-go-ram-256-go-ssd-3475997",
-          "price": "449€",
-          "discount": null,
+          "title": "30% sur une sélection TV Philips et LG sur la carte Leclerc Wintzenheim (68)",
+          "link": "https://www.dealabs.com/bons-plans/30-sur-une-selection-tele-philips-et-lg-avec-la-carte-leclerc-3476057",
+          "price": null,
+          "discount": 30,
           "merchant": "E.Leclerc",
           "source": "Dealabs",
-          "published": "2026-12-01T09:05:51+00:00",
-          "score": 8
+          "published": "2026-12-01T10:09:37+00:00",
+          "score": 9
         },
         {
-          "title": "[Clients Red By SFR] Smartphone 6,3\" Google Pixel 11 - RAM 12 Go, 256 Go (Via 100€ de Bonus Reprise, 110€ d'ODR sur Facture & 100€ d'ODR)",
-          "link": "https://www.dealabs.com/bons-plans/clients-red-by-sfr-smartphone-63-google-pixel-11-512-go-noir-volcanique-via-bonus-reprise-100eur-et-odr-de-110eur-et-100-odr-google-3475862",
-          "price": "349€",
+          "title": "Écosystème Apple : jusqu'à 158€ remboursés sur facture pour l'achat d'un iPhone et d'accessoires Apple chez Orange",
+          "link": "https://www.dealabs.com/bons-plans/ecosysteme-apple-jusqua-158-eur-rembourses-pour-lachat-dun-iphone-et-daccessoires-apple-chez-orange-3476116",
+          "price": "158€",
           "discount": null,
-          "merchant": "RED by SFR",
+          "merchant": "Orange",
           "source": "Dealabs",
-          "published": "2026-12-01T07:22:53+00:00",
-          "score": 8
+          "published": "2026-12-01T11:47:45+00:00",
+          "score": 7
         },
         {
-          "title": "10€ de réduction dès 49€ d'achat & 49€ dès 199€ sur une sélection de produits",
-          "link": "https://www.dealabs.com/bons-plans/10eur-de-reduction-des-49eur-dachat-49eur-des-199eur-sur-une-selection-de-produits-3475923",
-          "price": "10€",
-          "discount": 25,
-          "merchant": "JoyBuy",
+          "title": "34% sur une sélection de smartphones Motorola en Ticket Leclerc",
+          "link": "https://www.dealabs.com/bons-plans/34-sur-une-selection-de-smartphones-motorola-3476052",
+          "price": null,
+          "discount": 34,
+          "merchant": "E.Leclerc",
           "source": "Dealabs",
-          "published": "2026-12-01T07:48:45+00:00",
-          "score": 7
+          "published": "2026-12-01T11:16:04+00:00",
+          "score": 6
         }
       ]
     },
@@ -162,6 +162,26 @@
       "name": "Gaming",
       "emoji": "🎮",
       "deals": [
+        {
+          "title": "Toy Story 3 Complete & Retro Roundup Double Pack sur PS5 ou Nintendo Switch (Sélection de magasins)",
+          "link": "https://www.dealabs.com/bons-plans/toy-story-3-complete-retro-roundup-double-pack-sur-ps5-ou-nintendo-switch-3476049",
+          "price": "24,74€",
+          "discount": null,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-12-01T10:01:59+00:00",
+          "score": 17
+        },
+        {
+          "title": "Rayman: 30th Anniversary Edition sur PS5 ou Nintendo Switch",
+          "link": "https://www.dealabs.com/bons-plans/rayman-30th-anniversary-edition-sur-ps5-ou-nintendo-switch-3476027",
+          "price": "17,74€",
+          "discount": null,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-12-01T09:37:27+00:00",
+          "score": 17
+        },
         {
           "title": "Fortnite Battle Royale: Darkness Falls & Eternal Winter sur Nintendo Switch 2",
           "link": "https://www.dealabs.com/bons-plans/fortnite-battle-royale-darkness-fall-eternal-3475991",
@@ -173,33 +193,13 @@
           "score": 15
         },
         {
-          "title": "Manette sans fil Sony DualSense Playstation 5 - Blanc ou Noir, pour PS5, PC, MAC & Mobile",
-          "link": "https://www.dealabs.com/bons-plans/manette-sans-fil-dualsense-blanche-pour-ps5-pc-mac-et-mobile-3475807",
-          "price": "54,99€",
+          "title": "LEGO 72306 - Playstation",
+          "link": "https://www.dealabs.com/bons-plans/lego-playstation-72306-3476131",
+          "price": "129,90€",
           "discount": null,
-          "merchant": "PlayStation Store",
+          "merchant": "Alternate",
           "source": "Dealabs",
-          "published": "2026-12-01T06:34:01+00:00",
-          "score": 15
-        },
-        {
-          "title": "Hela: of Mice & Magic Harmony Edition sur Nintendo Switch 2 (Sélection de magasins)",
-          "link": "https://www.dealabs.com/bons-plans/hela-of-mice-magic-harmony-edition-nintendo-switch-2-3475843",
-          "price": "26,95€",
-          "discount": null,
-          "merchant": "E.Leclerc",
-          "source": "Dealabs",
-          "published": "2026-12-01T06:07:00+00:00",
-          "score": 12
-        },
-        {
-          "title": "theHunter: Call of the Wild sur PC (Dématérialisé - Steam)",
-          "link": "https://www.dealabs.com/bons-plans/thehunter-call-of-the-wild-sur-pc-dematerialise-steam-3475818",
-          "price": "2,92€",
-          "discount": 85,
-          "merchant": "Steam",
-          "source": "Dealabs",
-          "published": "2026-12-01T04:18:02+00:00",
+          "published": "2026-12-01T11:46:39+00:00",
           "score": 12
         }
       ]
