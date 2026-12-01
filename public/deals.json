@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T23:02:44+00:00",
+  "updated_at": "2026-12-01T01:25:01+00:00",
   "external": [
     {
-      "title": "118° - Farmagia (PS5 / PlayStation 5, Monster-Farm-RPG, dt. Untertitel) für 18,45 € inkl. Versand [Coolshop]",
+      "title": "120° - Farmagia (PS5 / PlayStation 5, Monster-Farm-RPG, dt. Untertitel) für 18,45 € inkl. Versand [Coolshop]",
       "link": "https://www.mydealz.de/deals/farmagia-ps5-playstation-5-monster-farm-rpg-dt-untertitel-fur-1845-eur-inkl-versand-coolshop-2886453",
       "price": "18,45€",
       "discount": null,
@@ -10,16 +10,6 @@
       "source": "mydealz",
       "published": "2026-11-30T22:57:00+00:00",
       "score": 13
-    },
-    {
-      "title": "130° - [Corporate Benefits] Heide Park Resort - 50% auf flexible Frühbucher-Tageskarten für die Saison 2027",
-      "link": "https://www.mydealz.de/deals/corporate-benefits-heide-park-resort-50-auf-flexible-fruhbucher-tageskarten-fur-die-saison-2027-2886130",
-      "price": "32€",
-      "discount": 50,
-      "merchant": "Heide Park",
-      "source": "mydealz",
-      "published": "2026-11-30T22:11:21+00:00",
-      "score": 12
     },
     {
       "title": "Trimits Kits de Broderie - Kit...ls, Aiguille & Support - Plage - down 19.94% (3,11€) to 12,49€ from 15,60€",
@@ -60,6 +50,16 @@
       "source": "camelcamelcamel",
       "published": "2026-11-30T21:38:25+00:00",
       "score": 12
+    },
+    {
+      "title": "Park Tool Haken, Ecrin pour Mo... Adulte, Bleu, Einheitsgröße - - down 69.81% (11,86€) to 5,13€ from 16,99€",
+      "link": "https://fr.camelcamelcamel.com/product/B009F96U7Y",
+      "price": "11,86€",
+      "discount": 81,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-11-30T21:18:50+00:00",
+      "score": 12
     }
   ],
   "categories": [
@@ -69,17 +69,17 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "112° - Figurines Stranger Things Lego - Onze, Max, Démogorgon et Holly",
-          "link": "https://www.dealabs.com/bons-plans/figurines-lego-de-onze-max-demogorgon-et-holly-3473363",
-          "price": "27,99€",
-          "discount": 30,
-          "merchant": "Lego",
+          "title": "110° - [Précommande] Xenoblade Chronicles 3 sur Nintendo Switch 2",
+          "link": "https://www.dealabs.com/bons-plans/xenoblade-chronicles-3-nintendo-switch-2-edition-3475428",
+          "price": "51,49€",
+          "discount": null,
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-30T21:21:02+00:00",
-          "score": 13
+          "published": "2026-12-01T00:37:47+00:00",
+          "score": 11
         },
         {
-          "title": "109° - Dragon Quest I & II HD-2D Remake sur Nintendo Switch 2 (Sélection de magasins)",
+          "title": "118° - Dragon Quest I & II HD-2D Remake sur Nintendo Switch 2 (Sélection de magasins)",
           "link": "https://www.dealabs.com/bons-plans/dragon-quest-i-ii-hd-2d-remake-sur-nintendo-switch-2-selection-de-magasins-3475026",
           "price": "33,68€",
           "discount": null,
@@ -89,24 +89,24 @@
           "score": 11
         },
         {
-          "title": "128° - Astérix & Obélix Baffez-les tous sur Nintendo Switch (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/asterix-obelix-baffez-les-tous-sur-nintendo-switch-dematerialise-3472653",
+          "title": "152° - Dead Island 2 sur PS4/PS5 (extensions en promotion - dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/dead-island-2-ps4ps5-ou-extensions-en-promotion-dematerialise-3475700",
           "price": "4,99€",
           "discount": null,
-          "merchant": "Nintendo",
+          "merchant": "PlayStation Store",
           "source": "Dealabs",
-          "published": "2026-11-30T21:41:58+00:00",
-          "score": 11
+          "published": "2026-11-30T23:07:32+00:00",
+          "score": 10
         },
         {
-          "title": "112° - Ninja Gaiden Ragebound sur Nintendo Switch",
-          "link": "https://www.dealabs.com/bons-plans/ninja-gaiden-ragebound-nintendo-switch-3473081",
-          "price": "20,99€",
-          "discount": null,
-          "merchant": "Amazon",
+          "title": "154° - Jouet Lego Icons 11376 - Ford Model T",
+          "link": "https://www.dealabs.com/bons-plans/lego-icons-11376-ford-model-t-3475633",
+          "price": "79,99€",
+          "discount": 14,
+          "merchant": "Cultura",
           "source": "Dealabs",
-          "published": "2026-11-30T21:41:39+00:00",
-          "score": 11
+          "published": "2026-11-30T21:50:44+00:00",
+          "score": 9
         }
       ]
     },
@@ -115,16 +115,6 @@
       "name": "High-Tech",
       "emoji": "💻",
       "deals": [
-        {
-          "title": "PC portable 16\" Gigabyte Gaming A16 3VHK3FR894SH 165HZ AMD Ryzen 7 16 Go Ram 1 TO SSD Nvidia Geforce RTX 5060 - Noir Acier",
-          "link": "https://www.dealabs.com/bons-plans/gigabyte-gaming-a16-3vhk3fr894sh-16-165hz-amd-ryzen-7-16-go-ram-1-to-ssd-nvidia-geforce-rtx-5060-noir-acier-3475613",
-          "price": "1 080,42€",
-          "discount": 10,
-          "merchant": "Darty",
-          "source": "Dealabs",
-          "published": "2026-11-30T18:37:32+00:00",
-          "score": 19
-        },
         {
           "title": "Écouteurs clip Soundcore C50i",
           "link": "https://www.dealabs.com/bons-plans/soundcore-c50i-ecouteurs-clip-flexbiles-et-confortables-3475702",
@@ -146,14 +136,24 @@
           "score": 12
         },
         {
-          "title": "[ULYS/Orange bleue] TV 55\" LG OLED55C64LA - OLED, C6, 165hz, 2026",
-          "link": "https://www.dealabs.com/bons-plans/ulysorange-bleue-tv-55-lg-oled55c64la-oled-c6-165hz-2026-3475616",
-          "price": "936,43€",
-          "discount": 15,
-          "merchant": "LG",
+          "title": "SSD Interne Fikwot NVMe - 1 To, M.2 PCIe 4.0 Jusqu’à 7100 Mo/s (Vendeur Tiers)",
+          "link": "https://www.dealabs.com/bons-plans/fikwot-nvme-1to-ssd-m2-pcie-40-jusqua-7100-mos-3475780",
+          "price": "148,18€",
+          "discount": null,
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-30T18:40:39+00:00",
-          "score": 12
+          "published": "2026-12-01T00:30:03+00:00",
+          "score": 11
+        },
+        {
+          "title": "Smartphone 6.8\" Google Pixel 11 Pro XL 5G+ - 256 Go (Via Bonus Reprise de 250€ et ODR de 200€)",
+          "link": "https://www.dealabs.com/bons-plans/smartphone-google-pixel-11-pro-xl-5g-256-go-via-bonus-reprise-250eur-et-odr-200eur-3475786",
+          "price": "749€",
+          "discount": null,
+          "merchant": "Orange",
+          "source": "Dealabs",
+          "published": "2026-12-01T00:39:57+00:00",
+          "score": 8
         }
       ]
     },
@@ -193,13 +193,13 @@
           "score": 13
         },
         {
-          "title": "[Précommande] Hela Harmony Edition sur Nintendo Switch 2",
-          "link": "https://www.dealabs.com/bons-plans/precommande-hela-harmony-edition-sur-nintendo-switch-2-3475508",
-          "price": "26,95€",
+          "title": "It Takes Two sur Nintendo Switch",
+          "link": "https://www.dealabs.com/bons-plans/it-takes-two-switch-jeu-video-francais-3475772",
+          "price": "27,99€",
           "discount": null,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-11-30T15:47:48+00:00",
+          "published": "2026-12-01T00:14:27+00:00",
           "score": 11
         }
       ]
