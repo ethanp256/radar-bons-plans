@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T01:25:01+00:00",
+  "updated_at": "2026-12-01T03:52:15+00:00",
   "external": [
     {
-      "title": "120° - Farmagia (PS5 / PlayStation 5, Monster-Farm-RPG, dt. Untertitel) für 18,45 € inkl. Versand [Coolshop]",
+      "title": "126° - Farmagia (PS5 / PlayStation 5, Monster-Farm-RPG, dt. Untertitel) für 18,45 € inkl. Versand [Coolshop]",
       "link": "https://www.mydealz.de/deals/farmagia-ps5-playstation-5-monster-farm-rpg-dt-untertitel-fur-1845-eur-inkl-versand-coolshop-2886453",
       "price": "18,45€",
       "discount": null,
@@ -10,6 +10,46 @@
       "source": "mydealz",
       "published": "2026-11-30T22:57:00+00:00",
       "score": 13
+    },
+    {
+      "title": "Sennheiser MKE 2, micro-cravat...s environnements - Noir (9831) - down 15.85% (58,19€) to 309,00€ from 367,19€",
+      "link": "https://fr.camelcamelcamel.com/product/B001S3Y1LC",
+      "price": "58,19€",
+      "discount": 85,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-01T03:07:31+00:00",
+      "score": 12
+    },
+    {
+      "title": "Émetteur sans Fil supplémentai...20, WL-20L, WL-50 & Katana-Air - down 15.65% (21,90€) to 118,00€ from 139,90€",
+      "link": "https://fr.camelcamelcamel.com/product/B07DVZH2LN",
+      "price": "21,90€",
+      "discount": 65,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-01T03:01:34+00:00",
+      "score": 12
+    },
+    {
+      "title": "Pyle Enceinte Bluetooth Puissa...D/USB/AUX Radio, Eclairage LED - down 10.87% (18,47€) to 151,52€ from 169,99€",
+      "link": "https://fr.camelcamelcamel.com/product/B08PL56VKG",
+      "price": "18,47€",
+      "discount": 87,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-01T01:38:52+00:00",
+      "score": 12
+    },
+    {
+      "title": "Behringer BD440 Microphone - P...theaters and studio recordings - down 11.77% (4,63€) to 34,70€ from 39,33€",
+      "link": "https://fr.camelcamelcamel.com/product/B09B6SWWJR",
+      "price": "4,63€",
+      "discount": 77,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-01T01:30:57+00:00",
+      "score": 12
     },
     {
       "title": "Trimits Kits de Broderie - Kit...ls, Aiguille & Support - Plage - down 19.94% (3,11€) to 12,49€ from 15,60€",
@@ -20,46 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-11-30T21:54:25+00:00",
       "score": 12
-    },
-    {
-      "title": "Dunlop 549P073 Médiators Flow ...andard Grip 0,73mm sachet de 6 - down 39.52% (4,90€) to 7,50€ from 12,40€",
-      "link": "https://fr.camelcamelcamel.com/product/B079X33LBQ",
-      "price": "4,90€",
-      "discount": 52,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-30T21:45:54+00:00",
-      "score": 12
-    },
-    {
-      "title": "GARDINIA Rideau à Passants Dis...aque, Vieux Rose, 140 x 175 cm - down 11.81% (2,44€) to 18,22€ from 20,66€",
-      "link": "https://fr.camelcamelcamel.com/product/B094JK9SRQ",
-      "price": "2,44€",
-      "discount": 81,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-30T21:44:16+00:00",
-      "score": 12
-    },
-    {
-      "title": "Furinno Simple étagère Ouverte...èques, 4 Niveaux, hêtre Vapeur - down 30.76% (23,27€) to 52,37€ from 75,64€",
-      "link": "https://fr.camelcamelcamel.com/product/B0F4XPFLYL",
-      "price": "23,27€",
-      "discount": 76,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-30T21:38:25+00:00",
-      "score": 12
-    },
-    {
-      "title": "Park Tool Haken, Ecrin pour Mo... Adulte, Bleu, Einheitsgröße - - down 69.81% (11,86€) to 5,13€ from 16,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B009F96U7Y",
-      "price": "11,86€",
-      "discount": 81,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-11-30T21:18:50+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "110° - [Précommande] Xenoblade Chronicles 3 sur Nintendo Switch 2",
+          "title": "115° - [Précommande] Xenoblade Chronicles 3 sur Nintendo Switch 2",
           "link": "https://www.dealabs.com/bons-plans/xenoblade-chronicles-3-nintendo-switch-2-edition-3475428",
           "price": "51,49€",
           "discount": null,
@@ -79,17 +79,7 @@
           "score": 11
         },
         {
-          "title": "118° - Dragon Quest I & II HD-2D Remake sur Nintendo Switch 2 (Sélection de magasins)",
-          "link": "https://www.dealabs.com/bons-plans/dragon-quest-i-ii-hd-2d-remake-sur-nintendo-switch-2-selection-de-magasins-3475026",
-          "price": "33,68€",
-          "discount": null,
-          "merchant": "E.Leclerc",
-          "source": "Dealabs",
-          "published": "2026-11-30T21:59:33+00:00",
-          "score": 11
-        },
-        {
-          "title": "152° - Dead Island 2 sur PS4/PS5 (extensions en promotion - dématérialisé)",
+          "title": "161° - Dead Island 2 sur PS4/PS5 (extensions en promotion - dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/dead-island-2-ps4ps5-ou-extensions-en-promotion-dematerialise-3475700",
           "price": "4,99€",
           "discount": null,
@@ -99,14 +89,24 @@
           "score": 10
         },
         {
-          "title": "154° - Jouet Lego Icons 11376 - Ford Model T",
-          "link": "https://www.dealabs.com/bons-plans/lego-icons-11376-ford-model-t-3475633",
-          "price": "79,99€",
-          "discount": 14,
-          "merchant": "Cultura",
+          "title": "102° - Lego Ideas 21356 - Le bateau à vapeur du Mississippi",
+          "link": "https://www.dealabs.com/bons-plans/le-bateau-a-vapeur-du-mississippi-21356-3472089",
+          "price": "263,99€",
+          "discount": null,
+          "merchant": "Lego",
           "source": "Dealabs",
-          "published": "2026-11-30T21:50:44+00:00",
-          "score": 9
+          "published": "2026-12-01T01:49:31+00:00",
+          "score": 7
+        },
+        {
+          "title": "118° - Smartphone 6,3\" Google Pixel 11 Pro - RAM 12 Go, 256 Go (Via ODR de 150€ et Bonus Reprise 200€)",
+          "link": "https://www.dealabs.com/bons-plans/smartphone-pixel-11-pro-5g-256-gonoir-volcanique-via-odr-150eur-et-bonus-reprise-200eur-3475777",
+          "price": "549€",
+          "discount": null,
+          "merchant": "Orange",
+          "source": "Dealabs",
+          "published": "2026-12-01T03:23:24+00:00",
+          "score": 6
         }
       ]
     },
@@ -183,16 +183,6 @@
           "score": 15
         },
         {
-          "title": "Manette sans fil Turtle Beach Rematch Donkey Kong sous licence officielle de Nintendo Switch / Switch 2",
-          "link": "https://www.dealabs.com/bons-plans/manette-sans-fil-turtle-beach-rematch-donkey-kong-sous-licence-officielle-de-nintendo-switch-switch-2-3475501",
-          "price": "24,99€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-11-30T15:39:13+00:00",
-          "score": 13
-        },
-        {
           "title": "It Takes Two sur Nintendo Switch",
           "link": "https://www.dealabs.com/bons-plans/it-takes-two-switch-jeu-video-francais-3475772",
           "price": "27,99€",
@@ -200,6 +190,16 @@
           "merchant": "Amazon",
           "source": "Dealabs",
           "published": "2026-12-01T00:14:27+00:00",
+          "score": 11
+        },
+        {
+          "title": "Nine Sols sur Nintendo Switch",
+          "link": "https://www.dealabs.com/bons-plans/nine-sols-nintendo-switch-3475760",
+          "price": "29,99€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-11-30T23:57:00+00:00",
           "score": 11
         }
       ]
