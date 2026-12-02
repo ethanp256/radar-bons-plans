@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:11:12+00:00",
+  "updated_at": "2026-12-02T07:09:32+00:00",
   "external": [
     {
       "title": "Turtle Beach Stealth 500 casque gaming sans fil, XBOX - down 16.67% (10,00€) to 49,99€ from 59,99€",
@@ -10,6 +10,16 @@
       "source": "camelcamelcamel",
       "published": "2026-12-02T03:41:54+00:00",
       "score": 19
+    },
+    {
+      "title": "Disque SSD Portable NVMe Thund...Aluminium (boîtier Uniquement) - down 30.36% (45,52€) to 104,43€ from 149,95€",
+      "link": "https://fr.camelcamelcamel.com/product/B0CPYQPCVP",
+      "price": "45,52€",
+      "discount": 36,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-02T04:28:50+00:00",
+      "score": 18
     },
     {
       "title": "Turtle Beach Stealth 500 Noir ...h pour PS5, PS4, PC and Mobile - down 21.85% (13,98€) to 49,99€ from 63,97€",
@@ -50,16 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-02T03:24:30+00:00",
       "score": 14
-    },
-    {
-      "title": "SANDISK Extreme Carte microSDH... vidéo 5.3K, C10, V30, U3, A2) - down 3.66% (1,50€) to 39,49€ from 40,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0G8LLXFJH",
-      "price": "1,50€",
-      "discount": 66,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-02T04:01:00+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,37 +69,37 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "138° - Toy Story 3 Complete & Retro Roundup Double Pack sur PS5 ou Nintendo Switch (Sélection de magasins)",
-          "link": "https://www.dealabs.com/bons-plans/toy-story-3-complete-retro-roundup-double-pack-sur-ps5-ou-nintendo-switch-3476049",
-          "price": "24,74€",
-          "discount": null,
-          "merchant": "E.Leclerc",
+          "title": "150° - Bundle Hogwarts Legacy + Harry Potter: Champions de Quidditch - Pack Édition Deluxe sur PS4 & PS5 (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/pack-hogwarts-legacy-deluxe-harry-potter-champions-de-quidditch-deluxe-sur-ps4-ps5-dematerialise-3476596",
+          "price": "9,99€",
+          "discount": 90,
+          "merchant": "PlayStation Store",
           "source": "Dealabs",
-          "published": "2026-12-01T22:26:08+00:00",
-          "score": 17
+          "published": "2026-12-02T00:39:37+00:00",
+          "score": 20
         },
         {
-          "title": "118° - [Précommande] Metroid Ravenous sur Nintendo Switch 2",
-          "link": "https://www.dealabs.com/bons-plans/precommande-metroid-ravenous-sur-switch-2-3443977",
-          "price": "59,99€",
+          "title": "144° - Set Mario Kart 8 Deluxe Pass Circuits Additionnels sur Nintendo Switch (Via 17,49€ sur la Carte fidélité)",
+          "link": "https://www.dealabs.com/bons-plans/set-mario-kart-8-deluxe-pass-circuits-additionnels-sur-nintendo-switch-via-1749eur-sur-la-carte-fidelite-3476751",
+          "price": "17,50€",
           "discount": null,
           "merchant": "Auchan",
           "source": "Dealabs",
-          "published": "2026-12-01T23:34:48+00:00",
+          "published": "2026-12-02T06:36:25+00:00",
           "score": 11
         },
         {
-          "title": "183° - Console Nintendo Switch Lite (Via Retrait Magasin & Via 15€ sur la Carte de Fidélité) - Marseille Bonneveine (13)",
-          "link": "https://www.dealabs.com/bons-plans/switch-lite-livraison-en-magasin-ou-achat-en-magasin-marseille-135e-apres-cagnottage-3476532",
-          "price": "135€",
+          "title": "192° - Nintendo Switch Sports sur Nintendo Switch (Sélection de Magasins - Via 25,89€ sur la Carte de Fidélité)",
+          "link": "https://www.dealabs.com/bons-plans/nintendo-switch-sports-sur-nintendo-switch-via-2589eur-sur-la-carte-fidelite-3476757",
+          "price": "11,10€",
           "discount": null,
-          "merchant": "Carrefour",
+          "merchant": "Auchan",
           "source": "Dealabs",
-          "published": "2026-12-01T22:22:07+00:00",
+          "published": "2026-12-02T06:30:56+00:00",
           "score": 11
         },
         {
-          "title": "120° - Mafia III : Édition Définitive sur PS4 & PS5 (Dématérialisé)",
+          "title": "142° - Mafia III : Édition Définitive sur PS4 & PS5 (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/mafia-iii-edition-definitive-plongez-dans-lunivers-sombre-de-new-bordeaux-3476419",
           "price": "5,99€",
           "discount": null,
@@ -136,16 +136,6 @@
           "score": 13
         },
         {
-          "title": "Écouteurs sans fil ouverts Huawei FreeClip 2 (38 h d'autonomie, IP57, multipoint) - noir",
-          "link": "https://www.dealabs.com/bons-plans/ecouteurs-ouverts-huawei-freeclip-2-38-h-dautonomie-ip57-multipoint-noir-3476593",
-          "price": "118,02€",
-          "discount": 40,
-          "merchant": "Amazon.es",
-          "source": "Dealabs",
-          "published": "2026-12-01T20:24:42+00:00",
-          "score": 10
-        },
-        {
           "title": "Ecran PC Gamer 27\" Lenovo Legion 27Q-10 - QD OLED QHD 240Hz 0,03ms HDR10 HDMI 2.1 AMD FreeSync",
           "link": "https://www.dealabs.com/bons-plans/ecran-pc-gamer-lenovo-legion-27q-10-27-qd-oled-qhd-240hz-003ms-hdr10-hdmi-21-amd-freesync-3476694",
           "price": "332,99€",
@@ -154,6 +144,16 @@
           "source": "Dealabs",
           "published": "2026-12-01T23:49:44+00:00",
           "score": 9
+        },
+        {
+          "title": "Smartphone 6.3\" Google pixel 11 Pro - 256Go (via ODR 150€)",
+          "link": "https://www.dealabs.com/bons-plans/google-pixel-11-pro-3476632",
+          "price": "745,88€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-01T21:06:58+00:00",
+          "score": 8
         }
       ]
     },
@@ -173,33 +173,33 @@
           "score": 20
         },
         {
-          "title": "Bundle Hogwarts Legacy + Harry Potter: Champions de Quidditch - Pack Édition Deluxe sur PS4 & PS5 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/pack-hogwarts-legacy-deluxe-harry-potter-champions-de-quidditch-deluxe-sur-ps4-ps5-dematerialise-3476596",
-          "price": "9,99€",
-          "discount": 90,
-          "merchant": "PlayStation Store",
+          "title": "Manette sans fil Turtle Beach Afterglow Wave - RGB, Bleu, pour Nintendo Switch 1/2, OLED, Lite",
+          "link": "https://www.dealabs.com/bons-plans/manette-sans-fil-turtle-beach-afterglow-wave-rgb-bleu-pour-nintendo-switch-12-oled-lite-3476696",
+          "price": "19,99€",
+          "discount": null,
+          "merchant": "Fnac",
           "source": "Dealabs",
-          "published": "2026-12-01T20:26:16+00:00",
-          "score": 20
+          "published": "2026-12-02T06:14:25+00:00",
+          "score": 16
         },
         {
-          "title": "PlayStation The Last of Us Part II Remastered PS5",
+          "title": "Manette Sony DualSense Playstation 5 - Cobalt Blue, pour PS5 ou PC",
+          "link": "https://www.dealabs.com/bons-plans/playstation-sony-manette-dualsense-cobalt-blue-3476738",
+          "price": "59,99€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-02T05:22:03+00:00",
+          "score": 16
+        },
+        {
+          "title": "PlayStation The Last of Us Part II Remastered sur PS5",
           "link": "https://www.dealabs.com/bons-plans/playstation-the-last-of-us-part-ii-remastered-ps5-3476732",
           "price": "25,94€",
           "discount": null,
           "merchant": "Amazon",
           "source": "Dealabs",
           "published": "2026-12-02T03:41:28+00:00",
-          "score": 13
-        },
-        {
-          "title": "Lego Horizon Adventures sur PS5",
-          "link": "https://www.dealabs.com/bons-plans/lego-horizon-adventures-sur-ps5-3476721",
-          "price": "9,87€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-02T02:01:15+00:00",
           "score": 13
         }
       ]
@@ -230,7 +230,7 @@
           "score": 12
         },
         {
-          "title": "Robot Roomba Plus 575 Combo + base AutoWash - Noir",
+          "title": "Robot Aspirateur Laveur Roomba Plus 575 Combo - avec Station Base AutoWash, Noir",
           "link": "https://www.dealabs.com/bons-plans/robot-roomba-plus-575-combo-base-autowash-noir-3476704",
           "price": "379€",
           "discount": 46,
