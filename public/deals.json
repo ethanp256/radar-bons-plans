@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T23:38:26+00:00",
+  "updated_at": "2026-12-02T01:46:39+00:00",
   "external": [
     {
-      "title": "118° - [IKEA Essen] Bis zu 70 % Rabatt auf VINTERFINT & STRÅLA + 10 % extra mit Shop & Go | Weihnachtsdeko ab 0,44 €",
+      "title": "122° - [IKEA Essen] Bis zu 70 % Rabatt auf VINTERFINT & STRÅLA + 10 % extra mit Shop & Go | Weihnachtsdeko ab 0,44 €",
       "link": "https://www.mydealz.de/deals/ikea-essen-bis-zu-70-rabatt-auf-vinterfint-strala-10-extra-mit-shop-go-weihnachtsdeko-ab-044-eur-2887128",
       "price": "0,44€",
       "discount": 70,
@@ -69,17 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "100° - Tony Hawk's Pro Skater 3 + 4 sur PS5 (via 19.99€ fidélité, Retrait magasin)",
-          "link": "https://www.dealabs.com/bons-plans/tony-hawks-pro-skater-3-4-ps5-retrait-magasin-3453574",
-          "price": "19,99€",
-          "discount": 50,
-          "merchant": "Auchan",
-          "source": "Dealabs",
-          "published": "2026-12-01T23:34:46+00:00",
-          "score": 18
-        },
-        {
-          "title": "117° - Toy Story 3 Complete & Retro Roundup Double Pack sur PS5 ou Nintendo Switch (Sélection de magasins)",
+          "title": "131° - Toy Story 3 Complete & Retro Roundup Double Pack sur PS5 ou Nintendo Switch (Sélection de magasins)",
           "link": "https://www.dealabs.com/bons-plans/toy-story-3-complete-retro-roundup-double-pack-sur-ps5-ou-nintendo-switch-3476049",
           "price": "24,74€",
           "discount": null,
@@ -89,7 +79,7 @@
           "score": 17
         },
         {
-          "title": "127° - 25% de réduction en fidélité sur une sélection LEGO - Ex : LEGO 77262 La Ford Mustang Hoonicorn V1 (via 4,75 € de fidélité)",
+          "title": "139° - 25% de réduction en fidélité sur une sélection LEGO - Ex : LEGO 77262 La Ford Mustang Hoonicorn V1 (via 4,75 € de fidélité)",
           "link": "https://www.dealabs.com/bons-plans/jusqua-25-de-fidelite-sur-une-selection-lego-ex-lego-77262-la-ford-mustang-hoonicorn-v1-de-1965-de-ken-block-via-475-eur-de-fidelite-3476406",
           "price": "14,24€",
           "discount": 25,
@@ -99,7 +89,7 @@
           "score": 12
         },
         {
-          "title": "101° - [Précommande] Metroid Ravenous sur Nintendo Switch 2",
+          "title": "113° - [Précommande] Metroid Ravenous sur Nintendo Switch 2",
           "link": "https://www.dealabs.com/bons-plans/precommande-metroid-ravenous-sur-switch-2-3443977",
           "price": "59,99€",
           "discount": null,
@@ -107,6 +97,16 @@
           "source": "Dealabs",
           "published": "2026-12-01T23:34:48+00:00",
           "score": 11
+        },
+        {
+          "title": "108° - Mafia III : Édition Définitive sur PS4 & PS5 (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/mafia-iii-edition-definitive-plongez-dans-lunivers-sombre-de-new-bordeaux-3476419",
+          "price": "5,99€",
+          "discount": null,
+          "merchant": "PlayStation Store",
+          "source": "Dealabs",
+          "published": "2026-12-02T00:31:37+00:00",
+          "score": 10
         }
       ]
     },
@@ -146,13 +146,13 @@
           "score": 10
         },
         {
-          "title": "Écran PC 27\" MSI MAG 274QP - QD-OLED X24, WQHD, 240Hz, HDR 0,03ms",
-          "link": "https://www.dealabs.com/bons-plans/ecran-pc-msi-mag-274qp-qd-oled-x24-27-wqhd-240hz-qd-oled-hdr-003ms-3476529",
-          "price": "395,70€",
+          "title": "Ecran PC Gamer 27\" Lenovo Legion 27Q-10 - QD OLED QHD 240Hz 0,03ms HDR10 HDMI 2.1 AMD FreeSync",
+          "link": "https://www.dealabs.com/bons-plans/ecran-pc-gamer-lenovo-legion-27q-10-27-qd-oled-qhd-240hz-003ms-hdr10-hdmi-21-amd-freesync-3476694",
+          "price": "332,99€",
           "discount": null,
-          "merchant": "PcComponentes",
+          "merchant": "Boulanger",
           "source": "Dealabs",
-          "published": "2026-12-01T19:29:51+00:00",
+          "published": "2026-12-01T23:49:44+00:00",
           "score": 9
         }
       ]
@@ -162,26 +162,6 @@
       "name": "Gaming",
       "emoji": "🎮",
       "deals": [
-        {
-          "title": "Mortal Kombat: Legacy Kollection sur Nintendo Switch 2 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/mortal-kombat-legacy-kollection-sur-nintendo-switch-2-dematerialise-3476345",
-          "price": "19,59€",
-          "discount": 60,
-          "merchant": "Nintendo",
-          "source": "Dealabs",
-          "published": "2026-12-01T15:43:59+00:00",
-          "score": 21
-        },
-        {
-          "title": "Mortal Kombat 1 : Definitive Edition sur PS5 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/mortal-kombat-1-definitive-edition-sur-ps5-dematerialise-3476286",
-          "price": "17,49€",
-          "discount": 75,
-          "merchant": "PlayStation Store",
-          "source": "Dealabs",
-          "published": "2026-12-01T14:28:42+00:00",
-          "score": 21
-        },
         {
           "title": "The Thing: Remastered sur PS4 & PS5 (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/the-thing-remastered-sur-ps4-ps5-dematerialise-3476600",
@@ -201,6 +181,26 @@
           "source": "Dealabs",
           "published": "2026-12-01T20:26:16+00:00",
           "score": 20
+        },
+        {
+          "title": "Pack gaming Logitech Volant de course et pédalier G29 Driving Force pour PS5/PS4/PC/Mac Noir + Casque Astro A10 Gen 2 Noir (via ODR de 40€)",
+          "link": "https://www.dealabs.com/bons-plans/pack-gaming-logitech-volant-de-course-et-pedalier-g29-driving-force-pour-ps5ps4pcmac-noir-casque-astro-a10-gen-2-noir-via-odr-de-40eur-3476706",
+          "price": "159,99€",
+          "discount": null,
+          "merchant": "Fnac",
+          "source": "Dealabs",
+          "published": "2026-12-02T00:48:14+00:00",
+          "score": 13
+        },
+        {
+          "title": "Console Nintendo Switch Lite (Via Retrait Magasin & Via 15€ sur la Carte de Fidélité) - Marseille Bonneveine (13)",
+          "link": "https://www.dealabs.com/bons-plans/switch-lite-livraison-en-magasin-ou-achat-en-magasin-marseille-135e-apres-cagnottage-3476532",
+          "price": "135€",
+          "discount": 10,
+          "merchant": "Carrefour",
+          "source": "Dealabs",
+          "published": "2026-12-01T20:18:17+00:00",
+          "score": 13
         }
       ]
     },
@@ -230,6 +230,16 @@
           "score": 12
         },
         {
+          "title": "Robot Roomba Plus 575 Combo + base AutoWash - Noir",
+          "link": "https://www.dealabs.com/bons-plans/robot-roomba-plus-575-combo-base-autowash-noir-3476704",
+          "price": "379€",
+          "discount": 46,
+          "merchant": "iRobot",
+          "source": "Dealabs",
+          "published": "2026-12-02T00:43:35+00:00",
+          "score": 11
+        },
+        {
           "title": "Multi-styler Dyson Airwrap i.d - Cheveux raides à ondulés ou bouclé à frisés, Rose Céramique",
           "link": "https://www.dealabs.com/bons-plans/airwrap-id-cheveux-raides-a-ondules-3476595",
           "price": "399€",
@@ -238,16 +248,6 @@
           "source": "Dealabs",
           "published": "2026-12-01T20:25:46+00:00",
           "score": 7
-        },
-        {
-          "title": "Livraison offerte sur toute la vente Stanley (sans minimum d'achat)",
-          "link": "https://www.dealabs.com/bons-plans/livraison-offerte-sur-toute-la-vente-stanley-sans-minimum-dachat-3476484",
-          "price": "59,98€",
-          "discount": 10,
-          "merchant": "Veepee",
-          "source": "Dealabs",
-          "published": "2026-12-01T18:42:21+00:00",
-          "score": 4
         }
       ]
     }
