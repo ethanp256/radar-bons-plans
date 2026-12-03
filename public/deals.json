@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-03T05:03:17+00:00",
+  "updated_at": "2026-12-03T08:18:29+00:00",
   "external": [
+    {
+      "title": "179° - Octopath Traveler II Nintendo Switch & Playstation 4 für 14,99€ (Thalia Bremen)",
+      "link": "https://www.mydealz.de/deals/octopath-traveler-ii-nintendo-switch-playstation-4-fur-1499eur-thalia-bremen-2888174",
+      "price": "14,99€",
+      "discount": null,
+      "merchant": "Thalia",
+      "source": "mydealz",
+      "published": "2026-12-03T07:54:02+00:00",
+      "score": 16
+    },
     {
       "title": "INSTAX Pack Mini Link 3 Nintendo Super Mario - down 37.34% (59,74€) to 100,23€ from 159,97€",
       "link": "https://fr.camelcamelcamel.com/product/B0FNW5PZ3H",
@@ -9,16 +19,6 @@
       "merchant": null,
       "source": "camelcamelcamel",
       "published": "2026-12-03T03:42:52+00:00",
-      "score": 13
-    },
-    {
-      "title": "213° - Chorus ~ 3,74€ | PS4 & PS5 | PlayStation 5 / PSN Store",
-      "link": "https://www.mydealz.de/deals/chorus-374eur-ps4-ps5-playstation-5-psn-store-2888018",
-      "price": "3,74€",
-      "discount": null,
-      "merchant": "PlayStation",
-      "source": "mydealz",
-      "published": "2026-12-02T22:05:42+00:00",
       "score": 13
     },
     {
@@ -69,44 +69,44 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "114° - Silent Hill 2 sur PS5 (via 35€ de fidélité - retrait dans une sélection de magasins)",
-          "link": "https://www.dealabs.com/bons-plans/silent-hill-2-remake-sur-ps5-via-35eur-de-fidelite-retrait-magasin-3476908",
-          "price": "35€",
-          "discount": 50,
-          "merchant": "Auchan",
-          "source": "Dealabs",
-          "published": "2026-12-03T00:36:37+00:00",
-          "score": 18
-        },
-        {
-          "title": "119° - LEGO Icons 72306 - Console PlayStation + LEGO Botanicals 10344 - Le bambou de la chance Offert",
-          "link": "https://www.dealabs.com/bons-plans/lego-icons-72306-console-playstation-lego-botanicals-10344-le-bambou-de-la-chance-offert-3477018",
-          "price": "139,99€",
-          "discount": 10,
-          "merchant": "KingDultes",
-          "source": "Dealabs",
-          "published": "2026-12-03T01:08:26+00:00",
-          "score": 14
-        },
-        {
-          "title": "138° - Luigi's Mansion 2 HD sur Nintendo Switch (Via 22,49€ sur la Carte fidélité)",
-          "link": "https://www.dealabs.com/bons-plans/luigis-mansion-2-hd-sur-nintendo-switch-via-2249eur-sur-la-carte-fidelite-3477434",
-          "price": "22,50€",
-          "discount": null,
-          "merchant": "Auchan",
-          "source": "Dealabs",
-          "published": "2026-12-03T03:25:59+00:00",
-          "score": 11
-        },
-        {
-          "title": "124° - Tomb Raider 1-3 Remastered Starring Lara Croft sur Nintendo Switch",
-          "link": "https://www.dealabs.com/bons-plans/tomb-raider-1-3-remastered-starring-lara-croft-switch-3477208",
-          "price": "19,61€",
+          "title": "159° - PC Portable 13\" Apple MacBook Neo 2026 - 8 Go de Ram, SSD 512 Go",
+          "link": "https://www.dealabs.com/bons-plans/apple-macbook-neo-2026-memoire-unifiee-8-go-ssd-512-go-3477293",
+          "price": "799€",
           "discount": null,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-12-03T00:04:19+00:00",
+          "published": "2026-12-03T07:02:02+00:00",
+          "score": 12
+        },
+        {
+          "title": "125° - Rayman Legends Retold sur Nintendo Switch 2",
+          "link": "https://www.dealabs.com/bons-plans/rayman-legends-retold-sur-nintendo-switch-2-3477463",
+          "price": "29,26€",
+          "discount": null,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-12-03T07:43:51+00:00",
           "score": 11
+        },
+        {
+          "title": "115° - Disney Dreamlight Valley: Cozy Edition sur PS5",
+          "link": "https://www.dealabs.com/bons-plans/disney-dreamlight-valley-cozy-edition-sur-ps5-3476709",
+          "price": "19,29€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-03T07:24:50+00:00",
+          "score": 8
+        },
+        {
+          "title": "185° - Volant Logitech G G29 Driving Force pour PS5, PS4, PC et Mac",
+          "link": "https://www.dealabs.com/bons-plans/logitech-g-g29-driving-force-volant-ps5-ps4-pc-et-mac-3477107",
+          "price": "169,99€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-03T06:34:19+00:00",
+          "score": 8
         }
       ]
     },
@@ -115,6 +115,16 @@
       "name": "High-Tech",
       "emoji": "💻",
       "deals": [
+        {
+          "title": "PC Portable 16\" MSI Hybride Prestige Flip - Nvidia RTX Spark N1X, RAM 32 Go DDR5, SSD 1 To, Tactile, OLED, Windows 11",
+          "link": "https://www.dealabs.com/bons-plans/pc-ia-locale-msi-hybride-prestige-flip-16-tactile-oled-nvidia-rtx-spark-n1x-cpu-20c-gpu-6144c-32-go-ddr5-ssd-1-to-3477550",
+          "price": "3 399,99€",
+          "discount": null,
+          "merchant": "Boulanger",
+          "source": "Dealabs",
+          "published": "2026-12-03T08:03:06+00:00",
+          "score": 18
+        },
         {
           "title": "PC Portable 16” Asus ROG Strix G16 G614FR-TS292W – Ryzen 9 9955HX, RTX 5070 Ti 140W, 16 Go DDR5, SSD 1 To, QHD+ 300 Hz, Win 11",
           "link": "https://www.dealabs.com/bons-plans/pc-portable-gamer-16-asus-rog-strix-g16-g614fr-ts292w-ryzen-9-9955hx-rtx-5070-ti-140w-16-go-ddr5-ssd-1-to-qhd-300-hz-win-11-3477440",
@@ -126,6 +136,16 @@
           "score": 18
         },
         {
+          "title": "Batterie Externe Ugreen MagFlow Qi2 - 25W, Magnétique, 20000mAh, USB C PD 45W, Power Bank MagSafe, Affichage Numérique (Vendeur Tiers)",
+          "link": "https://www.dealabs.com/bons-plans/ugreen-magflow-qi2-25w-batterie-externe-magnetique-20000mah-usb-c-pd-45w-power-bank-magsafe-charge-rapide-affichage-numerique-iphone-3477536",
+          "price": "85,49€",
+          "discount": 50,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-03T07:09:05+00:00",
+          "score": 13
+        },
+        {
           "title": "[Lidl+] Ponceuse Excentrique 125mm sans Fil 20V Parkside performance - 6 Vitesses (Sans Batterie ni chargeur, également Vibrante 3-en-1 )",
           "link": "https://www.dealabs.com/bons-plans/ponceuse-excentrique-125mm-ou-vibrante-3-en-1-sans-fil-20v-parkside-performance-brushless-6-vitesses-coffret-sans-batterie-via-coupon-3477425",
           "price": "23,99€",
@@ -133,26 +153,6 @@
           "merchant": "Lidl",
           "source": "Dealabs",
           "published": "2026-12-02T23:20:54+00:00",
-          "score": 12
-        },
-        {
-          "title": "PC Portable 13\" Apple MacBook Neo 2026 - 8 Go de Ram, SSD 512 Go",
-          "link": "https://www.dealabs.com/bons-plans/apple-macbook-neo-2026-memoire-unifiee-8-go-ssd-512-go-3477293",
-          "price": "799€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-02T19:13:23+00:00",
-          "score": 12
-        },
-        {
-          "title": "PC Portable Apple Macbook Pro 14\" - Puce M6 CPU 12 coeurs GPU 12 coeurs, 32 Go RAM 1 To SSD, Noir ou Argent",
-          "link": "https://www.dealabs.com/bons-plans/pc-apple-macbook-pro-14-pouces-puce-m6-cpu-12-coeurs-gpu-12-coeurs-32go-ram-1to-ssd-noir-ou-argent-3477285",
-          "price": "2 538€",
-          "discount": null,
-          "merchant": "Boulanger",
-          "source": "Dealabs",
-          "published": "2026-12-02T18:52:42+00:00",
           "score": 12
         }
       ]
@@ -183,23 +183,23 @@
           "score": 13
         },
         {
-          "title": "Console Nintendo Switch 2 batterie amovible + The Legend Of Zelda : Ocarina Of Time (Via 50€ sur carte fidélité)",
-          "link": "https://www.dealabs.com/bons-plans/nintendo-switch-2-batterie-amovible-the-legend-of-zelda-ocarina-of-time-version-physique-via-50eur-sur-carte-fidelite-et-5-en-coupon-3477386",
-          "price": "450,90€",
-          "discount": 5,
-          "merchant": "Carrefour",
+          "title": "Dragon Ball: Sparking! ZERO sur Nintendo Switch – Version française",
+          "link": "https://www.dealabs.com/bons-plans/dragon-ball-sparking-zero-sur-nintendo-switch-version-francaise-3477574",
+          "price": "21,39€",
+          "discount": null,
+          "merchant": "JoyBuy",
           "source": "Dealabs",
-          "published": "2026-12-02T21:45:42+00:00",
-          "score": 12
+          "published": "2026-12-03T08:03:26+00:00",
+          "score": 11
         },
         {
-          "title": "Rayman Legends Retold sur Nintendo Switch 2",
-          "link": "https://www.dealabs.com/bons-plans/rayman-legends-retold-sur-nintendo-switch-2-3477463",
-          "price": "29,26€",
+          "title": "Console Nintendo Switch 2 - avec Mario Kart World (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/nintendo-switch-2-mario-kart-world-3477558",
+          "price": "489,99€",
           "discount": null,
-          "merchant": "E.Leclerc",
+          "merchant": "Micromania Zing",
           "source": "Dealabs",
-          "published": "2026-12-03T02:15:14+00:00",
+          "published": "2026-12-03T07:44:03+00:00",
           "score": 11
         }
       ]
@@ -230,6 +230,16 @@
           "score": 7
         },
         {
+          "title": "Friteuse sans huile Ninja CrisPi DualZone (DD102EUIV2)- 8 fonctions",
+          "link": "https://www.dealabs.com/bons-plans/friteuse-sans-huile-ninja-crispi-dualzone-dd102euiv2-8-fonctions-3477575",
+          "price": "224,99€",
+          "discount": null,
+          "merchant": "SharkNinja",
+          "source": "Dealabs",
+          "published": "2026-12-03T08:04:38+00:00",
+          "score": 4
+        },
+        {
           "title": "Aspirateur balai Miele Duoflex HX1 CarCare",
           "link": "https://www.dealabs.com/bons-plans/aspirateur-balai-miele-duoflex-hx1-carcare-3477348",
           "price": "199,99€",
@@ -238,16 +248,6 @@
           "source": "Dealabs",
           "published": "2026-12-02T20:28:21+00:00",
           "score": 4
-        },
-        {
-          "title": "Lot De 2 Grands Bacs De Congélation silicone couvercles",
-          "link": "https://www.dealabs.com/bons-plans/lot-de-2-grands-bacs-de-congelation-silicone-couvercles-3477468",
-          "price": "10,99€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-03T03:50:56+00:00",
-          "score": 2
         }
       ]
     }
