@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-04T03:37:31+00:00",
+  "updated_at": "2026-12-04T05:05:39+00:00",
   "external": [
     {
-      "title": "Turtle Beach Afterglow, manett...GB sans fil, Nintendo Switch 2 - down 14.55% (8,00€) to 46,99€ from 54,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0FS23M5KB",
-      "price": "8,00€",
-      "discount": 55,
+      "title": "MONOPOLY: STAR WARS HEROES VS VILLAINS FRA SWITCH 2 - down 54.72% (15,18€) to 12,56€ from 27,74€",
+      "link": "https://fr.camelcamelcamel.com/product/B0GSZR2YLM",
+      "price": "15,18€",
+      "discount": 72,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-04T03:24:12+00:00",
-      "score": 21
-    },
-    {
-      "title": "Flashback 2 Limited Edition PS5 - down 9.91% (3,47€) to 31,55€ from 35,02€",
-      "link": "https://fr.camelcamelcamel.com/product/B0B3KHNSVR",
-      "price": "3,47€",
-      "discount": 91,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-04T03:08:34+00:00",
-      "score": 18
-    },
-    {
-      "title": "LEGO City Course-poursuite ent... police et super voiture 60415 - down 14.53% (2,16€) to 12,71€ from 14,87€",
-      "link": "https://fr.camelcamelcamel.com/product/B0CFW1BPKM",
-      "price": "2,16€",
-      "discount": 53,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-04T03:30:58+00:00",
-      "score": 17
-    },
-    {
-      "title": "LEGO ONE PIECE L’affrontement avec le capitaine Smoker 75642 - down 10.64% (5,00€) to 41,99€ from 46,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0GGSNB27S",
-      "price": "5,00€",
-      "discount": 64,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-04T03:08:47+00:00",
-      "score": 17
-    },
-    {
-      "title": "LEGO City L’Avion de Tourisme ...re pour Garçon dès 4 Ans 60492 - down 6.47% (1,32€) to 19,07€ from 20,39€",
-      "link": "https://fr.camelcamelcamel.com/product/B0FPXHFCBV",
-      "price": "1,32€",
-      "discount": 47,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-04T03:04:39+00:00",
+      "published": "2026-12-04T05:00:23+00:00",
       "score": 16
     },
     {
-      "title": "LEGO Icons Ferrari F2004 et Michael Schumacher 11375 - down 7.41% (4,80€) to 59,99€ from 64,79€",
-      "link": "https://fr.camelcamelcamel.com/product/B0FPXDC8V2",
-      "price": "4,80€",
-      "discount": 41,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-04T03:27:52+00:00",
-      "score": 15
+      "title": "167° - Gutscheinfehler / Preisfehler bei Rebuy 15€ Rabatt ab 35€ statt 15% / 20€ Rabatt ab 55€ - nur Bücher! - Kostenloser Versand",
+      "link": "https://www.mydealz.de/deals/gutscheinfehler-preisfehler-bei-rebuy-15eur-rabatt-aber-35eur-statt-15-20eur-rabatt-ab-55eur-nur-bucher-kostenloser-versand-2888770",
+      "price": "20€",
+      "discount": 43,
+      "merchant": "reBuy",
+      "source": "mydealz",
+      "published": "2026-12-04T04:43:05+00:00",
+      "score": 16
+    },
+    {
+      "title": "179° - Trepang² / Trepang2 - PS5 Playstation - digitaler Download - USK 18 - Team 17 - Standard Edition - First-Person-Shooter @ PS Store",
+      "link": "https://www.mydealz.de/deals/trepang2-trepang2-ps5-playstation-digitaler-download-usk-18-team-17-standard-edition-first-person-shooter-at-ps-store-2838545",
+      "price": "7,49€",
+      "discount": null,
+      "merchant": "PlayStation",
+      "source": "mydealz",
+      "published": "2026-12-04T03:26:57+00:00",
+      "score": 13
+    },
+    {
+      "title": "258° - Hitman World of Assassination - WOA Part 1 - PS4/PS5 Playstation - digital - USK18 - IO Interactive - Kampagne & Bonuskampagne @ PS Store",
+      "link": "https://www.mydealz.de/deals/hitman-world-of-assassination-woa-part-1-ps4ps5-playstation-digital-usk18-io-interactive-kampagne-bonuskampagne-at-ps-store-2844210",
+      "price": "2,99€",
+      "discount": null,
+      "merchant": "PlayStation",
+      "source": "mydealz",
+      "published": "2026-12-04T03:26:45+00:00",
+      "score": 13
+    },
+    {
+      "title": "203° - A Juggler's Tale - PS4/PS5 Playstation - digital - USK 6 - Plattformer - PS+ erforderlich (ohne 2,24€) @ PS Store",
+      "link": "https://www.mydealz.de/deals/a-jugglers-tale-ps4ps5-playstation-digital-usk-6-plattformer-ps-erforderlich-ohne-224eur-at-ps-store-2857327",
+      "price": "1,49€",
+      "discount": null,
+      "merchant": "PlayStation",
+      "source": "mydealz",
+      "published": "2026-12-04T03:26:27+00:00",
+      "score": 13
+    },
+    {
+      "title": "320° - Turok (Dinosaur Hunter) - PS4/PS5 Playstation - USK 16 - digital - Atari @ PS Store",
+      "link": "https://www.mydealz.de/deals/turok-dinosaur-hunter-ps4ps5-playstation-usk-16-digital-atari-at-ps-store-2860165",
+      "price": "2,99€",
+      "discount": null,
+      "merchant": "PlayStation",
+      "source": "mydealz",
+      "published": "2026-12-04T03:25:44+00:00",
+      "score": 13
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "128° - [Via App] 50% en avantage fidélité sur les chocolats de Noël (dès 25€ et dans la limite de 35€)",
+          "title": "140° - [Via App] 50% en avantage fidélité sur les chocolats de Noël (dès 25€ et dans la limite de 35€)",
           "link": "https://www.dealabs.com/bons-plans/via-app-50-en-avantage-fidelite-sur-les-chocolats-de-noel-des-25eur-et-dans-la-limite-de-35eur-3467231",
           "price": "25€",
           "discount": 50,
@@ -79,7 +79,7 @@
           "score": 12
         },
         {
-          "title": "139° - Chauffage d'appoint soufflant Ateroll - 1500W, céramique PTC, thermostat, télécommande, minuterie 8h (vendeur tiers)",
+          "title": "151° - Chauffage d'appoint soufflant Ateroll - 1500W, céramique PTC, thermostat, télécommande, minuterie 8h (vendeur tiers)",
           "link": "https://www.dealabs.com/bons-plans/chauffage-dappoint-soufflant-ateroll-1500w-ceramique-ptc-thermostat-telecommande-minuterie-8h-3477628",
           "price": "36,09€",
           "discount": 54,
@@ -89,23 +89,23 @@
           "score": 12
         },
         {
-          "title": "102° - Sonic Racing: CrossWorlds sur Nintendo Switch 2",
+          "title": "108° - Heave Ho sur Nintendo Switch (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/heave-ho-sur-nintendo-switch-dematerialise-3477513",
+          "price": "2,49€",
+          "discount": null,
+          "merchant": "Nintendo",
+          "source": "Dealabs",
+          "published": "2026-12-04T04:51:43+00:00",
+          "score": 11
+        },
+        {
+          "title": "128° - Sonic Racing: CrossWorlds sur Nintendo Switch 2",
           "link": "https://www.dealabs.com/bons-plans/sonic-racing-crossworlds-nintendo-switch-2-3478090",
           "price": "32,17€",
           "discount": null,
           "merchant": "Amazon",
           "source": "Dealabs",
           "published": "2026-12-04T03:28:27+00:00",
-          "score": 11
-        },
-        {
-          "title": "105° - Assassin's Creed Shadows sur Nintendo Switch 2",
-          "link": "https://www.dealabs.com/bons-plans/assassins-creed-shadows-sur-nintendo-switch-2-3477576",
-          "price": "27,99€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-04T00:45:00+00:00",
           "score": 11
         }
       ]
@@ -163,6 +163,16 @@
       "emoji": "🎮",
       "deals": [
         {
+          "title": "Jeux vidéo jusqu'à -70% cagnotté sur une partie des jeux vidéo disponibles chez Auchan",
+          "link": "https://www.dealabs.com/bons-plans/jeux-video-jusqua-70-cagnotte-sur-une-partie-des-jeux-auchan-3478223",
+          "price": null,
+          "discount": 70,
+          "merchant": "Auchan",
+          "source": "Dealabs",
+          "published": "2026-12-04T03:51:33+00:00",
+          "score": 17
+        },
+        {
           "title": "Sélection de manettes sans fil Turtle Beach pour Nintendo Switch / Switch 2 (via 16,94€ cagnottes) - Ex: Manette Switch2 Rematch Donkey Kong",
           "link": "https://www.dealabs.com/bons-plans/selection-de-manettes-sans-fil-turtle-beach-pour-nintendo-switch-switch-2-via-1694eur-cagnottes-3478079",
           "price": "32,93€",
@@ -191,16 +201,6 @@
           "source": "Dealabs",
           "published": "2026-12-04T01:24:57+00:00",
           "score": 13
-        },
-        {
-          "title": "Console Nintendo Switch 2 + le jeu Mario Kart World (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-2-le-jeu-mario-kart-world-3478188",
-          "price": "499,99€",
-          "discount": null,
-          "merchant": "JoyBuy",
-          "source": "Dealabs",
-          "published": "2026-12-03T23:45:17+00:00",
-          "score": 12
         }
       ]
     },
