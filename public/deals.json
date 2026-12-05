@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-05T09:49:58+00:00",
+  "updated_at": "2026-12-05T10:50:12+00:00",
   "external": [
+    {
+      "title": "Honkai: Star Rail-Trailblazer Edition - PS5 - down 24.58% (11,06€) to 33,93€ from 44,99€",
+      "link": "https://fr.camelcamelcamel.com/product/B0DJDCTZ4S",
+      "price": "11,06€",
+      "discount": 58,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-05T09:56:44+00:00",
+      "score": 18
+    },
+    {
+      "title": "112° - Pragmata | Playstation 5 | Disc ►40,14€ / Nintendo Switch 2 | GKC ►43,03€ | Amazon Prime",
+      "link": "https://www.mydealz.de/deals/pragmata-playstation-5-disc-4014eur-nintendo-switch-2-gkc-4303eur-amazon-prime-2889573",
+      "price": "40,14€",
+      "discount": null,
+      "merchant": "Amazon",
+      "source": "mydealz",
+      "published": "2026-12-05T10:46:07+00:00",
+      "score": 16
+    },
     {
       "title": "8Bitdo Arcade Stick for Switch..., Turbo Functionality - Purple - down 5.86% (5,27€) to 84,72€ from 89,99€",
       "link": "https://fr.camelcamelcamel.com/product/B0H3385BD4",
@@ -12,53 +32,33 @@
       "score": 16
     },
     {
-      "title": "125° - LEGO 72306 PlayStation 113,05€ für eBay Plus Mitglied & Gutscheincode (127,15€ ohne eBay-Plus)",
-      "link": "https://www.mydealz.de/deals/lego-72306-playstation-ebay-plus-mitglied-gutscheincode-2889440",
-      "price": "123,05€",
+      "title": "5five - Poubelle de Salle de B...oubelle en Bois Design pour WC - down 5.91% (1,23€) to 19,57€ from 20,80€",
+      "link": "https://fr.camelcamelcamel.com/product/B0BTBCPQ6Q",
+      "price": "1,23€",
+      "discount": 91,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-05T10:40:52+00:00",
+      "score": 12
+    },
+    {
+      "title": "118° - Macbook Air 15 Zoll Silber 16 GB RAM 1 TB SSD",
+      "link": "https://www.mydealz.de/deals/macbook-air-15-zoll-silber-16-gb-ram-1-tb-ssd-2889580",
+      "price": "1.515,43€",
       "discount": null,
-      "merchant": "eBay",
+      "merchant": "Amazon",
       "source": "mydealz",
-      "published": "2026-12-05T09:30:14+00:00",
+      "published": "2026-12-05T10:24:16+00:00",
       "score": 12
     },
     {
-      "title": "102° - [CB Deal] 6 Paar Adidas Linear gepolsterte Crew Socken • 73% Baumwolle • viele Größen | 1,84€/Paar",
-      "link": "https://www.mydealz.de/deals/cb-deal-6-paar-adidas-linear-gepolsterte-crew-socken-73-baumwolle-viele-grossen-184eurpaar-2889442",
-      "price": "11,04€",
-      "discount": 73,
-      "merchant": "adidas",
-      "source": "mydealz",
-      "published": "2026-12-05T09:13:20+00:00",
-      "score": 12
-    },
-    {
-      "title": "L'Oréal Paris Lumi Blush Warm Peach 10ml - down 11.71% (1,58€) to 11,91€ from 13,49€",
-      "link": "https://fr.camelcamelcamel.com/product/B0DK75BFFX",
-      "price": "1,58€",
-      "discount": 71,
+      "title": "Glade Bougie Vegan Parfum Infu...sy Apple & Cinnamon - 1 Bougie - down 28.93% (1,49€) to 3,66€ from 5,15€",
+      "link": "https://fr.camelcamelcamel.com/product/B0D3QZJGS1",
+      "price": "1,49€",
+      "discount": 93,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-05T09:10:59+00:00",
-      "score": 12
-    },
-    {
-      "title": "WELEDA - Baume de Massage à l'...t du massage - NATRUE - 150 ml - down 21.95% (3,40€) to 12,09€ from 15,49€",
-      "link": "https://fr.camelcamelcamel.com/product/B0F1V8M2WV",
-      "price": "3,40€",
-      "discount": 95,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-05T08:57:56+00:00",
-      "score": 12
-    },
-    {
-      "title": "SPORTNOW Kettlebell 8kg Collab...ion Aosom.fr x FFHandball Vert - down 22.92% (8,00€) to 26,90€ from 34,90€",
-      "link": "https://fr.camelcamelcamel.com/product/B0FM27XYSW",
-      "price": "8,00€",
-      "discount": 92,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-05T08:53:58+00:00",
+      "published": "2026-12-05T09:50:43+00:00",
       "score": 12
     }
   ],
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "110° - Dragon Quest VII Reimagined sur PS5",
+          "title": "134° - Dragon Quest VII Reimagined sur PS5",
           "link": "https://www.dealabs.com/bons-plans/dragon-quest-vii-reimagined-ps5-3477832",
           "price": "33,68€",
           "discount": null,
@@ -79,7 +79,7 @@
           "score": 8
         },
         {
-          "title": "135° - The Elder Scrolls IV: Oblivion Remastered Deluxe Edition sur PS5 (Via 22,49€ sur la Carte fidélité)",
+          "title": "147° - The Elder Scrolls IV: Oblivion Remastered Deluxe Edition sur PS5 (Via 22,49€ sur la Carte fidélité)",
           "link": "https://www.dealabs.com/bons-plans/the-elder-scrolls-iv-oblivion-remastered-deluxe-edition-sur-ps5-via-2249eur-sur-la-carte-fidelite-3478361",
           "price": "22,50€",
           "discount": null,
@@ -89,7 +89,7 @@
           "score": 8
         },
         {
-          "title": "180° - Casque sans fil Bose QuietComfort Ultra (2e gén) - Son Spatial, réduction de Bruit Micro intégré, 30h d’autonomie, Blanc Nuage (via coupon)",
+          "title": "201° - Casque sans fil Bose QuietComfort Ultra (2e gén) - Son Spatial, réduction de Bruit Micro intégré, 30h d’autonomie, Blanc Nuage (via coupon)",
           "link": "https://www.dealabs.com/bons-plans/casque-sans-fil-bose-quietcomfort-ultra-2e-gen-son-spatial-reduction-de-bruit-micro-integre-30h-dautonomie-blanc-nuage-via-coupon-3478846",
           "price": "263,96€",
           "discount": null,
@@ -115,16 +115,6 @@
       "name": "High-Tech",
       "emoji": "💻",
       "deals": [
-        {
-          "title": "PC Portable 17.3\" MSI Cyborg 17 - Intel Core i5 210H, GeForce RTX 5060, 16 Go, 512 Go SSD",
-          "link": "https://www.dealabs.com/bons-plans/msi-cyborg-17-ordinateur-portable-gaming-173-full-hd-intel-core-i5-210h-geforce-rtx-5060-16-gb-512-gb-ssd-windows-3478843",
-          "price": "1 166€",
-          "discount": null,
-          "merchant": "JoyBuy",
-          "source": "Dealabs",
-          "published": "2026-12-04T22:25:52+00:00",
-          "score": 18
-        },
         {
           "title": "PC Gamer TopAchat STYGIAN Édition limitée - Ryzen 7 7800X3D, RX 9070 XT, 32 Go, SSD 1 To, WiFi, W11",
           "link": "https://www.dealabs.com/bons-plans/pc-gamer-topachat-stygian-edition-limitee-ryzen-7-7800x3d-rx-9070-xt-32-go-ssd-1-to-wifi-w11-239999eur-avec-le-code-stygian-3478920",
@@ -154,6 +144,16 @@
           "source": "Dealabs",
           "published": "2026-12-05T09:46:29+00:00",
           "score": 11
+        },
+        {
+          "title": "Casque sans fil Bose QuietComfort (2e gén) - Son Spatial, Réduction de Bruit, 24h d’autonomie, Vert Menthe (via coupon - Noir à 241,98€)",
+          "link": "https://www.dealabs.com/bons-plans/casque-sans-fil-bose-quietcomfort-2e-gen-son-spatial-reduction-de-bruit-24h-dautonomie-vert-menthe-via-coupon-noir-a-24198eur-3478879",
+          "price": "239,96€",
+          "discount": null,
+          "merchant": "Amazon.de",
+          "source": "Dealabs",
+          "published": "2026-12-05T00:10:27+00:00",
+          "score": 8
         }
       ]
     },
