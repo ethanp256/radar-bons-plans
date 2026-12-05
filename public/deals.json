@@ -1,15 +1,45 @@
 {
-  "updated_at": "2026-12-05T05:56:25+00:00",
+  "updated_at": "2026-12-05T07:02:21+00:00",
   "external": [
     {
-      "title": "120° - STAR WARS Zero Company ►31,99€ I Disc | PlayStation 5 I Amazon Prime | PS5",
-      "link": "https://www.mydealz.de/deals/star-wars-zero-company-3199eur-i-disc-playstation-5-i-amazon-prime-ps5-2889417",
-      "price": "31,99€",
+      "title": "310° - The Lord of the Rings : Return to Moria - PS5 Playstation - digital @ PS Store",
+      "link": "https://www.mydealz.de/deals/the-lord-of-the-rings-return-to-moria-ps5-playstation-digital-at-ps-store-2856265",
+      "price": "7,49€",
       "discount": null,
-      "merchant": "Amazon",
+      "merchant": "PlayStation",
       "source": "mydealz",
-      "published": "2026-12-05T04:08:19+00:00",
+      "published": "2026-12-05T06:29:37+00:00",
       "score": 13
+    },
+    {
+      "title": "216° - Cronos : The new Dawn - PS5 Playstation - USK 18 - digital - Bloober Team @ PS Store",
+      "link": "https://www.mydealz.de/deals/cronos-the-new-dawn-ps5-playstation-usk-18-digital-bloober-team-at-ps-store-2856882",
+      "price": "29,99€",
+      "discount": null,
+      "merchant": "PlayStation",
+      "source": "mydealz",
+      "published": "2026-12-05T06:29:08+00:00",
+      "score": 13
+    },
+    {
+      "title": "157° - [Neukunden] Starlink Privathaushalt: 50% Rabatt auf die ersten 6 Monate + 0€ Hardware-Miete + monatlich kündbar",
+      "link": "https://www.mydealz.de/deals/neukunden-starlink-privathaushalt-50-rabatt-auf-die-ersten-6-monate-0eur-hardware-miete-monatlich-kundbar-2889449",
+      "price": "9€",
+      "discount": 50,
+      "merchant": "Starlink",
+      "source": "mydealz",
+      "published": "2026-12-05T06:19:46+00:00",
+      "score": 12
+    },
+    {
+      "title": "NIVEA SUN - Crème Solaire Visa...égère - Fini Invisible - 40 ml - down 4.94% (0,39€) to 7,51€ from 7,90€",
+      "link": "https://fr.camelcamelcamel.com/product/B0GL3FFGY4",
+      "price": "0,39€",
+      "discount": 94,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-05T06:07:11+00:00",
+      "score": 12
     },
     {
       "title": "4D Build - Puzzle 3D Pokémon -...dulte - Jeu Enfant 12 ans Et + - down 11.62% (2,49€) to 18,93€ from 21,42€",
@@ -30,36 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-05T05:12:56+00:00",
       "score": 12
-    },
-    {
-      "title": "Philips Sonicare DiamondClean ...blanc poudré, modèle HX8311/11 - down 20.90% (48,06€) to 181,93€ from 229,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0GZP99KBP",
-      "price": "48,06€",
-      "discount": 90,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-05T04:59:53+00:00",
-      "score": 12
-    },
-    {
-      "title": "Arlo Essential 2 Interérieure,...veillance, Vidéo HD, 2 Caméras - down 6.83% (3,16€) to 43,14€ from 46,30€",
-      "link": "https://fr.camelcamelcamel.com/product/B0CRS2GJWV",
-      "price": "3,16€",
-      "discount": 83,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-05T04:28:45+00:00",
-      "score": 12
-    },
-    {
-      "title": "NutriBullet portable blender, ...e mixage, Bleu nuit, NBP003NBL - down 22.57% (8,74€) to 29,99€ from 38,73€",
-      "link": "https://fr.camelcamelcamel.com/product/B0CRVWDRWZ",
-      "price": "8,74€",
-      "discount": 57,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-05T03:52:51+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "114° - Lego Icons 10353 Williams Racing FW14B & Nigel Mansell (Via 14€ sur la Carte de Fidélité)",
+          "title": "120° - Lego Icons 10353 Williams Racing FW14B & Nigel Mansell (Via 14€ sur la Carte de Fidélité)",
           "link": "https://www.dealabs.com/bons-plans/maquette-lego-icons-10353-williams-racing-fw14b-et-nigel-mansell-via-14eur-sur-la-carte-fidelite-3476759",
           "price": "41,99€",
           "discount": null,
@@ -79,7 +79,7 @@
           "score": 7
         },
         {
-          "title": "143° - [Précommande] Lego Technic 42248 Ferrari F80 Auto",
+          "title": "155° - [Précommande] Lego Technic 42248 Ferrari F80 Auto",
           "link": "https://www.dealabs.com/bons-plans/precommande-lego-technic-ferrari-f80-auto-42248-3478252",
           "price": "217,70€",
           "discount": null,
@@ -89,23 +89,23 @@
           "score": 7
         },
         {
-          "title": "213° - Jeu de construction Lego Pokémon 72151 - Évoli, set de construction, 587 pièces",
-          "link": "https://www.dealabs.com/bons-plans/lego-pokemon-72151-evoli-set-de-construction-587-pieces-3478736",
-          "price": "37,49€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-04T21:55:28+00:00",
-          "score": 7
-        },
-        {
-          "title": "172° - [Via Scalapay] Processeur AMD Ryzen 7 9800X3D - 8 cœurs / 16 threads, 96 Mo 3D V-Cache 2e gen, socket AM5, version tray sans ventirad",
+          "title": "184° - [Via Scalapay] Processeur AMD Ryzen 7 9800X3D - 8 cœurs / 16 threads, 96 Mo 3D V-Cache 2e gen, socket AM5, version tray sans ventirad",
           "link": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-9800x3d-8-coeurs-16-threads-96-mo-3d-v-cache-2e-gen-socket-am5-version-tray-sans-ventirad-3478602",
           "price": "294,19€",
           "discount": null,
           "merchant": "AliExpress",
           "source": "Dealabs",
           "published": "2026-12-04T22:10:02+00:00",
+          "score": 6
+        },
+        {
+          "title": "163° - Mafia III: Definitive Edition sur Xbox One & Séries X|S (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/mafia-iii-definitive-edition-sur-xbox-one-et-series-dematerialise-3478249",
+          "price": "6€",
+          "discount": null,
+          "merchant": "Xbox Store",
+          "source": "Dealabs",
+          "published": "2026-12-04T22:04:18+00:00",
           "score": 6
         }
       ]
@@ -136,14 +136,14 @@
           "score": 14
         },
         {
-          "title": "Enceinte sans fil Sonos Era 100 SL (Via coupon)",
-          "link": "https://www.dealabs.com/bons-plans/enceinte-sans-fil-sonos-era-100-sm-via-coupon-3478801",
-          "price": "127,20€",
-          "discount": 47,
-          "merchant": "Amazon.de",
+          "title": "PC Gamer TopAchat STYGIAN (Édition limitée) - Ryzen 7 7800X3D, RX 9070 XT, 32 Go, SSD 1 To, WiFi, W11 (2399,99€ avec le code STYGIAN)",
+          "link": "https://www.dealabs.com/bons-plans/pc-gamer-topachat-stygian-edition-limitee-ryzen-7-7800x3d-rx-9070-xt-32-go-ssd-1-to-wifi-w11-239999eur-avec-le-code-stygian-3478920",
+          "price": "2 399,99€",
+          "discount": null,
+          "merchant": "Topachat",
           "source": "Dealabs",
-          "published": "2026-12-04T20:42:57+00:00",
-          "score": 11
+          "published": "2026-12-05T06:45:20+00:00",
+          "score": 13
         },
         {
           "title": "Casque sans fil Bose QuietComfort (2e gén) - Son Spatial, Réduction de Bruit, 24h d’autonomie, Vert Menthe (via coupon - Noir à 241,98€)",
@@ -173,13 +173,23 @@
           "score": 21
         },
         {
-          "title": "Pack Console Nintendo Switch 2 Noir + Jeu Nintendo Switch Sports Resort + Rayman Legends Retold (+30e credité sur la carte)",
-          "link": "https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-2-noir-jeu-nintendo-switch-sports-resort-rayman-legends-retold-30e-credite-sur-la-carte-3478888",
-          "price": "503,98€",
+          "title": "Casque de Réalité Virtuelle pour PlayStation 5 - Sony PlayStation VR2, Audio 3D & Manettes PS VR2 Sense",
+          "link": "https://www.dealabs.com/bons-plans/sony-playstation-vr2-3478892",
+          "price": "349€",
           "discount": null,
-          "merchant": "Fnac",
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-12-05T01:05:37+00:00",
+          "published": "2026-12-05T06:30:59+00:00",
+          "score": 15
+        },
+        {
+          "title": "Nintendo Switch 2 (via 224 € en bon d’achat) - Leclerc Blaye (33)",
+          "link": "https://www.dealabs.com/bons-plans/nintendo-switch-2-via-224-eur-en-bon-dachat-leclerc-blaye-33-3478924",
+          "price": "224,50€",
+          "discount": null,
+          "merchant": null,
+          "source": "Dealabs",
+          "published": "2026-12-05T06:59:02+00:00",
           "score": 11
         },
         {
@@ -190,16 +200,6 @@
           "merchant": "E.Leclerc",
           "source": "Dealabs",
           "published": "2026-12-04T23:14:04+00:00",
-          "score": 11
-        },
-        {
-          "title": "Contenu numérique : Cosmétiques exclusifs offerts pour Path of Exile 2 sur PC, PS5, Xbox Series (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/path-of-exile-2-gratuit-des-le-11-decembre-cosmetiques-exclusifs-offerts-via-inscription-pc-ps5-xbox-series-3478785",
-          "price": null,
-          "discount": null,
-          "merchant": null,
-          "source": "Dealabs",
-          "published": "2026-12-04T20:08:16+00:00",
           "score": 11
         }
       ]
@@ -220,7 +220,7 @@
           "score": 12
         },
         {
-          "title": "Comfee Lave-linge hublot 10 kg – WiFi Smart Wash",
+          "title": "Lave-linge Hublot Comfee 10 kg - WiFi Smart Wash (Vendeur Tiers)",
           "link": "https://www.dealabs.com/bons-plans/comfee-lave-linge-hublot-10-kg-wifi-smart-wash-3478901",
           "price": "399,99€",
           "discount": 30,
