@@ -1,15 +1,25 @@
 {
-  "updated_at": "2026-12-05T20:44:52+00:00",
+  "updated_at": "2026-12-05T21:42:39+00:00",
   "external": [
     {
-      "title": "117° - HyperX OMEN 15-ga0179ng, Gaming-Notebook schwarz, Intel Core Ultra 7 245H, NVIDIA GeForce RTX 5060, 16 GB DDR5, (512 GB SSD)",
-      "link": "https://www.mydealz.de/deals/omen-hyperx-omen-15-ga0179ng-gaming-notebook-schwarz-intel-core-ultra-7-245h-nvidia-geforce-rtx-5060-16-gb-ddr5-512-gb-ssd-2889890",
-      "price": "1.106,99€",
-      "discount": null,
-      "merchant": "Alternate",
+      "title": "130° - Dyson Adventskalender mit 50%, bestellbar in Dyson Shops vor Ort",
+      "link": "https://www.mydealz.de/deals/dyson-adventskalender-mit-50-bestellbar-in-dyson-shops-vor-ort-2889841",
+      "price": "199€",
+      "discount": 50,
+      "merchant": "Dyson",
       "source": "mydealz",
-      "published": "2026-12-05T20:33:50+00:00",
-      "score": 13
+      "published": "2026-12-05T20:58:12+00:00",
+      "score": 17
+    },
+    {
+      "title": "125° - Lego Star Wars 75337 AT-TE Walker Kampfläufer mit Figuren",
+      "link": "https://www.mydealz.de/deals/lego-star-wars-75337-at-te-walker-kampflaufer-mit-figuren-2889863",
+      "price": "104,99€",
+      "discount": 25,
+      "merchant": "Smyths Toys",
+      "source": "mydealz",
+      "published": "2026-12-05T20:48:48+00:00",
+      "score": 12
     },
     {
       "title": "KS TOOLS 519.0660 Jeu de 10 cl...,10-11-12-13-14-15-16-17-18-19 - down 46.83% (70,87€) to 80,46€ from 151,33€",
@@ -29,16 +39,6 @@
       "merchant": null,
       "source": "camelcamelcamel",
       "published": "2026-12-05T20:23:15+00:00",
-      "score": 12
-    },
-    {
-      "title": "125° - [Personalisiert] ChatGPT Pro 1 Monat – 80 % Rabatt",
-      "link": "https://www.mydealz.de/deals/personalisiert-chatgpt-pro-1-monat-80-rabatt-2889777",
-      "price": "20,60€",
-      "discount": 80,
-      "merchant": "OpenAI",
-      "source": "mydealz",
-      "published": "2026-12-05T20:19:43+00:00",
       "score": 12
     },
     {
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "144° - [Via Scalapay] Mini PC SOYO M5 - Ryzen 4300U, 16 Go LPDDR4, SSD 512 Go, triple écran 4K, Wi-Fi 5, Windows 11 Pro",
+          "title": "177° - [Via Scalapay] Mini PC SOYO M5 - Ryzen 4300U, 16 Go LPDDR4, SSD 512 Go, triple écran 4K, Wi-Fi 5, Windows 11 Pro",
           "link": "https://www.dealabs.com/bons-plans/via-scalapay-mini-pc-soyo-m5-ryzen-4300u-16-go-lpddr4-ssd-512-go-triple-ecran-4k-wi-fi-5-windows-11-pro-3478533",
           "price": "154,68€",
           "discount": null,
@@ -79,34 +79,34 @@
           "score": 13
         },
         {
-          "title": "152° - Warhammer 40,000: Darktide sur PC (Dématérialisé - Steam)",
-          "link": "https://www.dealabs.com/bons-plans/warhammer-40000-darktide-sur-pc-dematerialise-steam-3478352",
-          "price": "9,99€",
-          "discount": 75,
-          "merchant": "Steam",
-          "source": "Dealabs",
-          "published": "2026-12-05T17:37:50+00:00",
-          "score": 12
-        },
-        {
-          "title": "205° - Orbitals sur Nintendo Switch 2",
-          "link": "https://www.dealabs.com/bons-plans/orbitals-sur-nintendo-switch-2-3479214",
-          "price": "36,99€",
+          "title": "107° - Achilles: Legends Untold sur Nintendo Switch (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/achilles-legends-untold-sur-nintendo-switch-dematerialise-3477511",
+          "price": "3,44€",
           "discount": null,
-          "merchant": "Amazon",
+          "merchant": "Nintendo",
           "source": "Dealabs",
-          "published": "2026-12-05T18:36:05+00:00",
+          "published": "2026-12-05T21:34:31+00:00",
           "score": 11
         },
         {
-          "title": "153° - PC Portable 16\" HP OmniBook 3 16-by0068nfx - Windows 11, WUXGA IPS, Ryzen 5 7520U, RAM 8Go, Stockage 512Go SSD, AZERTY",
-          "link": "https://www.dealabs.com/bons-plans/pc-portable-16-hp-omnibook-3-16-by0068nfx-windows-11-wuxga-ips-ryzen-5-7520u-ram-8go-stockage-512go-ssd-azerty-3478484",
-          "price": "404,99€",
+          "title": "109° - Grand Theft Auto VI sur PS5 (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-ps5-psn-key-europe-3479297",
+          "price": "64,96€",
           "discount": null,
-          "merchant": "Cdiscount",
+          "merchant": "Eneba",
           "source": "Dealabs",
-          "published": "2026-12-05T17:51:33+00:00",
-          "score": 11
+          "published": "2026-12-05T21:37:24+00:00",
+          "score": 8
+        },
+        {
+          "title": "213° - Gears of War Reloaded sur PS5 (Frontaliers Belgique)",
+          "link": "https://www.dealabs.com/bons-plans/gears-of-war-reloaded-sur-ps5-frontaliers-belgique-3479213",
+          "price": "10€",
+          "discount": null,
+          "merchant": "Media Markt",
+          "source": "Dealabs",
+          "published": "2026-12-05T19:01:49+00:00",
+          "score": 8
         }
       ]
     },
@@ -136,6 +136,16 @@
           "score": 15
         },
         {
+          "title": "50% de réduction dès 2 articles achetés parmi une sélection",
+          "link": "https://www.dealabs.com/bons-plans/50-souris-gravastar-clavier-royalaxe-siukie-voir-conditions-3479310",
+          "price": "55,00€",
+          "discount": 50,
+          "merchant": "JoyBuy",
+          "source": "Dealabs",
+          "published": "2026-12-05T20:59:52+00:00",
+          "score": 13
+        },
+        {
           "title": "[Abonnés ChatGPT Plus] 80% de réduction sur votre premier mois de Chatgpt Pro (chatgpt.com)",
           "link": "https://www.dealabs.com/bons-plans/abonnes-chatgpt-plus-80-de-reduction-sur-votre-premier-mois-de-chatgpt-pro-3479256",
           "price": "20,60€",
@@ -143,16 +153,6 @@
           "merchant": null,
           "source": "Dealabs",
           "published": "2026-12-05T18:15:10+00:00",
-          "score": 12
-        },
-        {
-          "title": "Ecouteurs sans fil Bluetooth Huawei FreeBuds Neo - ANC, 40h d'autonomie, IP55, Argent",
-          "link": "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-bluetooth-huawei-freebuds-neo-3479187",
-          "price": "82,33€",
-          "discount": 60,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-05T15:18:03+00:00",
           "score": 12
         }
       ]
@@ -240,14 +240,14 @@
           "score": 10
         },
         {
-          "title": "Lave-linge hublot Candy GD 414L9-S ProWash 300 - 14 kg, 1400 trs/mn, Classe A-30%, Blanc",
-          "link": "https://www.dealabs.com/bons-plans/lave-linge-hublot-candy-gd-414l9-s-prowash-300-14-kg-1400-trsmn-classe-a-30-blanc-3479026",
-          "price": "339,99€",
-          "discount": 30,
-          "merchant": "Cdiscount",
+          "title": "Table pliante portable multi-usages (via 6,25€ de remise fidélité)",
+          "link": "https://www.dealabs.com/bons-plans/table-pliante-portable-multi-usages-3479164",
+          "price": "18,75€",
+          "discount": 25,
+          "merchant": "E.Leclerc",
           "source": "Dealabs",
-          "published": "2026-12-05T09:55:40+00:00",
-          "score": 8
+          "published": "2026-12-05T14:28:41+00:00",
+          "score": 7
         }
       ]
     }
