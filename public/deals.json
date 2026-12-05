@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-05T08:46:25+00:00",
+  "updated_at": "2026-12-05T09:49:58+00:00",
   "external": [
-    {
-      "title": "181° - LEGO Speed Champions 77238 Lamborghini Doppelpack & Star Wars 75451 für je 21,02 € (−58 % zur UVP) | Alternate + Wero",
-      "link": "https://www.mydealz.de/deals/lego-77238-speed-champions-lamborghini-revuelto-und-huracan-sto-75451-star-wars-showdown-mit-dem-wachterdroiden-alternate-10eur-wero-rabatt-2889420",
-      "price": "21,02€",
-      "discount": 58,
-      "merchant": "Alternate",
-      "source": "mydealz",
-      "published": "2026-12-05T06:57:38+00:00",
-      "score": 17
-    },
     {
       "title": "8Bitdo Arcade Stick for Switch..., Turbo Functionality - Purple - down 5.86% (5,27€) to 84,72€ from 89,99€",
       "link": "https://fr.camelcamelcamel.com/product/B0H3385BD4",
@@ -22,43 +12,53 @@
       "score": 16
     },
     {
-      "title": "Douceur d'Intérieur, Couvre-Li...Sauge, Coton & Polyester Tissé - down 17.87% (3,93€) to 18,06€ from 21,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0DP32Y82X",
-      "price": "3,93€",
-      "discount": 87,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-05T08:18:48+00:00",
-      "score": 12
-    },
-    {
-      "title": "104° - Lidl: Bis zu 61% Rabatt | RESPEKTA Küche Malia",
-      "link": "https://www.mydealz.de/deals/lidl-bis-zu-61-rabatt-respekta-kuche-malia-2889396",
-      "price": "1.340,89€",
-      "discount": 61,
-      "merchant": "Lidl",
+      "title": "125° - LEGO 72306 PlayStation 113,05€ für eBay Plus Mitglied & Gutscheincode (127,15€ ohne eBay-Plus)",
+      "link": "https://www.mydealz.de/deals/lego-72306-playstation-ebay-plus-mitglied-gutscheincode-2889440",
+      "price": "123,05€",
+      "discount": null,
+      "merchant": "eBay",
       "source": "mydealz",
-      "published": "2026-12-05T08:14:22+00:00",
+      "published": "2026-12-05T09:30:14+00:00",
       "score": 12
     },
     {
-      "title": "LILLIPUTIENS, Joe, Livre d'app... Toc Toc en Tissu, Dès 18 Mois - down 15.58% (3,10€) to 16,80€ from 19,90€",
-      "link": "https://fr.camelcamelcamel.com/product/293041782X",
-      "price": "3,10€",
-      "discount": 58,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-05T08:10:09+00:00",
+      "title": "102° - [CB Deal] 6 Paar Adidas Linear gepolsterte Crew Socken • 73% Baumwolle • viele Größen | 1,84€/Paar",
+      "link": "https://www.mydealz.de/deals/cb-deal-6-paar-adidas-linear-gepolsterte-crew-socken-73-baumwolle-viele-grossen-184eurpaar-2889442",
+      "price": "11,04€",
+      "discount": 73,
+      "merchant": "adidas",
+      "source": "mydealz",
+      "published": "2026-12-05T09:13:20+00:00",
       "score": 12
     },
     {
-      "title": "L'Oréal Paris Lumi Blush Gold Pink 10ml - down 11.66% (1,30€) to 9,85€ from 11,15€",
-      "link": "https://fr.camelcamelcamel.com/product/B0DK74S66Z",
-      "price": "1,30€",
-      "discount": 66,
+      "title": "L'Oréal Paris Lumi Blush Warm Peach 10ml - down 11.71% (1,58€) to 11,91€ from 13,49€",
+      "link": "https://fr.camelcamelcamel.com/product/B0DK75BFFX",
+      "price": "1,58€",
+      "discount": 71,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-05T08:09:24+00:00",
+      "published": "2026-12-05T09:10:59+00:00",
+      "score": 12
+    },
+    {
+      "title": "WELEDA - Baume de Massage à l'...t du massage - NATRUE - 150 ml - down 21.95% (3,40€) to 12,09€ from 15,49€",
+      "link": "https://fr.camelcamelcamel.com/product/B0F1V8M2WV",
+      "price": "3,40€",
+      "discount": 95,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-05T08:57:56+00:00",
+      "score": 12
+    },
+    {
+      "title": "SPORTNOW Kettlebell 8kg Collab...ion Aosom.fr x FFHandball Vert - down 22.92% (8,00€) to 26,90€ from 34,90€",
+      "link": "https://fr.camelcamelcamel.com/product/B0FM27XYSW",
+      "price": "8,00€",
+      "discount": 92,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-05T08:53:58+00:00",
       "score": 12
     }
   ],
@@ -69,7 +69,17 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "114° - The Elder Scrolls IV: Oblivion Remastered Deluxe Edition sur PS5 (Via 22,49€ sur la Carte fidélité)",
+          "title": "110° - Dragon Quest VII Reimagined sur PS5",
+          "link": "https://www.dealabs.com/bons-plans/dragon-quest-vii-reimagined-ps5-3477832",
+          "price": "33,68€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-05T09:46:44+00:00",
+          "score": 8
+        },
+        {
+          "title": "135° - The Elder Scrolls IV: Oblivion Remastered Deluxe Edition sur PS5 (Via 22,49€ sur la Carte fidélité)",
           "link": "https://www.dealabs.com/bons-plans/the-elder-scrolls-iv-oblivion-remastered-deluxe-edition-sur-ps5-via-2249eur-sur-la-carte-fidelite-3478361",
           "price": "22,50€",
           "discount": null,
@@ -79,7 +89,7 @@
           "score": 8
         },
         {
-          "title": "124° - Casque sans fil Bose QuietComfort Ultra (2e gén) - Son Spatial, réduction de Bruit Micro intégré, 30h d’autonomie, Blanc Nuage (via coupon)",
+          "title": "180° - Casque sans fil Bose QuietComfort Ultra (2e gén) - Son Spatial, réduction de Bruit Micro intégré, 30h d’autonomie, Blanc Nuage (via coupon)",
           "link": "https://www.dealabs.com/bons-plans/casque-sans-fil-bose-quietcomfort-ultra-2e-gen-son-spatial-reduction-de-bruit-micro-integre-30h-dautonomie-blanc-nuage-via-coupon-3478846",
           "price": "263,96€",
           "discount": null,
@@ -89,23 +99,13 @@
           "score": 8
         },
         {
-          "title": "129° - Rayman Legends Retold Launch Edition sur PS5 (via reprise d'un jeu ou d'un accessoire parmi une sélection)",
+          "title": "141° - Rayman Legends Retold Launch Edition sur PS5 (via reprise d'un jeu ou d'un accessoire parmi une sélection)",
           "link": "https://www.dealabs.com/bons-plans/rayman-legends-retold-launch-edition-ps5-via-reprise-dun-jeu-ou-dun-accessoire-3478540",
           "price": "1€",
           "discount": null,
           "merchant": "Micromania Zing",
           "source": "Dealabs",
           "published": "2026-12-05T07:52:12+00:00",
-          "score": 8
-        },
-        {
-          "title": "144° - [Client Sosh] Smartphone Google Pixel 11 Pro Fold - 256 Go (Via 300€ d'ODR Google + 200€ de bonus reprise)",
-          "link": "https://www.dealabs.com/bons-plans/client-sosh-smartphone-google-pixel-11-pro-fold-256-go-via-300eur-dodr-google-200eur-de-bonus-reprise-3478171",
-          "price": "1 099€",
-          "discount": null,
-          "merchant": "Sosh",
-          "source": "Dealabs",
-          "published": "2026-12-05T07:40:29+00:00",
           "score": 8
         }
       ]
@@ -126,16 +126,6 @@
           "score": 18
         },
         {
-          "title": "[Adhérents] PC portable 16\" Acer Predator Helios Neo 16 AI PHN16 I71-950V - WQXGA, 32 Go RAM, 1 To SSD, GeForce RTX 5070 Ti",
-          "link": "https://www.dealabs.com/bons-plans/pc-portable-gaming-acer-predator-helios-neo-16-ai-phn16-i71-950v-16-3478810",
-          "price": "2 699,99€",
-          "discount": null,
-          "merchant": "Fnac",
-          "source": "Dealabs",
-          "published": "2026-12-04T21:02:50+00:00",
-          "score": 14
-        },
-        {
           "title": "PC Gamer TopAchat STYGIAN Édition limitée - Ryzen 7 7800X3D, RX 9070 XT, 32 Go, SSD 1 To, WiFi, W11",
           "link": "https://www.dealabs.com/bons-plans/pc-gamer-topachat-stygian-edition-limitee-ryzen-7-7800x3d-rx-9070-xt-32-go-ssd-1-to-wifi-w11-239999eur-avec-le-code-stygian-3478920",
           "price": "2 399,99€",
@@ -154,6 +144,16 @@
           "source": "Dealabs",
           "published": "2026-12-05T07:42:21+00:00",
           "score": 12
+        },
+        {
+          "title": "Clavier Mécanique YUNZII B98 Pro - sans Fil, Beige, Candy (vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/yunzii-b98-pro-clavier-mecanique-gaming-sans-fil-beige-candy-3479019",
+          "price": "75,99€",
+          "discount": 24,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-05T09:46:29+00:00",
+          "score": 11
         }
       ]
     },
@@ -162,16 +162,6 @@
       "name": "Gaming",
       "emoji": "🎮",
       "deals": [
-        {
-          "title": "Octopath Traveler 0 sur Nintendo Switch 2, PS5 ou XBOX série X/S - Édition standard ()",
-          "link": "https://www.dealabs.com/bons-plans/octopath-traveler-0-sur-nintendo-switch-2-ps-ou-xbox-serie-xs-3478727",
-          "price": "29,98€",
-          "discount": null,
-          "merchant": "Square Enix",
-          "source": "Dealabs",
-          "published": "2026-12-04T18:02:00+00:00",
-          "score": 21
-        },
         {
           "title": "Console Nintendo Switch 2 (via 134,70€ en bon d'achat) - Ruffec (16)",
           "link": "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-via-13470eur-en-bon-dachat-eleclerc-ruffec-3478975",
@@ -201,6 +191,16 @@
           "source": "Dealabs",
           "published": "2026-12-05T06:30:59+00:00",
           "score": 15
+        },
+        {
+          "title": "30% de remise Immédiate sur une Sélection de Produits Lego - Ex : Lego Super Mario 72050 Mario Kart : Luigi Et Proto 8",
+          "link": "https://www.dealabs.com/bons-plans/30-de-remise-immediate-sur-une-selection-de-produits-lego-ex-lego-super-mario-72050-mario-kart-luigi-et-proto-8-3478964",
+          "price": "111,99€",
+          "discount": 30,
+          "merchant": "JouéClub",
+          "source": "Dealabs",
+          "published": "2026-12-05T08:11:41+00:00",
+          "score": 13
         }
       ]
     },
@@ -220,34 +220,34 @@
           "score": 12
         },
         {
-          "title": "Lave-linge Hublot Comfee 10 kg - WiFi Smart Wash (Vendeur Tiers)",
-          "link": "https://www.dealabs.com/bons-plans/comfee-lave-linge-hublot-10-kg-wifi-smart-wash-3478901",
-          "price": "399,99€",
-          "discount": 30,
-          "merchant": "Cdiscount",
+          "title": "50% sur la décoration de Noël",
+          "link": "https://www.dealabs.com/bons-plans/50-sur-la-decoration-de-noel-3478994",
+          "price": null,
+          "discount": 50,
+          "merchant": "GiFi",
           "source": "Dealabs",
-          "published": "2026-12-05T02:50:40+00:00",
-          "score": 8
+          "published": "2026-12-05T08:56:53+00:00",
+          "score": 10
         },
         {
-          "title": "Lisseur Séchant Dyson Aistrait - Prune Cuivré",
-          "link": "https://www.dealabs.com/bons-plans/lisseur-sechant-dyson-aistrait-prune-cuivre-3478799",
-          "price": "349€",
-          "discount": null,
+          "title": "Aspirateur laveur sans fil Roborock F25 GT Neo - 20 000 Pa, inclinable à 180°",
+          "link": "https://www.dealabs.com/bons-plans/aspirateur-laveur-sans-fil-roborock-f25-gt-neo-20-000-pa-inclinable-a-180-3478987",
+          "price": "199€",
+          "discount": 20,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-12-04T20:44:15+00:00",
-          "score": 7
+          "published": "2026-12-05T08:52:55+00:00",
+          "score": 10
         },
         {
-          "title": "Lisseur séchant Dyson Aistrait",
-          "link": "https://www.dealabs.com/bons-plans/liseur-dyson-aistrait-3478744",
-          "price": "299€",
-          "discount": null,
-          "merchant": "Sephora",
+          "title": "40% de Remise sur une Large Gamme dès 2 produits (Ex : 2 peignoirs de bain 450gr 91.40€)",
+          "link": "https://www.dealabs.com/bons-plans/40-de-remise-sur-une-large-gamme-des-2-produits-ex-2-peignoirs-de-bain-450gr-9850eur-3478986",
+          "price": "91.40€",
+          "discount": 40,
+          "merchant": "Linvosges",
           "source": "Dealabs",
-          "published": "2026-12-04T18:46:44+00:00",
-          "score": 7
+          "published": "2026-12-05T08:52:03+00:00",
+          "score": 10
         }
       ]
     }
