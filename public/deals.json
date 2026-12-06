@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:43:27+00:00",
+  "updated_at": "2026-12-06T19:48:47+00:00",
   "external": [
     {
       "title": "Cellularline | Chargeur Secteu...Phone, Tablet, iPad et MacBook - down 28.36% (9,81€) to 24,78€ from 34,59€",
@@ -12,7 +12,17 @@
       "score": 18
     },
     {
-      "title": "115° - [Steam] Agent of Strange: Arrival (PC) kostenlos dauerhaft sichern – nur noch bis 07.12. (Delisting), 90% positiv",
+      "title": "Google Pixel 11 Pro XL – Smart...Android débloqué - Noir, 512GB - down 11.78% (156,50€) to 1.172,50€ from 1.329,00€",
+      "link": "https://fr.camelcamelcamel.com/product/B0H62LL171",
+      "price": "156,50€",
+      "discount": 78,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-06T18:48:09+00:00",
+      "score": 15
+    },
+    {
+      "title": "307° - [Steam] Agent of Strange: Arrival (PC) kostenlos dauerhaft sichern – nur noch bis 07.12. (Delisting), 90% positiv",
       "link": "https://www.mydealz.de/deals/steam-agent-of-strange-arrival-pc-kostenlos-dauerhaft-sichern-nur-noch-bis-0712-delisting-2890381",
       "price": null,
       "discount": 90,
@@ -20,6 +30,16 @@
       "source": "mydealz",
       "published": "2026-12-06T18:36:34+00:00",
       "score": 14
+    },
+    {
+      "title": "Google Pixel 11 - Smartphone A...id déverrouillé - Givre, 512GB - down 19.36% (218,58€) to 910,42€ from 1.129,00€",
+      "link": "https://fr.camelcamelcamel.com/product/B0H631G1JP",
+      "price": "218,58€",
+      "discount": 36,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-06T19:09:50+00:00",
+      "score": 12
     },
     {
       "title": "Téléphone fixe sans fil - LOGI... SOLO - Blanc - Avec répondeur - down 20.90% (6,25€) to 23,65€ from 29,90€",
@@ -40,26 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-06T18:00:56+00:00",
       "score": 12
-    },
-    {
-      "title": "AQUAFRESH Flex Protect Brosse ... Dents Souple, Manche Flexible - down 30.85% (0,62€) to 1,39€ from 2,01€",
-      "link": "https://fr.camelcamelcamel.com/product/B00JPSA0PI",
-      "price": "0,62€",
-      "discount": 85,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-06T17:53:41+00:00",
-      "score": 12
-    },
-    {
-      "title": "L'Oréal Paris - Fond de Teint ...einte : Noisette (330) - 30 ml - down 19.68% (3,35€) to 13,67€ from 17,02€",
-      "link": "https://fr.camelcamelcamel.com/product/B07DSSQYSW",
-      "price": "3,35€",
-      "discount": 68,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-06T17:21:50+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,17 +69,17 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "146° - 30% de remise Immédiate sur une Sélection de Produits Lego - Ex : Lego Super Mario 72050 Mario Kart : Luigi Et Proto 8",
-          "link": "https://www.dealabs.com/bons-plans/30-de-remise-immediate-sur-une-selection-de-produits-lego-ex-lego-super-mario-72050-mario-kart-luigi-et-proto-8-3478964",
-          "price": "111,99€",
-          "discount": 30,
-          "merchant": "JouéClub",
+          "title": "136° - LEGO Icons 72306 - Console PlayStation",
+          "link": "https://www.dealabs.com/bons-plans/lego-icons-72306-playstation-3479706",
+          "price": "119,99€",
+          "discount": null,
+          "merchant": "KingDultes",
           "source": "Dealabs",
-          "published": "2026-12-06T16:51:14+00:00",
-          "score": 13
+          "published": "2026-12-06T19:15:57+00:00",
+          "score": 12
         },
         {
-          "title": "108° - Baslets Rebook Engine LT - du 36 au 47",
+          "title": "119° - Baslets Rebook Engine LT - du 36 au 47",
           "link": "https://www.dealabs.com/bons-plans/chaussures-de-basketball-engine-lt-3479092",
           "price": "36€",
           "discount": 60,
@@ -89,7 +89,7 @@
           "score": 12
         },
         {
-          "title": "187° - Cache Cou Tubulaire HASAGEI (vendeur tiers)",
+          "title": "218° - Cache Cou Tubulaire HASAGEI (vendeur tiers)",
           "link": "https://www.dealabs.com/bons-plans/cache-cou-tubulaire-col-nez-foulards-dhiver-3479387",
           "price": "6,49€",
           "discount": 50,
@@ -99,14 +99,14 @@
           "score": 12
         },
         {
-          "title": "206° - Marvel’s Wolverine sur PS5 (Frontalier Belgique)",
-          "link": "https://www.dealabs.com/bons-plans/marvels-wolverine-ps5-3479701",
-          "price": "29,99€",
+          "title": "108° - Manette rechargeable Battletron (compatible Nintendo Switch 1 et 2 et PC)",
+          "link": "https://www.dealabs.com/bons-plans/manette-rechargeable-battletron-compatible-nintendo-switch-1-et-2-et-pc-3468085",
+          "price": "9,95€",
           "discount": null,
-          "merchant": "CoolBlue",
+          "merchant": "Action",
           "source": "Dealabs",
-          "published": "2026-12-06T18:01:20+00:00",
-          "score": 8
+          "published": "2026-12-06T19:34:10+00:00",
+          "score": 11
         }
       ]
     },
@@ -115,6 +115,26 @@
       "name": "High-Tech",
       "emoji": "💻",
       "deals": [
+        {
+          "title": "PC Portable 16“ Gigabyte Gaming A16 CWH, 165Hz WUXGA, Core i7-13620H, Nvidia RTX 5070, 32 Go DDR5 5200MHz, 11 To Gen4 SSD",
+          "link": "https://www.dealabs.com/bons-plans/gigabyte-gaming-a16-cwh-ordinateur-portable-160-165hz-wuxga-core-i7-13620h-nvidia-rtx-5070-32go-ddr5-5200mhz-11to-gen4-ssd-3479769",
+          "price": "1 849,99€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-06T19:36:17+00:00",
+          "score": 16
+        },
+        {
+          "title": "Asus TUF Gaming A16 FA608UP-TU148W-BE - AMD Ryzen 7 260 16GB 1TB RTX 5070 - 16\" WUXGA 144Hz IPS AZBE W11",
+          "link": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-a16-fa608up-tu148w-be-amd-ryzen-7-260-16gb-1tb-rtx-5070-16-wuxga-144hz-ips-azbe-w11-3479775",
+          "price": "1 741,90€",
+          "discount": null,
+          "merchant": "Compumsa",
+          "source": "Dealabs",
+          "published": "2026-12-06T19:43:54+00:00",
+          "score": 13
+        },
         {
           "title": "PC Portable 16\" Asus Rog Strix G16 - IPS 300Hz, Intel Core Ultra 9 290HX Plus, RAM 16 Go, RTX 5070 Ti, 1 To SSD, WIN11",
           "link": "https://www.dealabs.com/bons-plans/asus-rog-strix-g16-16-ips-300hz-intel-core-ultra-9-290hx-plus-ram-16gb-rtx-5070-ti-1tb-ssd-win11-3479730",
@@ -134,26 +154,6 @@
           "source": "Dealabs",
           "published": "2026-12-06T15:43:08+00:00",
           "score": 13
-        },
-        {
-          "title": "Souris sans fil ultralégère Razer Viper V3 Pro - 54g, capteur Focus Pro 35K DPI, HyperPolling 8000 Hz (82,92€ avec JoyPlus)",
-          "link": "https://www.dealabs.com/bons-plans/souris-gaming-sans-fil-ultralegere-razer-viper-v3-pro-noir-54g-capteur-focus-pro-35k-dpi-hyperpolling-8000-hz-8292eur-avec-joyplus-3479590",
-          "price": "85,49€",
-          "discount": 52,
-          "merchant": "JoyBuy",
-          "source": "Dealabs",
-          "published": "2026-12-06T13:24:10+00:00",
-          "score": 12
-        },
-        {
-          "title": "[Orange Bleue/MACIF] TV 97\" LG OLED G5",
-          "link": "https://www.dealabs.com/bons-plans/orange-bleuemacif-tv-97-lg-oled-g5-3479688",
-          "price": "8 501,43€",
-          "discount": null,
-          "merchant": "LG",
-          "source": "Dealabs",
-          "published": "2026-12-06T16:25:31+00:00",
-          "score": 10
         }
       ]
     },
