@@ -1,18 +1,8 @@
 {
-  "updated_at": "2026-12-06T13:58:00+00:00",
+  "updated_at": "2026-12-06T14:50:02+00:00",
   "external": [
     {
-      "title": "Google Pixel 11 Pro XL – Smart...ndroid débloqué - Brume, 256GB - down 17.59% (228,49€) to 1.070,51€ from 1.299,00€",
-      "link": "https://fr.camelcamelcamel.com/product/B0H62PJHDM",
-      "price": "228,49€",
-      "discount": 59,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-06T12:56:54+00:00",
-      "score": 15
-    },
-    {
-      "title": "141° - Anno 117: Pax Romana ~ 24,95€ | PlayStation 5 (PS5) | Amazon Prime / Otto Up+",
+      "title": "206° - Anno 117: Pax Romana ~ 24,95€ | PlayStation 5 (PS5) | Amazon Prime / Otto Up+",
       "link": "https://www.mydealz.de/deals/anno-117-pax-romana-2495eur-playstation-5-ps5-amazon-prime-otto-up-2890251",
       "price": "24,95€",
       "discount": null,
@@ -22,43 +12,53 @@
       "score": 13
     },
     {
-      "title": "Lexibook, Hello Kitty Tablette Éducative, JCPAD007HKi1 - down 16.67% (5,00€) to 24,99€ from 29,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0F7HZ3QN4",
-      "price": "5,00€",
-      "discount": 67,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-06T13:53:36+00:00",
+      "title": "135° - [Kaufland Köln-Kalk] ESN Designer Protein Bar Peanut Butter Pretzel 45g für 1,19€",
+      "link": "https://www.mydealz.de/deals/esn-designer-protein-bar-peanut-butter-pretzel-45g-fur-119eur-kaufland-koln-kalk-2889136",
+      "price": "1,19€",
+      "discount": 51,
+      "merchant": "Kaufland",
+      "source": "mydealz",
+      "published": "2026-12-06T14:40:12+00:00",
       "score": 12
     },
     {
-      "title": "Lexibook, Super Mario, Set d'a...Boussole, Bleu/Jaune, RPTW12NI - down 8.83% (3,00€) to 30,99€ from 33,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B08SHWY8DT",
-      "price": "3,00€",
-      "discount": 83,
+      "title": "Transformers Generations Studi...rs : La Face cachée de la Lune - down 28.74% (7,89€) to 19,56€ from 27,45€",
+      "link": "https://fr.camelcamelcamel.com/product/B0D951M2P8",
+      "price": "7,89€",
+      "discount": 74,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-06T13:49:27+00:00",
+      "published": "2026-12-06T14:28:52+00:00",
       "score": 12
     },
     {
-      "title": "HAMA - Grand Kit sous Blister ...rs Créatifs - Dès 5 ans, mixte - down 12.72% (1,31€) to 8,99€ from 10,30€",
-      "link": "https://fr.camelcamelcamel.com/product/B0BK8Q971Z",
-      "price": "1,31€",
+      "title": "Topi Games - Sauve Ta Planète - 189001 - down 12.80% (3,84€) to 26,15€ from 29,99€",
+      "link": "https://fr.camelcamelcamel.com/product/B015N2F3HO",
+      "price": "3,84€",
+      "discount": 80,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-06T14:19:32+00:00",
+      "score": 12
+    },
+    {
+      "title": "Janod - Barquette de 6 Cubes B...ure à l'Eau - dès 1 an, J05158 - down 3.72% (0,54€) to 13,99€ from 14,53€",
+      "link": "https://fr.camelcamelcamel.com/product/B085J19D7J",
+      "price": "0,54€",
       "discount": 72,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-06T13:35:25+00:00",
+      "published": "2026-12-06T14:17:26+00:00",
       "score": 12
     },
     {
-      "title": "Lisciani - Peppa Pig - Collect...Pour Enfants à partir de 2 ans - down 14.66% (2,49€) to 14,50€ from 16,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B09164J156",
-      "price": "2,49€",
-      "discount": 66,
+      "title": "LEITZ Ergo - Tapis de Souris a...s Gris Clair / Blanc, 65170085 - down 17.74% (6,36€) to 29,49€ from 35,85€",
+      "link": "https://fr.camelcamelcamel.com/product/B0CD86DC1R",
+      "price": "6,36€",
+      "discount": 74,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-06T13:31:07+00:00",
+      "published": "2026-12-06T14:09:45+00:00",
       "score": 12
     }
   ],
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "152° - PC Portable 17.3\" MSI Cyborg 17 - Intel Core i5 210H, GeForce RTX 5060, 16 Go, 512 Go SSD",
+          "title": "162° - PC Portable 17.3\" MSI Cyborg 17 - Intel Core i5 210H, GeForce RTX 5060, 16 Go, 512 Go SSD",
           "link": "https://www.dealabs.com/bons-plans/msi-cyborg-17-ordinateur-portable-gaming-173-full-hd-intel-core-i5-210h-geforce-rtx-5060-16-gb-512-gb-ssd-windows-3478843",
           "price": "1 166€",
           "discount": null,
@@ -79,33 +79,33 @@
           "score": 17
         },
         {
-          "title": "147° - PC Portable Gamer 16\" ASUS TUF Gaming A16 - WUXGA IPS, 144Hz, Ryzen 7 253, RTX 5070 8Go (115W), 16Go RAM, 512Go SSD, Sans OS",
-          "link": "https://www.dealabs.com/bons-plans/pc-portable-gamer-asus-tuf-gaming-a16-sans-windows-16-wuxga-rtx-5070-8go-amd-3479321",
-          "price": "1 489€",
-          "discount": null,
-          "merchant": "Cdiscount",
+          "title": "115° - Lot de 5 boxers homme Esmara Men - 95% coton",
+          "link": "https://www.dealabs.com/bons-plans/lot-de-5-boxers-homme-esmara-men-95-coton-3479358",
+          "price": "8,99€",
+          "discount": 95,
+          "merchant": "Lidl",
           "source": "Dealabs",
-          "published": "2026-12-06T10:59:17+00:00",
-          "score": 17
+          "published": "2026-12-06T14:34:37+00:00",
+          "score": 12
         },
         {
-          "title": "113° - Sweat Uniqlo C Half-Zip Pullover - Vert foncé, du S au L",
+          "title": "132° - [Clients Amex gold AF-KLM] 50% remboursé sur les vols Air France (sous conditions)",
+          "link": "https://www.dealabs.com/codes-promo/50-rembourse-sur-les-vols-air-france-clients-amex-3479189",
+          "price": "200€",
+          "discount": 50,
+          "merchant": "American Express",
+          "source": "Dealabs",
+          "published": "2026-12-06T14:08:11+00:00",
+          "score": 12
+        },
+        {
+          "title": "132° - Sweat Uniqlo C Half-Zip Pullover - Vert foncé, du S au L",
           "link": "https://www.dealabs.com/bons-plans/uniqlo-c-sweat-half-zip-pullover-vert-fonce-3479014",
           "price": "24,90€",
           "discount": 82,
           "merchant": "Uniqlo",
           "source": "Dealabs",
           "published": "2026-12-06T13:36:23+00:00",
-          "score": 12
-        },
-        {
-          "title": "190° - Lot de 2 Paquets de 500g de Café en Grains Méo Bio",
-          "link": "https://www.dealabs.com/bons-plans/lot-de-2-paquets-de-500g-de-cafe-en-grains-meo-bio-3479401",
-          "price": "12,11€",
-          "discount": 60,
-          "merchant": "Magasins U",
-          "source": "Dealabs",
-          "published": "2026-12-06T11:46:33+00:00",
           "score": 12
         }
       ]
@@ -193,14 +193,14 @@
           "score": 12
         },
         {
-          "title": "[Clients Amex gold AF-KLM] 50% remboursé sur les vols Air France (sous conditions)",
-          "link": "https://www.dealabs.com/codes-promo/50-rembourse-sur-les-vols-air-france-clients-amex-3479189",
-          "price": "200€",
-          "discount": 50,
-          "merchant": "American Express",
+          "title": "Jet Kave Adventure sur Nintendo Switch - compatible Switch 2 (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/jet-kave-adventure-sur-nintendo-switch-dematerialise-3479600",
+          "price": "0,99€",
+          "discount": null,
+          "merchant": "Nintendo",
           "source": "Dealabs",
-          "published": "2026-12-05T15:25:09+00:00",
-          "score": 12
+          "published": "2026-12-06T13:32:56+00:00",
+          "score": 11
         }
       ]
     },
