@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-06T09:48:08+00:00",
+  "updated_at": "2026-12-06T10:49:16+00:00",
   "external": [
-    {
-      "title": "100° - The Elf on the Shelf - Weihnachtshelden - Nintendo Switch / PlayStation 5 | Müller Click & Collect: Online bestellen & abholen",
-      "link": "https://www.mydealz.de/deals/the-elf-on-the-shelf-weihnachtshelden-nintendo-switch-playstation-5-muller-click-collect-online-bestellen-abholen-2889978",
-      "price": "9,99€",
-      "discount": null,
-      "merchant": "Müller",
-      "source": "mydealz",
-      "published": "2026-12-06T09:25:22+00:00",
-      "score": 16
-    },
     {
       "title": "HP Casque stéréo USB-C/A Poly ...lackwire C8225-M Teams 8X225AA - down 17.92% (25,07€) to 114,81€ from 139,88€",
       "link": "https://fr.camelcamelcamel.com/product/B0CY1PXQML",
@@ -22,14 +12,14 @@
       "score": 15
     },
     {
-      "title": "Sony MDR-ZX310APW Casque Pliable avec Microphone - Blanc - down 26.33% (4,66€) to 13,04€ from 17,70€",
-      "link": "https://fr.camelcamelcamel.com/product/B00IAPKUM0",
-      "price": "4,66€",
-      "discount": 33,
+      "title": "Kensington Repose-Poignets en ... x 252 x 210 mm - Noir (62384) - down 34.82% (7,10€) to 13,29€ from 20,39€",
+      "link": "https://fr.camelcamelcamel.com/product/B00065W4X0",
+      "price": "7,10€",
+      "discount": 82,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-06T05:43:37+00:00",
-      "score": 13
+      "published": "2026-12-06T10:12:14+00:00",
+      "score": 12
     },
     {
       "title": "Doudou et Compagnie - Veilleus...tion d'Étoiles - Ocre - DC4205 - down 3.51% (1,00€) to 27,50€ from 28,50€",
@@ -42,16 +32,6 @@
       "score": 12
     },
     {
-      "title": "105° - [St. Pölten] LUP: Hin und zurück für 2,10 € statt 4,20 € im Vorverkauf (−50 %) | am Aktionstag ganztags fahren",
-      "link": "https://www.mydealz.de/deals/st-polten-lup-hin-und-zuruck-fur-210-eur-statt-420-eur-im-vorverkauf-50-am-aktionstag-ganztags-fahren-2889698",
-      "price": "2,10€",
-      "discount": 50,
-      "merchant": null,
-      "source": "mydealz",
-      "published": "2026-12-06T09:11:34+00:00",
-      "score": 12
-    },
-    {
       "title": "Epson Cartouche d'encre d'origine C13T76034N10 Magenta - down 5.52% (1,86€) to 31,81€ from 33,67€",
       "link": "https://fr.camelcamelcamel.com/product/B0D73YMPS2",
       "price": "1,86€",
@@ -59,6 +39,26 @@
       "merchant": null,
       "source": "camelcamelcamel",
       "published": "2026-12-06T08:59:55+00:00",
+      "score": 12
+    },
+    {
+      "title": "Ink/103 EcoTank CMJN - down 8.85% (3,59€) to 36,99€ from 40,58€",
+      "link": "https://fr.camelcamelcamel.com/product/B09XTRFB6N",
+      "price": "3,59€",
+      "discount": 85,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-06T08:57:51+00:00",
+      "score": 12
+    },
+    {
+      "title": "CARRYBOO - 24 Couches Saines e...Absorbantes - Taille 1 (2-5kg) - down 22.91% (1,18€) to 3,97€ from 5,15€",
+      "link": "https://fr.camelcamelcamel.com/product/B0FKNK32DX",
+      "price": "1,18€",
+      "discount": 91,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-06T08:06:03+00:00",
       "score": 12
     }
   ],
@@ -69,7 +69,17 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "116° - Ensemble de sport Zeus Milly pour Femme : T-shirt + Short - Ciel/bleu/blanc, Du M au 2 XL",
+          "title": "171° - LEGO 72306 - La Playstation 1 - Leclerc St Sever (76)",
+          "link": "https://www.dealabs.com/bons-plans/lego-playstation-1-72306-leclerc-st-sever-3479451",
+          "price": "95,99€",
+          "discount": 40,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-12-06T10:14:30+00:00",
+          "score": 20
+        },
+        {
+          "title": "124° - Ensemble de sport Zeus Milly pour Femme : T-shirt + Short - Ciel/bleu/blanc, Du M au 2 XL",
           "link": "https://www.dealabs.com/bons-plans/ensemble-de-sport-zeus-milly-femme-t-shirt-short-cielbleublanc-du-m-au-2-xl-3478957",
           "price": "0,89€",
           "discount": 85,
@@ -79,34 +89,24 @@
           "score": 12
         },
         {
-          "title": "130° - Fallout 4: Game of the Year Edition sur PS4 et PS5 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/fallout-4-game-of-the-year-edition-sur-ps4-et-ps5-dematerialise-3479328",
-          "price": "9,99€",
+          "title": "149° - Réussir : Code de la Route Nouvelle Édition sur Nintendo Switch (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/reussir-code-de-la-route-nouvelle-edition-sur-nintendo-switch-dematerialise-3479369",
+          "price": "5,99€",
           "discount": null,
-          "merchant": "PlayStation Store",
+          "merchant": "Nintendo",
           "source": "Dealabs",
-          "published": "2026-12-06T09:01:49+00:00",
+          "published": "2026-12-06T09:58:00+00:00",
+          "score": 11
+        },
+        {
+          "title": "109° - 50% en bon d'achat sur le rayon jouets et déco de Noël (33)- Leclerc, Libourne (33)",
+          "link": "https://www.dealabs.com/bons-plans/50-en-bon-dachat-sur-le-rayon-jouets-et-deco-de-noel-33-leclerc-libourne-3479169",
+          "price": null,
+          "discount": 50,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-12-06T10:30:37+00:00",
           "score": 10
-        },
-        {
-          "title": "115° - Jeu de construction Lego Star Wars 75383 – L’Infiltrateur Sith de Dark Maul, 640 pièces, figurine exclusive Saw Gerrera, 25e anniversaire",
-          "link": "https://www.dealabs.com/bons-plans/jeu-de-construction-lego-star-wars-75383-linfiltrateur-sith-de-dark-maul-640-pieces-figurine-exclusive-saw-gerrera-25e-anniversaire-3478953",
-          "price": "65,90€",
-          "discount": null,
-          "merchant": "Alternate",
-          "source": "Dealabs",
-          "published": "2026-12-06T09:00:10+00:00",
-          "score": 7
-        },
-        {
-          "title": "145° - Jouet Lego Botanicals 11504 - Les fleurs de lune",
-          "link": "https://www.dealabs.com/bons-plans/jouet-lego-botanicals-11504-les-fleurs-de-lune-3479258",
-          "price": "37,97€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-06T08:23:48+00:00",
-          "score": 7
         }
       ]
     },
@@ -115,16 +115,6 @@
       "name": "High-Tech",
       "emoji": "💻",
       "deals": [
-        {
-          "title": "PC Portable 16\" OLED HP OmniBook 3 NG AI PC 16-bz0049nfx - Snapdragon X, 8 Go RAM LPDDR5x, 256 Go SSD",
-          "link": "https://www.dealabs.com/bons-plans/pc-portable-16-oled-hp-omnibook-3-ng-ai-pc-16-bz0049nfx-snapdragon-x-8-go-ram-lpddr5x-256-go-ssd-3479279",
-          "price": "529,99€",
-          "discount": 34,
-          "merchant": "Boulanger",
-          "source": "Dealabs",
-          "published": "2026-12-05T19:19:12+00:00",
-          "score": 18
-        },
         {
           "title": "PC Portable Gamer 16\" ASUS TUF Gaming A16 - WUXGA IPS, 144Hz, Ryzen 7 253, RTX 5070 8Go (115W), 16Go RAM, 512Go SSD, Sans OS",
           "link": "https://www.dealabs.com/bons-plans/pc-portable-gamer-asus-tuf-gaming-a16-sans-windows-16-wuxga-rtx-5070-8go-amd-3479321",
@@ -146,14 +136,24 @@
           "score": 15
         },
         {
-          "title": "Clavier Mécanique sans Fil GXTrust Revyn Noir/Gris 60%",
-          "link": "https://www.dealabs.com/bons-plans/clavier-mecanique-sans-fil-gxtrust-revyn-noirgris-60-3479280",
-          "price": "36,99€",
-          "discount": 60,
-          "merchant": "Amazon",
+          "title": "50% de réduction dès 2 articles achetés parmi une sélection",
+          "link": "https://www.dealabs.com/bons-plans/50-souris-gravastar-clavier-royalaxe-siukie-voir-conditions-3479310",
+          "price": "55,00€",
+          "discount": 50,
+          "merchant": "JoyBuy",
           "source": "Dealabs",
-          "published": "2026-12-05T19:20:39+00:00",
-          "score": 15
+          "published": "2026-12-05T20:59:52+00:00",
+          "score": 13
+        },
+        {
+          "title": "Carte mémoire micro SD express 256 Go SAMSUNG - pour NINTENDO SWITCH 2",
+          "link": "https://www.dealabs.com/bons-plans/carte-memoire-micro-sd-express-256-go-samsung-nintendo-switch-2-3479474",
+          "price": "51,99€",
+          "discount": null,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-12-06T09:50:32+00:00",
+          "score": 11
         }
       ]
     },
@@ -162,6 +162,16 @@
       "name": "Gaming",
       "emoji": "🎮",
       "deals": [
+        {
+          "title": "Console Nintendo Switch 2 (Via 134.70€ sur la carte) - E.Leclerc Bourg les Valence (26)",
+          "link": "https://www.dealabs.com/bons-plans/nintendo-switch-2-3479422",
+          "price": "314,30€",
+          "discount": 30,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-12-06T08:30:38+00:00",
+          "score": 17
+        },
         {
           "title": "Jeu de construction Lego Pokémon Rayquaza - 72168 (via 46,39€ cagnottés) - Parthenay (79)",
           "link": "https://www.dealabs.com/bons-plans/jeu-de-construction-lego-pokemon-rayquaza-72168-via-4639eur-cagnottes-parthenay-79-3479200",
@@ -191,16 +201,6 @@
           "source": "Dealabs",
           "published": "2026-12-05T13:40:41+00:00",
           "score": 12
-        },
-        {
-          "title": "Chaise de bureau Razer Tarok Essentials X Cloth Design par Zen - Noir",
-          "link": "https://www.dealabs.com/bons-plans/chaise-de-bureau-gaming-razer-tarok-essentials-x-cloth-design-par-zen-noir-3479054",
-          "price": "129,99€",
-          "discount": 50,
-          "merchant": "Fnac",
-          "source": "Dealabs",
-          "published": "2026-12-05T10:28:41+00:00",
-          "score": 12
         }
       ]
     },
@@ -210,6 +210,16 @@
       "emoji": "🏠",
       "deals": [
         {
+          "title": "Air Fryer Ninja DualZone MAX 6-en-1 DZ901EU - 9,5 L (Via coupon - vendeur Ninja)",
+          "link": "https://www.dealabs.com/bons-plans/air-fryer-ninja-dualzone-max-6-en-1-95-l-dz901eu-vendeur-ninja-3479478",
+          "price": "109,99€",
+          "discount": 75,
+          "merchant": "TikTok Shop",
+          "source": "Dealabs",
+          "published": "2026-12-06T09:55:07+00:00",
+          "score": 12
+        },
+        {
           "title": "Machine à café Nespresso De'Longhi Vertuo Next ENV120.GY + 52 capsules offertes +30€ offerts sur commande Nespresso",
           "link": "https://www.dealabs.com/bons-plans/machine-a-cafe-nespresso-delonghi-vertuo-next-env120gy-52-capsules-offertes-30eur-offerts-sur-commande-nespresso-3479319",
           "price": "49,99€",
@@ -217,16 +227,6 @@
           "merchant": "Boulanger",
           "source": "Dealabs",
           "published": "2026-12-05T21:48:25+00:00",
-          "score": 12
-        },
-        {
-          "title": "Sélection d'articles à -50% au BHV. Ex : Cocotte le Creuset - 24 cm - Paris (75)",
-          "link": "https://www.dealabs.com/bons-plans/selection-darticles-a-50-au-bhv-ex-cocotte-le-creusot-24-cm-a-17749eur-au-lieu-de-35499eur-3479233",
-          "price": "177,49€",
-          "discount": 50,
-          "merchant": "BHV",
-          "source": "Dealabs",
-          "published": "2026-12-05T17:01:54+00:00",
           "score": 12
         },
         {
