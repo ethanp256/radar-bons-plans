@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:48:47+00:00",
+  "updated_at": "2026-12-06T20:43:45+00:00",
   "external": [
     {
       "title": "Cellularline | Chargeur Secteu...Phone, Tablet, iPad et MacBook - down 28.36% (9,81€) to 24,78€ from 34,59€",
@@ -12,6 +12,16 @@
       "score": 18
     },
     {
+      "title": "131° - Lego Disney 43249 Stitch bei Bezahlung per WERO",
+      "link": "https://www.mydealz.de/deals/lego-disney-43249-stitch-bei-bezahlung-per-wero-2890400",
+      "price": "29,09€",
+      "discount": 55,
+      "merchant": "Alternate",
+      "source": "mydealz",
+      "published": "2026-12-06T20:13:02+00:00",
+      "score": 17
+    },
+    {
       "title": "Google Pixel 11 Pro XL – Smart...Android débloqué - Noir, 512GB - down 11.78% (156,50€) to 1.172,50€ from 1.329,00€",
       "link": "https://fr.camelcamelcamel.com/product/B0H62LL171",
       "price": "156,50€",
@@ -22,13 +32,13 @@
       "score": 15
     },
     {
-      "title": "307° - [Steam] Agent of Strange: Arrival (PC) kostenlos dauerhaft sichern – nur noch bis 07.12. (Delisting), 90% positiv",
-      "link": "https://www.mydealz.de/deals/steam-agent-of-strange-arrival-pc-kostenlos-dauerhaft-sichern-nur-noch-bis-0712-delisting-2890381",
-      "price": null,
-      "discount": 90,
-      "merchant": "Steam",
-      "source": "mydealz",
-      "published": "2026-12-06T18:36:34+00:00",
+      "title": "One For All Support TV Tripod Full Metal (WM7461) - down 24.92% (28,16€) to 84,83€ from 112,99€",
+      "link": "https://fr.camelcamelcamel.com/product/B0BLP2M54D",
+      "price": "28,16€",
+      "discount": 92,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-06T20:11:39+00:00",
       "score": 14
     },
     {
@@ -50,16 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-06T18:24:49+00:00",
       "score": 12
-    },
-    {
-      "title": "Elmex, Dentifrice Protection C..., Reminéralisation, Tube 75 ml - down 6.63% (0,43€) to 6,06€ from 6,49€",
-      "link": "https://fr.camelcamelcamel.com/product/B0GV14MDGZ",
-      "price": "0,43€",
-      "discount": 63,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-06T18:00:56+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "136° - LEGO Icons 72306 - Console PlayStation",
+          "title": "195° - LEGO Icons 72306 - Console PlayStation",
           "link": "https://www.dealabs.com/bons-plans/lego-icons-72306-playstation-3479706",
           "price": "119,99€",
           "discount": null,
@@ -79,27 +79,7 @@
           "score": 12
         },
         {
-          "title": "119° - Baslets Rebook Engine LT - du 36 au 47",
-          "link": "https://www.dealabs.com/bons-plans/chaussures-de-basketball-engine-lt-3479092",
-          "price": "36€",
-          "discount": 60,
-          "merchant": "Reebok",
-          "source": "Dealabs",
-          "published": "2026-12-06T18:20:57+00:00",
-          "score": 12
-        },
-        {
-          "title": "218° - Cache Cou Tubulaire HASAGEI (vendeur tiers)",
-          "link": "https://www.dealabs.com/bons-plans/cache-cou-tubulaire-col-nez-foulards-dhiver-3479387",
-          "price": "6,49€",
-          "discount": 50,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-06T17:08:04+00:00",
-          "score": 12
-        },
-        {
-          "title": "108° - Manette rechargeable Battletron (compatible Nintendo Switch 1 et 2 et PC)",
+          "title": "141° - Manette rechargeable Battletron (compatible Nintendo Switch 1 et 2 et PC)",
           "link": "https://www.dealabs.com/bons-plans/manette-rechargeable-battletron-compatible-nintendo-switch-1-et-2-et-pc-3468085",
           "price": "9,95€",
           "discount": null,
@@ -107,6 +87,26 @@
           "source": "Dealabs",
           "published": "2026-12-06T19:34:10+00:00",
           "score": 11
+        },
+        {
+          "title": "148° - 10 000 billets TGV à 50 % entre la France et l’Espagne - Pour un Voyage du 5 Janvier au 25 Mars",
+          "link": "https://www.dealabs.com/bons-plans/10-000-billets-tgv-a-50-entre-la-france-et-lespagne-pour-un-voyage-du-5-janvier-au-25-mars-3479022",
+          "price": null,
+          "discount": 50,
+          "merchant": "SNCF Connect",
+          "source": "Dealabs",
+          "published": "2026-12-06T19:18:55+00:00",
+          "score": 10
+        },
+        {
+          "title": "136° - Lecteur à distance Sony PlayStation Portal - Blanc (via 30€ sur la carte)",
+          "link": "https://www.dealabs.com/bons-plans/lecteur-a-distance-sony-playstation-portal-blanc-a-21999-eur-via-30-eur-cagnottes-sur-la-carte-waaoh-at-hypermarches-auchan-du-8-au-1312-3479689",
+          "price": "219,99€",
+          "discount": null,
+          "merchant": "Auchan",
+          "source": "Dealabs",
+          "published": "2026-12-06T20:22:19+00:00",
+          "score": 9
         }
       ]
     },
@@ -116,6 +116,16 @@
       "emoji": "💻",
       "deals": [
         {
+          "title": "PC Portable 16\" Asus TUF Gaming A16 FA608UP-TU148W-BE - Ryzen 7 260, RAM 16 Go, 1 To SSD, RTX 5070 - 16\", 144Hz, IPS",
+          "link": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-a16-fa608up-tu148w-be-amd-ryzen-7-260-16gb-1tb-rtx-5070-16-wuxga-144hz-ips-azbe-w11-3479775",
+          "price": "1 741,90€",
+          "discount": null,
+          "merchant": "Compumsa",
+          "source": "Dealabs",
+          "published": "2026-12-06T19:43:54+00:00",
+          "score": 18
+        },
+        {
           "title": "PC Portable 16“ Gigabyte Gaming A16 CWH, 165Hz WUXGA, Core i7-13620H, Nvidia RTX 5070, 32 Go DDR5 5200MHz, 11 To Gen4 SSD",
           "link": "https://www.dealabs.com/bons-plans/gigabyte-gaming-a16-cwh-ordinateur-portable-160-165hz-wuxga-core-i7-13620h-nvidia-rtx-5070-32go-ddr5-5200mhz-11to-gen4-ssd-3479769",
           "price": "1 849,99€",
@@ -124,16 +134,6 @@
           "source": "Dealabs",
           "published": "2026-12-06T19:36:17+00:00",
           "score": 16
-        },
-        {
-          "title": "Asus TUF Gaming A16 FA608UP-TU148W-BE - AMD Ryzen 7 260 16GB 1TB RTX 5070 - 16\" WUXGA 144Hz IPS AZBE W11",
-          "link": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-a16-fa608up-tu148w-be-amd-ryzen-7-260-16gb-1tb-rtx-5070-16-wuxga-144hz-ips-azbe-w11-3479775",
-          "price": "1 741,90€",
-          "discount": null,
-          "merchant": "Compumsa",
-          "source": "Dealabs",
-          "published": "2026-12-06T19:43:54+00:00",
-          "score": 13
         },
         {
           "title": "PC Portable 16\" Asus Rog Strix G16 - IPS 300Hz, Intel Core Ultra 9 290HX Plus, RAM 16 Go, RTX 5070 Ti, 1 To SSD, WIN11",
@@ -210,6 +210,16 @@
       "emoji": "🏠",
       "deals": [
         {
+          "title": "Air fryer Moulinex EZ901N20 Easyfry Dual",
+          "link": "https://www.dealabs.com/bons-plans/easyfry-dual-moulinex-3479790",
+          "price": "89,99€",
+          "discount": 50,
+          "merchant": "Magasins U",
+          "source": "Dealabs",
+          "published": "2026-12-06T20:12:45+00:00",
+          "score": 12
+        },
+        {
           "title": "Lot de 2 Poêles GreenPan Barcelona Céramique, 24 cm + 28 cm",
           "link": "https://www.dealabs.com/bons-plans/lot-de-2-poeles-greenpan-barcelona-ceramique-24-cm-28-cm-3479699",
           "price": "82,45€",
@@ -227,16 +237,6 @@
           "merchant": "Amazon",
           "source": "Dealabs",
           "published": "2026-12-06T18:39:31+00:00",
-          "score": 7
-        },
-        {
-          "title": "Friteuse Air Fryer Silvercrest SHFD 2000 D1 - 4,7L",
-          "link": "https://www.dealabs.com/bons-plans/friteuse-air-fryer-silvercrest-47l-3479623",
-          "price": "34,49€",
-          "discount": 25,
-          "merchant": "Lidl",
-          "source": "Dealabs",
-          "published": "2026-12-06T14:07:32+00:00",
           "score": 7
         },
         {
