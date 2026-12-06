@@ -1,15 +1,35 @@
 {
-  "updated_at": "2026-12-05T23:39:24+00:00",
+  "updated_at": "2026-12-06T00:55:41+00:00",
   "external": [
     {
-      "title": "Instant Sports 2 Nintendo Switch - down 21.30% (5,41€) to 19,99€ from 25,40€",
-      "link": "https://fr.camelcamelcamel.com/product/B0GWF9C8CN",
-      "price": "5,41€",
-      "discount": 30,
+      "title": "Joseph Joseph Passoire Carrée ...que Vert 19,1 x 20,5 x 13,6 cm - down 30.79% (4,00€) to 8,99€ from 12,99€",
+      "link": "https://fr.camelcamelcamel.com/product/B0721TP932",
+      "price": "4,00€",
+      "discount": 79,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-05T22:12:34+00:00",
-      "score": 17
+      "published": "2026-12-06T00:45:51+00:00",
+      "score": 12
+    },
+    {
+      "title": "KS Tools 300.1050 Tournevis ERGOTORQUE BOISmax - 6pcs - down 12.61% (6,20€) to 42,98€ from 49,18€",
+      "link": "https://fr.camelcamelcamel.com/product/B001NYWVY0",
+      "price": "6,20€",
+      "discount": 61,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-06T00:45:28+00:00",
+      "score": 12
+    },
+    {
+      "title": "KS TOOLS 222.5051 Lame de rechange pour 222.5050 - down 8.57% (3,87€) to 41,30€ from 45,17€",
+      "link": "https://fr.camelcamelcamel.com/product/B001NYSU5O",
+      "price": "3,87€",
+      "discount": 57,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-06T00:25:54+00:00",
+      "score": 12
     },
     {
       "title": "KS Tools 645.2461 Griffe 440 mm - down 5.85% (13,91€) to 223,96€ from 237,87€",
@@ -40,26 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-05T22:33:31+00:00",
       "score": 12
-    },
-    {
-      "title": "WMF 690316030 Lot de 4 brochet...en acier inoxydable 18/8 37 cm - down 31.59% (7,18€) to 15,55€ from 22,73€",
-      "link": "https://fr.camelcamelcamel.com/product/B088PFCXXN",
-      "price": "7,18€",
-      "discount": 59,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-05T22:25:32+00:00",
-      "score": 12
-    },
-    {
-      "title": "Lanco Automotive LI-0018 Boot Net, Noir - down 3.84% (0,90€) to 22,54€ from 23,44€",
-      "link": "https://fr.camelcamelcamel.com/product/B00CGAOI3W",
-      "price": "0,90€",
-      "discount": 84,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-05T22:23:31+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,17 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "274° - [Abonnés ChatGPT Plus] 80% de réduction sur votre premier mois de Chatgpt Pro (chatgpt.com)",
-          "link": "https://www.dealabs.com/bons-plans/abonnes-chatgpt-plus-80-de-reduction-sur-votre-premier-mois-de-chatgpt-pro-3479256",
-          "price": "20,60€",
-          "discount": 80,
-          "merchant": null,
-          "source": "Dealabs",
-          "published": "2026-12-05T22:20:47+00:00",
-          "score": 12
-        },
-        {
-          "title": "127° - Achilles: Legends Untold sur Nintendo Switch (Dématérialisé)",
+          "title": "130° - Achilles: Legends Untold sur Nintendo Switch (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/achilles-legends-untold-sur-nintendo-switch-dematerialise-3477511",
           "price": "3,44€",
           "discount": null,
@@ -89,7 +79,7 @@
           "score": 11
         },
         {
-          "title": "131° - Grand Theft Auto VI (GTA 6) + Pack Vintage Vice City sur PS5 (Dématérialisé)",
+          "title": "232° - Grand Theft Auto VI (GTA 6) + Pack Vintage Vice City sur PS5 (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-gta-6-pack-vintage-vice-city-sur-ps5-dematerialise-3479320",
           "price": "62,99€",
           "discount": null,
@@ -99,13 +89,23 @@
           "score": 8
         },
         {
-          "title": "115° - Still Wakes the Deep sur PS5",
+          "title": "125° - Still Wakes the Deep sur PS5",
           "link": "https://www.dealabs.com/bons-plans/still-wakes-the-deep-sur-ps5-3478906",
           "price": "19,99€",
           "discount": null,
           "merchant": "Amazon",
           "source": "Dealabs",
           "published": "2026-12-05T22:42:59+00:00",
+          "score": 8
+        },
+        {
+          "title": "133° - Grand Theft Auto VI sur PS5 (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-ps5-psn-key-europe-3479297",
+          "price": "64,96€",
+          "discount": null,
+          "merchant": "Eneba",
+          "source": "Dealabs",
+          "published": "2026-12-05T21:37:24+00:00",
           "score": 8
         }
       ]
