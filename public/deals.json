@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:43:45+00:00",
+  "updated_at": "2026-12-06T21:42:22+00:00",
   "external": [
     {
       "title": "Cellularline | Chargeur Secteu...Phone, Tablet, iPad et MacBook - down 28.36% (9,81€) to 24,78€ from 34,59€",
@@ -10,16 +10,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-06T18:30:58+00:00",
       "score": 18
-    },
-    {
-      "title": "131° - Lego Disney 43249 Stitch bei Bezahlung per WERO",
-      "link": "https://www.mydealz.de/deals/lego-disney-43249-stitch-bei-bezahlung-per-wero-2890400",
-      "price": "29,09€",
-      "discount": 55,
-      "merchant": "Alternate",
-      "source": "mydealz",
-      "published": "2026-12-06T20:13:02+00:00",
-      "score": 17
     },
     {
       "title": "Google Pixel 11 Pro XL – Smart...Android débloqué - Noir, 512GB - down 11.78% (156,50€) to 1.172,50€ from 1.329,00€",
@@ -42,23 +32,33 @@
       "score": 14
     },
     {
-      "title": "Google Pixel 11 - Smartphone A...id déverrouillé - Givre, 512GB - down 19.36% (218,58€) to 910,42€ from 1.129,00€",
-      "link": "https://fr.camelcamelcamel.com/product/B0H631G1JP",
-      "price": "218,58€",
-      "discount": 36,
+      "title": "330° - Indiana Jones und der Große Kreis Premium Edition - PS5 - Playstation Store",
+      "link": "https://www.mydealz.de/deals/indiana-jones-und-der-grosse-kreis-premium-edition-ps5-playstation-store-2862695",
+      "price": "54,99€",
+      "discount": null,
+      "merchant": "PlayStation",
+      "source": "mydealz",
+      "published": "2026-12-06T21:10:00+00:00",
+      "score": 13
+    },
+    {
+      "title": "MICHELIN 009207 Liquide de Ref...é aux Normes Renault Dacia, 1L - down 31.51% (2,99€) to 6,50€ from 9,49€",
+      "link": "https://fr.camelcamelcamel.com/product/B0CXQ2X5L5",
+      "price": "2,99€",
+      "discount": 51,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-06T19:09:50+00:00",
+      "published": "2026-12-06T21:07:49+00:00",
       "score": 12
     },
     {
-      "title": "Téléphone fixe sans fil - LOGI... SOLO - Blanc - Avec répondeur - down 20.90% (6,25€) to 23,65€ from 29,90€",
-      "link": "https://fr.camelcamelcamel.com/product/B0CJWFY27X",
-      "price": "6,25€",
-      "discount": 90,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-06T18:24:49+00:00",
+      "title": "302° - [GOG] Legacy of Kain Soul Reaver 1&2 Remastered (PC, DRM-frei, deutsche Sprachausgabe) für 7,25 €",
+      "link": "https://www.mydealz.de/deals/gog-legacy-of-kain-soul-reaver-12-remastered-pc-drm-frei-deutsche-sprachausgabe-fur-725-eur-2886946",
+      "price": "7,25€",
+      "discount": 75,
+      "merchant": "GOG",
+      "source": "mydealz",
+      "published": "2026-12-06T20:52:19+00:00",
       "score": 12
     }
   ],
@@ -69,17 +69,17 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "195° - LEGO Icons 72306 - Console PlayStation",
-          "link": "https://www.dealabs.com/bons-plans/lego-icons-72306-playstation-3479706",
-          "price": "119,99€",
-          "discount": null,
-          "merchant": "KingDultes",
+          "title": "128° - Bonnet léger GXCROR (Vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/bonnet-leger-et-respirant-pour-homme-et-femme-3479384",
+          "price": "6,49€",
+          "discount": 50,
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-12-06T19:15:57+00:00",
+          "published": "2026-12-06T21:17:02+00:00",
           "score": 12
         },
         {
-          "title": "141° - Manette rechargeable Battletron (compatible Nintendo Switch 1 et 2 et PC)",
+          "title": "160° - Manette rechargeable Battletron (compatible Nintendo Switch 1 et 2 et PC)",
           "link": "https://www.dealabs.com/bons-plans/manette-rechargeable-battletron-compatible-nintendo-switch-1-et-2-et-pc-3468085",
           "price": "9,95€",
           "discount": null,
@@ -89,17 +89,17 @@
           "score": 11
         },
         {
-          "title": "148° - 10 000 billets TGV à 50 % entre la France et l’Espagne - Pour un Voyage du 5 Janvier au 25 Mars",
-          "link": "https://www.dealabs.com/bons-plans/10-000-billets-tgv-a-50-entre-la-france-et-lespagne-pour-un-voyage-du-5-janvier-au-25-mars-3479022",
-          "price": null,
-          "discount": 50,
-          "merchant": "SNCF Connect",
+          "title": "164° - Manette PS5 Sony DualSense - Cosmic Red ou autre coloris - Compatible PS5/PC",
+          "link": "https://www.dealabs.com/bons-plans/manette-sans-fil-sony-dualsense-plusieurs-coloris-ex-cosmic-red-pour-ps5-pc-4499eur-pour-nouveau-client-avec-code-hello10-3479784",
+          "price": "54,99€",
+          "discount": null,
+          "merchant": "Cdiscount",
           "source": "Dealabs",
-          "published": "2026-12-06T19:18:55+00:00",
+          "published": "2026-12-06T21:05:12+00:00",
           "score": 10
         },
         {
-          "title": "136° - Lecteur à distance Sony PlayStation Portal - Blanc (via 30€ sur la carte)",
+          "title": "175° - Lecteur à distance Sony PlayStation Portal - Blanc (via 30€ sur la carte)",
           "link": "https://www.dealabs.com/bons-plans/lecteur-a-distance-sony-playstation-portal-blanc-a-21999-eur-via-30-eur-cagnottes-sur-la-carte-waaoh-at-hypermarches-auchan-du-8-au-1312-3479689",
           "price": "219,99€",
           "discount": null,
@@ -146,14 +146,14 @@
           "score": 13
         },
         {
-          "title": "Batterie Externe INIU Petit 20000mAh - 45W (Vendeur tiers - via remise au panier)",
-          "link": "https://www.dealabs.com/bons-plans/iniu-batterie-externe-petit-20000mah-45w-3479660",
-          "price": "15,04€",
-          "discount": 70,
-          "merchant": "Amazon.it",
+          "title": "PC Portable 13\" Apple MacBook Neo A18 Pro - 8Go RAM, 512Go SSD",
+          "link": "https://www.dealabs.com/bons-plans/macbook-neo-512go-3479772",
+          "price": "899€",
+          "discount": null,
+          "merchant": "Fnac",
           "source": "Dealabs",
-          "published": "2026-12-06T15:43:08+00:00",
-          "score": 13
+          "published": "2026-12-06T19:39:43+00:00",
+          "score": 12
         }
       ]
     },
@@ -163,13 +163,13 @@
       "emoji": "🎮",
       "deals": [
         {
-          "title": "Console Nintendo Switch 2 (Via 134.70€ en bon d'achat) - E.Leclerc Bourg les Valence (26)",
-          "link": "https://www.dealabs.com/bons-plans/nintendo-switch-2-3479422",
-          "price": "314,30€",
-          "discount": 30,
+          "title": "50% de remise en bons d'achats sur tout le Rayon jouets Ex : Jouet Lego Pokémon Évoli 72151 (via 24,54 en BA) - Leclerc dieppe (76)",
+          "link": "https://www.dealabs.com/bons-plans/rayon-jouets-50-en-bons-dachats-leclerc-dieppe-76-exemple-lego-evoli-2445eur-3479834",
+          "price": "24,45€",
+          "discount": 50,
           "merchant": "E.Leclerc",
           "source": "Dealabs",
-          "published": "2026-12-06T08:30:38+00:00",
+          "published": "2026-12-06T21:40:47+00:00",
           "score": 17
         },
         {
