@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-06T00:55:41+00:00",
+  "updated_at": "2026-12-06T02:10:51+00:00",
   "external": [
+    {
+      "title": "Lacor 60772 - Planche à découp...ne, titane pur 99%, 20 x 30 cm - down 22.72% (9,59€) to 32,62€ from 42,21€",
+      "link": "https://fr.camelcamelcamel.com/product/B0FYHM25QF",
+      "price": "9,59€",
+      "discount": 72,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-06T01:45:54+00:00",
+      "score": 12
+    },
+    {
+      "title": "Lexibook, La Reine des Neiges,...B Type C, Bleu/Violet, BTD80FZ - down 11.94% (4,06€) to 29,95€ from 34,01€",
+      "link": "https://fr.camelcamelcamel.com/product/B09SKLKQRV",
+      "price": "4,06€",
+      "discount": 94,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-06T01:45:19+00:00",
+      "score": 12
+    },
+    {
+      "title": "COOK CONCEPT - KU0012 Coffret ...- Taille Unique - Couleur Gris - down 17.81% (3,56€) to 16,43€ from 19,99€",
+      "link": "https://fr.camelcamelcamel.com/product/B0DH7R8MMJ",
+      "price": "3,56€",
+      "discount": 81,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-06T01:21:40+00:00",
+      "score": 12
+    },
     {
       "title": "Joseph Joseph Passoire Carrée ...que Vert 19,1 x 20,5 x 13,6 cm - down 30.79% (4,00€) to 8,99€ from 12,99€",
       "link": "https://fr.camelcamelcamel.com/product/B0721TP932",
@@ -30,36 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-06T00:25:54+00:00",
       "score": 12
-    },
-    {
-      "title": "KS Tools 645.2461 Griffe 440 mm - down 5.85% (13,91€) to 223,96€ from 237,87€",
-      "link": "https://fr.camelcamelcamel.com/product/B007XU92KE",
-      "price": "13,91€",
-      "discount": 85,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-05T23:04:59+00:00",
-      "score": 12
-    },
-    {
-      "title": "BLACK+DECKER BXSH1800E - Radia...ie, Température réglable, Noir - down 21.64% (13,90€) to 50,32€ from 64,22€",
-      "link": "https://fr.camelcamelcamel.com/product/B095BX25X1",
-      "price": "13,90€",
-      "discount": 64,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-05T22:34:35+00:00",
-      "score": 12
-    },
-    {
-      "title": "Verre de remplacement WMF Basi...en verre sans couvercle, verre - down 26.94% (9,95€) to 26,99€ from 36,94€",
-      "link": "https://fr.camelcamelcamel.com/product/B004RDXJ6S",
-      "price": "9,95€",
-      "discount": 94,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-05T22:33:31+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "130° - Achilles: Legends Untold sur Nintendo Switch (Dématérialisé)",
+          "title": "132° - Achilles: Legends Untold sur Nintendo Switch (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/achilles-legends-untold-sur-nintendo-switch-dematerialise-3477511",
           "price": "3,44€",
           "discount": null,
@@ -79,7 +79,7 @@
           "score": 11
         },
         {
-          "title": "232° - Grand Theft Auto VI (GTA 6) + Pack Vintage Vice City sur PS5 (Dématérialisé)",
+          "title": "277° - Grand Theft Auto VI (GTA 6) + Pack Vintage Vice City sur PS5 (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-gta-6-pack-vintage-vice-city-sur-ps5-dematerialise-3479320",
           "price": "62,99€",
           "discount": null,
@@ -89,7 +89,7 @@
           "score": 8
         },
         {
-          "title": "125° - Still Wakes the Deep sur PS5",
+          "title": "127° - Still Wakes the Deep sur PS5",
           "link": "https://www.dealabs.com/bons-plans/still-wakes-the-deep-sur-ps5-3478906",
           "price": "19,99€",
           "discount": null,
@@ -99,7 +99,7 @@
           "score": 8
         },
         {
-          "title": "133° - Grand Theft Auto VI sur PS5 (Dématérialisé)",
+          "title": "150° - Grand Theft Auto VI sur PS5 (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/grand-theft-auto-vi-ps5-psn-key-europe-3479297",
           "price": "64,96€",
           "discount": null,
@@ -230,16 +230,6 @@
           "score": 12
         },
         {
-          "title": "Déshumidificateur d'air - 12L/Jour (Vendeur Tiers)",
-          "link": "https://www.dealabs.com/bons-plans/deshumidificateur-dair-12ljour-3479139",
-          "price": "99,99€",
-          "discount": 80,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-05T13:44:04+00:00",
-          "score": 12
-        },
-        {
           "title": "Lave-linge hublot pose libre Beko BM0WT41241FB - 12 kg, Induction, L60cm, 1400 trs/min, EnergySpin",
           "link": "https://www.dealabs.com/bons-plans/lave-linge-hublot-pose-libre-beno-bm0wt41241fb-12-kg-induction-l60cm-1400-trsmin-energyspin-classe-a-10-anthracite-3479323",
           "price": "369,99€",
@@ -248,6 +238,16 @@
           "source": "Dealabs",
           "published": "2026-12-05T22:05:32+00:00",
           "score": 9
+        },
+        {
+          "title": "Table pliante portable multi-usages (via 6,25€ de remise fidélité)",
+          "link": "https://www.dealabs.com/bons-plans/table-pliante-portable-multi-usages-3479164",
+          "price": "18,75€",
+          "discount": 25,
+          "merchant": "E.Leclerc",
+          "source": "Dealabs",
+          "published": "2026-12-05T14:28:41+00:00",
+          "score": 7
         }
       ]
     }
