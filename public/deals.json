@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-07T10:11:43+00:00",
+  "updated_at": "2026-12-07T11:53:19+00:00",
   "external": [
+    {
+      "title": "121° - LEGO Star Wars 75437 Cobb Vanths Speeder Bausatz [Abholpreis]",
+      "link": "https://www.mydealz.de/deals/lego-star-wars-75437-cobb-vanths-speeder-bausatz-2890653",
+      "price": "14,99€",
+      "discount": 50,
+      "merchant": "MediaMarkt",
+      "source": "mydealz",
+      "published": "2026-12-07T11:04:29+00:00",
+      "score": 17
+    },
+    {
+      "title": "132° - LEGO Creator 31165 Wilde Tiere: Pandafamilie Bausatz (Abholung oder + 4,99€ Versand)",
+      "link": "https://www.mydealz.de/deals/lego-creator-31165-wilde-tiere-pandafamilie-bausatz-2890637",
+      "price": "19,99€",
+      "discount": 50,
+      "merchant": "Saturn",
+      "source": "mydealz",
+      "published": "2026-12-07T10:50:33+00:00",
+      "score": 17
+    },
     {
       "title": "Einhell Aspirateur eaux et pou...t Sac collecteur de poussière) - down 13.52% (14,05€) to 89,90€ from 103,95€",
       "link": "https://fr.camelcamelcamel.com/product/B0D8VQP3SB",
@@ -40,26 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-07T08:23:37+00:00",
       "score": 12
-    },
-    {
-      "title": "Bosch Coffeepadmachine Tassimo STYLE black Schwarz (TAS112E) - down 12.71% (5,72€) to 39,27€ from 44,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0DHD9PD7G",
-      "price": "5,72€",
-      "discount": 71,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-07T04:48:20+00:00",
-      "score": 12
-    },
-    {
-      "title": "ARDES - Friteuse à air chaud A...terie, FRIGGISANA INFINITY WIN - down 31.64% (37,65€) to 81,35€ from 119,00€",
-      "link": "https://fr.camelcamelcamel.com/product/B0CTHXT3VJ",
-      "price": "37,65€",
-      "discount": 64,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-07T04:31:39+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,44 +69,44 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "143° - Tormented Souls 2 sur PS5",
-          "link": "https://www.dealabs.com/bons-plans/tormented-souls-2-sur-ps5-jeu-physique-neuf-3479794",
-          "price": "16,29€",
-          "discount": null,
-          "merchant": "E.Leclerc",
+          "title": "130° - 50% en bon(s) d’achat dès 10€ sur la charcuterie (hors rayon traditionnel et foies gras)",
+          "link": "https://www.dealabs.com/bons-plans/50-en-bons-dachat-sur-la-charcuterie-carrefour-en-bons-dachat-des-10eur-3479846",
+          "price": "10€",
+          "discount": 50,
+          "merchant": "Carrefour",
           "source": "Dealabs",
-          "published": "2026-12-07T08:42:28+00:00",
-          "score": 8
+          "published": "2026-12-07T10:44:44+00:00",
+          "score": 12
         },
         {
-          "title": "152° - Kingdom Come Deliv. II Gold sur PS5",
-          "link": "https://www.dealabs.com/bons-plans/kingdom-come-deliv-ii-gold-deep-silver-ps5-3479836",
-          "price": "38,99€",
+          "title": "169° - Mini PC SOYO Y5 Plus - Intel Core i7-4650U jusqu'à 3.3 GHz, 8 Go DDR3, SSD M.2 128 Go, Wi-Fi double bande, double HDMI 4K, Windows 11 Pro",
+          "link": "https://www.dealabs.com/bons-plans/mini-pc-soyo-y5-plus-intel-core-i7-4650u-jusqua-33-ghz-8-go-ddr3-ssd-m2-128-go-wi-fi-double-bande-double-hdmi-4k-windows-11-pro-3480046",
+          "price": "91,87€",
+          "discount": null,
+          "merchant": "AliExpress",
+          "source": "Dealabs",
+          "published": "2026-12-07T10:27:45+00:00",
+          "score": 10
+        },
+        {
+          "title": "136° - Station de Charge Switch avec Support de Recharge Pliable, Indicateurs LED, Dock Compact, 4 manettes simultanément (vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/station-de-charge-switch-avec-support-de-recharge-pliable-indicateurs-led-dock-compact-4-manettes-simultanement-vendeur-tiers-3479841",
+          "price": "9,49€",
           "discount": null,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-12-07T08:40:37+00:00",
+          "published": "2026-12-07T11:26:38+00:00",
           "score": 8
         },
         {
-          "title": "163° - Bundle Hogwarts Legacy : L'Héritage de Poudlard : Deluxe Edition + Pack LEGO Harry Potter Collection sur PC (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/bundle-hogwarts-legacy-lheritage-de-poudlard-deluxe-edition-pack-lego-harry-potter-collection-dematerialise-steam-3479667",
-          "price": "10,17€",
+          "title": "138° - LEGO Icons 10356 - Star Trek : U.S.S. Enterprise NCC-1701-D, Set pour adulte, fonction séparation, 2 mini-navettes, , 3600 pièces",
+          "link": "https://www.dealabs.com/bons-plans/lego-icons-star-trek-uss-enterprise-ncc-3480138",
+          "price": "303,99€",
           "discount": null,
-          "merchant": "Steam",
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-12-07T08:42:32+00:00",
+          "published": "2026-12-07T11:20:03+00:00",
           "score": 7
-        },
-        {
-          "title": "121° - Switch Ethernet Ugreen 6 ports - 5x 2.5G RJ45 + 1x SFP+ 10G (Vendeur tiers)",
-          "link": "https://www.dealabs.com/bons-plans/switch-ethernet-ugreen-6-ports-5x-25g-rj45-1x-sfp-10g-vendeur-tiers-3479872",
-          "price": "34,29€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-07T09:52:21+00:00",
-          "score": 6
         }
       ]
     },
@@ -116,6 +116,36 @@
       "emoji": "💻",
       "deals": [
         {
+          "title": "[Via Scalapay] Mini PC Firebat F1P - Ryzen 7 H255 8C/16T jusqu'à 4.9 GHz, Radeon 780M, 16 Go LPDDR5, SSD 512 Go, USB4, Wi-Fi 6, Win11 Pro",
+          "link": "https://www.dealabs.com/bons-plans/via-scalapay-mini-pc-firebat-f1p-ryzen-7-h255-8c16t-jusqua-49-ghz-radeon-780m-16-go-lpddr5-ssd-512-go-usb4-wi-fi-6-win11-pro-3480216",
+          "price": "307,23€",
+          "discount": null,
+          "merchant": "AliExpress",
+          "source": "Dealabs",
+          "published": "2026-12-07T11:01:42+00:00",
+          "score": 15
+        },
+        {
+          "title": "Chargeur Rapide USB C Ugreen Nexode - 65W, 3 Ports, GaN (Vendeur Tiers)",
+          "link": "https://www.dealabs.com/bons-plans/chargeur-rapide-usb-c-ugreen-nexode-65w-65w-3-ports-gan-vendeur-tiers-3480200",
+          "price": "19,79€",
+          "discount": 51,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-07T10:45:48+00:00",
+          "score": 15
+        },
+        {
+          "title": "Smartphone 6,9\" Poco F9 Ultra - noir ou rouge",
+          "link": "https://www.dealabs.com/bons-plans/poco-f9-ultra-noir-ou-rouge-3480189",
+          "price": "739€",
+          "discount": 80,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-07T10:25:43+00:00",
+          "score": 12
+        },
+        {
           "title": "SSD interne 1 To Netac NV3000 - M.2 2280 NVMe PCIe 3.0 x4, jusqu'à 3100 Mo/s, dissipateur graphène",
           "link": "https://www.dealabs.com/bons-plans/ssd-interne-1-to-netac-nv3000-m2-2280-nvme-pcie-30-x4-jusqua-3100-mos-dissipateur-graphene-3480160",
           "price": "111,01€",
@@ -124,36 +154,6 @@
           "source": "Dealabs",
           "published": "2026-12-07T09:52:59+00:00",
           "score": 11
-        },
-        {
-          "title": "Carte mémoire micro SD Express Sandisk - 256 Go, Pour Nintendo Switch 2 (Frontaliers Belgique)",
-          "link": "https://www.dealabs.com/bons-plans/nintendo-carte-memoire-micro-sd-express-256-go-sandisk-belgique-3480087",
-          "price": "39,99€",
-          "discount": null,
-          "merchant": "Amazon.com.be",
-          "source": "Dealabs",
-          "published": "2026-12-07T08:53:04+00:00",
-          "score": 11
-        },
-        {
-          "title": "[Via Scalapay] Montre connectée OnePlus Watch 4 - Titane, verre saphir, AMOLED 1.5\" 3000 nits, Wear OS 6 + Gemini, GPS L1+L5",
-          "link": "https://www.dealabs.com/bons-plans/via-scalapay-montre-connectee-oneplus-watch-4-titane-verre-saphir-amoled-15-3000-nits-wear-os-6-gemini-gps-l1l5-3480139",
-          "price": "158,65€",
-          "discount": null,
-          "merchant": "AliExpress",
-          "source": "Dealabs",
-          "published": "2026-12-07T09:36:45+00:00",
-          "score": 5
-        },
-        {
-          "title": "Smartphone 6,9\" Samsung Galaxy Z Flip 8 - 12 Go RAM, 256 Go (via 100€ de remise PayPal + ODR 200€)",
-          "link": "https://www.dealabs.com/bons-plans/smartphone-69-samsung-galaxy-z-flip-8-12-go-ram-256-go-via-100eur-de-remise-paypal-odr-200eur-3480133",
-          "price": "699€",
-          "discount": null,
-          "merchant": "Samsung",
-          "source": "Dealabs",
-          "published": "2026-12-07T09:34:24+00:00",
-          "score": 5
         }
       ]
     },
@@ -163,7 +163,7 @@
       "emoji": "🎮",
       "deals": [
         {
-          "title": "Casque sans fil SteelSeries Arctis Nova Pro - pour Xbox, PC, PS4, PS5 & Switch",
+          "title": "Casque filaire SteelSeries Arctis Nova Pro - pour Xbox, PC, PS4, PS5 & Switch",
           "link": "https://www.dealabs.com/bons-plans/casque-gaming-steelseries-arctis-nova-pro-pour-xbox-pc-ps5-ps4-switch-3480039",
           "price": "142,49€",
           "discount": null,
@@ -193,13 +193,13 @@
           "score": 17
         },
         {
-          "title": "Cult of the Lamb: Unholy Edition (DLC Woolhaven à 11,49€) sur Nintendo Switch (Dématérialisé - eShop)",
-          "link": "https://www.dealabs.com/bons-plans/cult-of-the-lamb-unholy-edition-dlc-woolhaven-a-1149eur-sur-nintendo-switch-dematerialise-eshop-3479962",
-          "price": "15,49€",
+          "title": "Hori Electric Ocarina of Time pour Nintendo Switch 2",
+          "link": "https://www.dealabs.com/bons-plans/hori-electric-ocarina-of-time-switch-2-3480223",
+          "price": "59,95€",
           "discount": null,
-          "merchant": "Nintendo",
+          "merchant": "LDLC",
           "source": "Dealabs",
-          "published": "2026-12-07T06:31:31+00:00",
+          "published": "2026-12-07T11:08:02+00:00",
           "score": 11
         }
       ]
@@ -209,6 +209,16 @@
       "name": "Maison",
       "emoji": "🏠",
       "deals": [
+        {
+          "title": "Batterie de cuisine 18 pièces à poignée amovible, revêtement céramique Cuisinart ClickSmart",
+          "link": "https://www.dealabs.com/bons-plans/cuisinart-clicksmart-batterie-de-cuisine-18-pieces-a-poignee-amovible-revetement-ceramique-3480173",
+          "price": "92,90€",
+          "discount": 75,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-07T10:11:56+00:00",
+          "score": 12
+        },
         {
           "title": "Lot de 6 Ampoules LED Philips B35 - Forme Flamme, Culot E14",
           "link": "https://www.dealabs.com/bons-plans/pack-de-6-ampoules-led-philips-b35-forme-flamme-culot-e14-3480132",
@@ -238,16 +248,6 @@
           "source": "Dealabs",
           "published": "2026-12-07T07:36:38+00:00",
           "score": 12
-        },
-        {
-          "title": "Air Fryer Ninja Double Stack XL (SL451EU)",
-          "link": "https://www.dealabs.com/bons-plans/ninja-double-stack-xl-air-fryer-sl451eu-3480059",
-          "price": "189,99€",
-          "discount": 34,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-07T08:27:24+00:00",
-          "score": 8
         }
       ]
     }
