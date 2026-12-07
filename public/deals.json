@@ -1,24 +1,44 @@
 {
-  "updated_at": "2026-12-07T02:20:24+00:00",
+  "updated_at": "2026-12-07T04:01:58+00:00",
   "external": [
     {
-      "title": "Google Pixel 11 Pro XL – Smart...Android débloqué - Noir, 512GB - down 11.78% (156,50€) to 1.172,50€ from 1.329,00€",
-      "link": "https://fr.camelcamelcamel.com/product/B0H62LL171",
-      "price": "156,50€",
-      "discount": 78,
+      "title": "LEGO Icons Le Jardin d'automne 11372 - down 7.66% (6,01€) to 72,50€ from 78,51€",
+      "link": "https://fr.camelcamelcamel.com/product/B0FPXG6FS8",
+      "price": "6,01€",
+      "discount": 66,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-06T18:48:09+00:00",
-      "score": 15
+      "published": "2026-12-07T03:35:55+00:00",
+      "score": 17
     },
     {
-      "title": "One For All Support TV Tripod Full Metal (WM7461) - down 24.92% (28,16€) to 84,83€ from 112,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0BLP2M54D",
-      "price": "28,16€",
-      "discount": 92,
+      "title": "LEGO Botanicals Les fleurs de lune 11504 - down 3.88% (1,55€) to 38,44€ from 39,99€",
+      "link": "https://fr.camelcamelcamel.com/product/B0FPXCX4H7",
+      "price": "1,55€",
+      "discount": 88,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-06T20:11:39+00:00",
+      "published": "2026-12-07T03:29:46+00:00",
+      "score": 17
+    },
+    {
+      "title": "Lansay – PIXELO – Pixelo Kawai...Activité artistique sans écran - down 17.66% (3,00€) to 13,99€ from 16,99€",
+      "link": "https://fr.camelcamelcamel.com/product/B0H4VVNXFV",
+      "price": "3,00€",
+      "discount": 66,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-07T03:29:45+00:00",
+      "score": 14
+    },
+    {
+      "title": "LEGO Editions McLaren MasterCa... Fan de Sport Automobile 43017 - down 3.36% (2,08€) to 59,90€ from 61,98€",
+      "link": "https://fr.camelcamelcamel.com/product/B0FWNMT9X6",
+      "price": "2,08€",
+      "discount": 36,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-07T03:28:47+00:00",
       "score": 14
     },
     {
@@ -32,33 +52,13 @@
       "score": 13
     },
     {
-      "title": "KNIPEX 99 00 280 Tenaille russ...ser) noire atramentisée 280 mm - down 3.85% (0,62€) to 15,49€ from 16,11€",
-      "link": "https://fr.camelcamelcamel.com/product/B0001D9J1W",
-      "price": "0,62€",
-      "discount": 85,
+      "title": "Lexibook, Sega Sonic The Hedge...ie Rechargeable, Bleu, BT018SN - down 19.94% (4,98€) to 19,99€ from 24,97€",
+      "link": "https://fr.camelcamelcamel.com/product/B0DDBJ6LPW",
+      "price": "4,98€",
+      "discount": 94,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-07T01:15:49+00:00",
-      "score": 12
-    },
-    {
-      "title": "Chargeur RYOBI - RY36C2PA - 36V - 6.0Ah - 2 ports - down 7.78% (11,20€) to 132,79€ from 143,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0BSGJWC7J",
-      "price": "11,20€",
-      "discount": 78,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-07T00:48:32+00:00",
-      "score": 12
-    },
-    {
-      "title": "115° - [GOG] Streets of Rage 4 (Windows/macOS/Linux, DRM-frei) für 4,99 € (statt 24,99 €)",
-      "link": "https://www.mydealz.de/deals/gog-streets-of-rage-4-windowsmacoslinux-drm-frei-fur-499-eur-statt-2499-eur-2889382",
-      "price": "4,99€",
-      "discount": 80,
-      "merchant": "GOG",
-      "source": "mydealz",
-      "published": "2026-12-07T00:37:25+00:00",
+      "published": "2026-12-07T03:58:04+00:00",
       "score": 12
     }
   ],
@@ -69,17 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "181° - Bonnet léger GXCROR (Vendeur tiers)",
-          "link": "https://www.dealabs.com/bons-plans/bonnet-leger-et-respirant-pour-homme-et-femme-3479384",
-          "price": "6,49€",
-          "discount": 50,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-06T21:17:02+00:00",
-          "score": 12
-        },
-        {
-          "title": "101° - Orbitals sur Nintendo Switch 2",
+          "title": "109° - Orbitals sur Nintendo Switch 2",
           "link": "https://www.dealabs.com/bons-plans/orbitals-nintendo-switch-2-3479592",
           "price": "36,99€",
           "discount": null,
@@ -89,7 +79,7 @@
           "score": 11
         },
         {
-          "title": "101° - Carte graphique Gigabyte GeForce RTX 5060 Ti WINDFORCE Max OC 8G",
+          "title": "115° - Carte graphique Gigabyte GeForce RTX 5060 Ti WINDFORCE Max OC 8G",
           "link": "https://www.dealabs.com/bons-plans/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-8g-3479904",
           "price": "506,10€",
           "discount": null,
@@ -99,7 +89,7 @@
           "score": 8
         },
         {
-          "title": "151° - LEGO Icons Stranger Things : la Maison Creel (11370) - 2593 pièces, 13 figurines",
+          "title": "154° - LEGO Icons Stranger Things : la Maison Creel (11370) - 2593 pièces, 13 figurines",
           "link": "https://www.dealabs.com/bons-plans/lego-11370-stranger-things-la-maison-creel-3479412",
           "price": "199,99€",
           "discount": null,
@@ -107,6 +97,16 @@
           "source": "Dealabs",
           "published": "2026-12-06T21:27:56+00:00",
           "score": 7
+        },
+        {
+          "title": "123° - Dragon Ball Xenoverse 2 Deluxe Edition sur Xbox One & Series X|S & PC (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/dragon-ball-xenoverse-2-deluxe-edition-sur-xbox-one-series-xs-pc-dematerialise-3479747",
+          "price": "7,99€",
+          "discount": null,
+          "merchant": "Xbox Store",
+          "source": "Dealabs",
+          "published": "2026-12-07T01:09:09+00:00",
+          "score": 6
         }
       ]
     },
@@ -126,14 +126,14 @@
           "score": 18
         },
         {
-          "title": "PC Portable 16“ Gigabyte Gaming A16 CWH, 165Hz WUXGA, Core i7-13620H, Nvidia RTX 5070, 32 Go DDR5 5200MHz, 11 To Gen4 SSD",
-          "link": "https://www.dealabs.com/bons-plans/gigabyte-gaming-a16-cwh-ordinateur-portable-160-165hz-wuxga-core-i7-13620h-nvidia-rtx-5070-32go-ddr5-5200mhz-11to-gen4-ssd-3479769",
-          "price": "1 849,99€",
-          "discount": null,
+          "title": "Chargeur USB Ugreen Nexode 100W 3 Ports (Vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/chargeur-usb-ugreen-nexode-100w-3-ports-vendeur-tiers-3479932",
+          "price": "34,99€",
+          "discount": 50,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-12-06T19:36:17+00:00",
-          "score": 16
+          "published": "2026-12-07T03:30:11+00:00",
+          "score": 14
         },
         {
           "title": "[Client Amex] 30% remboursé sur Amazon jusqu'à 150€",
