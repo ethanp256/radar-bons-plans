@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-07T00:57:04+00:00",
+  "updated_at": "2026-12-07T02:20:24+00:00",
   "external": [
-    {
-      "title": "Cellularline | Chargeur Secteu...Phone, Tablet, iPad et MacBook - down 28.36% (9,81€) to 24,78€ from 34,59€",
-      "link": "https://fr.camelcamelcamel.com/product/B0BMQNPP6L",
-      "price": "9,81€",
-      "discount": 36,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-06T18:30:58+00:00",
-      "score": 18
-    },
     {
       "title": "Google Pixel 11 Pro XL – Smart...Android débloqué - Noir, 512GB - down 11.78% (156,50€) to 1.172,50€ from 1.329,00€",
       "link": "https://fr.camelcamelcamel.com/product/B0H62LL171",
@@ -32,7 +22,7 @@
       "score": 14
     },
     {
-      "title": "110° - Dynasty Warriors Origins - PS5 Playstation - Disc - Koei Tecmo - PEGI 16 - Hack & Slay - Otto Ersties zahlen nur 19,99€ @ Otto bzw. OttoUP",
+      "title": "114° - Dynasty Warriors Origins - PS5 Playstation - Disc - Koei Tecmo - PEGI 16 - Hack & Slay - Otto Ersties zahlen nur 19,99€ @ Otto bzw. OttoUP",
       "link": "https://www.mydealz.de/deals/dynasty-warriors-origins-ps5-playstation-disc-koei-tecmo-pegi-16-hack-slay-otto-ersties-zahlen-nur-1999eur-at-otto-bzw-ottoup-2890369",
       "price": "29,99€",
       "discount": null,
@@ -40,6 +30,16 @@
       "source": "mydealz",
       "published": "2026-12-07T00:30:50+00:00",
       "score": 13
+    },
+    {
+      "title": "KNIPEX 99 00 280 Tenaille russ...ser) noire atramentisée 280 mm - down 3.85% (0,62€) to 15,49€ from 16,11€",
+      "link": "https://fr.camelcamelcamel.com/product/B0001D9J1W",
+      "price": "0,62€",
+      "discount": 85,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-07T01:15:49+00:00",
+      "score": 12
     },
     {
       "title": "Chargeur RYOBI - RY36C2PA - 36V - 6.0Ah - 2 ports - down 7.78% (11,20€) to 132,79€ from 143,99€",
@@ -52,7 +52,7 @@
       "score": 12
     },
     {
-      "title": "108° - [GOG] Streets of Rage 4 (Windows/macOS/Linux, DRM-frei) für 4,99 € (statt 24,99 €)",
+      "title": "115° - [GOG] Streets of Rage 4 (Windows/macOS/Linux, DRM-frei) für 4,99 € (statt 24,99 €)",
       "link": "https://www.mydealz.de/deals/gog-streets-of-rage-4-windowsmacoslinux-drm-frei-fur-499-eur-statt-2499-eur-2889382",
       "price": "4,99€",
       "discount": 80,
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "175° - Bonnet léger GXCROR (Vendeur tiers)",
+          "title": "181° - Bonnet léger GXCROR (Vendeur tiers)",
           "link": "https://www.dealabs.com/bons-plans/bonnet-leger-et-respirant-pour-homme-et-femme-3479384",
           "price": "6,49€",
           "discount": 50,
@@ -79,7 +79,27 @@
           "score": 12
         },
         {
-          "title": "146° - LEGO Icons Stranger Things : la Maison Creel (11370) - 2593 pièces, 13 figurines",
+          "title": "101° - Orbitals sur Nintendo Switch 2",
+          "link": "https://www.dealabs.com/bons-plans/orbitals-nintendo-switch-2-3479592",
+          "price": "36,99€",
+          "discount": null,
+          "merchant": "JoyBuy",
+          "source": "Dealabs",
+          "published": "2026-12-07T02:16:14+00:00",
+          "score": 11
+        },
+        {
+          "title": "101° - Carte graphique Gigabyte GeForce RTX 5060 Ti WINDFORCE Max OC 8G",
+          "link": "https://www.dealabs.com/bons-plans/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-8g-3479904",
+          "price": "506,10€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-07T02:18:06+00:00",
+          "score": 8
+        },
+        {
+          "title": "151° - LEGO Icons Stranger Things : la Maison Creel (11370) - 2593 pièces, 13 figurines",
           "link": "https://www.dealabs.com/bons-plans/lego-11370-stranger-things-la-maison-creel-3479412",
           "price": "199,99€",
           "discount": null,
@@ -87,26 +107,6 @@
           "source": "Dealabs",
           "published": "2026-12-06T21:27:56+00:00",
           "score": 7
-        },
-        {
-          "title": "150° - Casque Moto intégral Ruroc AT4.0 Carbon Cthulhu - Tailles du S au 2XL",
-          "link": "https://www.dealabs.com/bons-plans/casque-moto-integral-ruroc-at40-carbon-cthulhu-tailles-du-s-au-2xl-3479744",
-          "price": "274,50€",
-          "discount": null,
-          "merchant": "Ruroc",
-          "source": "Dealabs",
-          "published": "2026-12-06T22:56:00+00:00",
-          "score": 5
-        },
-        {
-          "title": "115° - Garage Ringtones Pro gratuit sur Android (Dématérialisé - Play Store)",
-          "link": "https://www.dealabs.com/bons-plans/garage-ringtones-pro-gratuit-sur-android-dematerialise-play-store-3479371",
-          "price": null,
-          "discount": null,
-          "merchant": "Google Play",
-          "source": "Dealabs",
-          "published": "2026-12-06T23:33:59+00:00",
-          "score": 4
         }
       ]
     },
@@ -136,16 +136,6 @@
           "score": 16
         },
         {
-          "title": "PC Portable 16\" Asus Rog Strix G16 - IPS 300Hz, Intel Core Ultra 9 290HX Plus, RAM 16 Go, RTX 5070 Ti, 1 To SSD, WIN11",
-          "link": "https://www.dealabs.com/bons-plans/asus-rog-strix-g16-16-ips-300hz-intel-core-ultra-9-290hx-plus-ram-16gb-rtx-5070-ti-1tb-ssd-win11-3479730",
-          "price": "2 408,85€",
-          "discount": null,
-          "merchant": "Amazon.it",
-          "source": "Dealabs",
-          "published": "2026-12-06T18:04:50+00:00",
-          "score": 13
-        },
-        {
           "title": "[Client Amex] 30% remboursé sur Amazon jusqu'à 150€",
           "link": "https://www.dealabs.com/bons-plans/client-amex-amazon-30-3479901",
           "price": "150€",
@@ -153,6 +143,16 @@
           "merchant": "American Express",
           "source": "Dealabs",
           "published": "2026-12-07T00:17:19+00:00",
+          "score": 12
+        },
+        {
+          "title": "Lot de 24 Piles Rechargeables Amazon Basics AAA - NiMH Performantes, 800mAh, 1,2V, Préchargées",
+          "link": "https://www.dealabs.com/bons-plans/lot-de-24-piles-rechargeables-amazon-basics-aaa-nimh-performantes-800mah-12v-prechargees-3479907",
+          "price": "11,48€",
+          "discount": 80,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-07T00:06:27+00:00",
           "score": 12
         }
       ]
