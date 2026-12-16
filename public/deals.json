@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-16T02:43:45+00:00",
+  "updated_at": "2026-12-16T03:37:12+00:00",
   "external": [
+    {
+      "title": "MSI G32C4X Écran Gaming incurvé 31.5\" FHD - down 4.46% (7,39€) to 158,29€ from 165,68€",
+      "link": "https://fr.camelcamelcamel.com/product/B09YC8TBV8",
+      "price": "7,39€",
+      "discount": 46,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-16T02:57:50+00:00",
+      "score": 13
+    },
     {
       "title": "Electrotren HE2021 RENFE, auto... IV, 1 x Locomotive électrique - down 9.86% (26,84€) to 245,31€ from 272,15€",
       "link": "https://fr.camelcamelcamel.com/product/B0H294PFFT",
@@ -50,16 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-15T20:46:32+00:00",
       "score": 12
-    },
-    {
-      "title": "Fackelmann 40559 Premium Press...able Argent 27,5 x 11,5 x 6 cm - down 21.81% (2,89€) to 10,36€ from 13,25€",
-      "link": "https://fr.camelcamelcamel.com/product/B00HZ2UJBQ",
-      "price": "2,89€",
-      "discount": 81,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-15T19:37:48+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "135° - [Prime] Écharpe multifonction tube de ski Yaniky",
+          "title": "133° - [Prime] Écharpe multifonction tube de ski Yaniky",
           "link": "https://www.dealabs.com/bons-plans/yaniky-echarpe-multifonction-echarpe-tube-de-ski-3486618?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=yaniky-echarpe-multifonction-echarpe-tube-de-ski-3486618",
           "price": "3,49€",
           "discount": 90,
@@ -79,7 +79,7 @@
           "score": 12
         },
         {
-          "title": "248° - Manette Pro Nintendo Switch 2 édition Resident Evil Requiem (Livraison gratuite pour les membres NSO)",
+          "title": "253° - Manette Pro Nintendo Switch 2 édition Resident Evil Requiem (Livraison gratuite pour les membres NSO)",
           "link": "https://www.dealabs.com/bons-plans/manette-pro-nintendo-switch-2-edition-resident-evil-requiem-livraison-gratuite-pour-les-membres-nso-3486826?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=manette-pro-nintendo-switch-2-edition-resident-evil-requiem-livraison-gratuite-pour-les-membres-nso-3486826",
           "price": "69,99€",
           "discount": null,
@@ -99,7 +99,7 @@
           "score": 10
         },
         {
-          "title": "107° - Batterie Bosch Professional 18V GBA 18V 5.0Ah",
+          "title": "112° - Batterie Bosch Professional 18V GBA 18V 5.0Ah",
           "link": "https://www.dealabs.com/bons-plans/batterie-bosch-professional-18v-gba-18v-50ah-3486723?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=batterie-bosch-professional-18v-gba-18v-50ah-3486723",
           "price": "51,98€",
           "discount": 25,
