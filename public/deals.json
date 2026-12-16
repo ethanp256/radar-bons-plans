@@ -1,15 +1,25 @@
 {
-  "updated_at": "2026-12-16T13:49:52+00:00",
+  "updated_at": "2026-12-16T14:45:06+00:00",
   "external": [
     {
-      "title": "Cult of the Lamb: Definitive Edition - Switch - down 26.67% (12,00€) to 32,99€ from 44,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0GVSTGTNL",
-      "price": "12,00€",
-      "discount": 67,
+      "title": "Nattou Matelas à langer bebe e...r lavable - 50 x 70 cm - Taupe - down 15.70% (10,99€) to 59,00€ from 69,99€",
+      "link": "https://fr.camelcamelcamel.com/product/B0CRYJ8WKK",
+      "price": "10,99€",
+      "discount": 70,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-16T05:18:43+00:00",
-      "score": 16
+      "published": "2026-12-16T14:33:54+00:00",
+      "score": 12
+    },
+    {
+      "title": "Vileda Actifaser Chiffons Mult...races, lot de 1 (1 x 2 pièces) - down 32.94% (1,96€) to 3,99€ from 5,95€",
+      "link": "https://fr.camelcamelcamel.com/product/B00T2RBRZE",
+      "price": "1,96€",
+      "discount": 94,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-16T14:21:06+00:00",
+      "score": 12
     },
     {
       "title": "WELEDA - Huile de Massage Vergetures - 100 ml - down 40.58% (5,75€) to 8,42€ from 14,17€",
@@ -19,16 +29,6 @@
       "merchant": null,
       "source": "camelcamelcamel",
       "published": "2026-12-16T13:42:18+00:00",
-      "score": 12
-    },
-    {
-      "title": "117° - [Amazon Prime] Puma Herren Boxershorts (5er Pack) XL, XXL",
-      "link": "https://www.mydealz.de/deals/amazon-prime-puma-herren-boxershorts-5er-pack-2896426?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-prime-puma-herren-boxershorts-5er-pack-2896426",
-      "price": "22,57€",
-      "discount": 95,
-      "merchant": "Amazon",
-      "source": "mydealz",
-      "published": "2026-12-16T13:06:30+00:00",
       "score": 12
     },
     {
@@ -69,7 +69,17 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "324° - [Précommande] Console Nintendo Switch 2 The Duskbloods Édition Limitée",
+          "title": "110° - Manette Super Nintendo Entertainment System (SNES) pour Nintendo Switch",
+          "link": "https://www.dealabs.com/bons-plans/manette-super-nintendo-entertainment-system-snes-pour-nintendo-switch-3487350?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=manette-super-nintendo-entertainment-system-snes-pour-nintendo-switch-3487350",
+          "price": "20,99€",
+          "discount": null,
+          "merchant": "Nintendo",
+          "source": "Dealabs",
+          "published": "2026-12-16T14:42:56+00:00",
+          "score": 11
+        },
+        {
+          "title": "396° - [Précommande] Console Nintendo Switch 2 The Duskbloods Édition Limitée",
           "link": "https://www.dealabs.com/bons-plans/precommande-console-nintendo-switch-2-edition-limitee-the-duskbloods-cadeau-fidelite-3487176?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=precommande-console-nintendo-switch-2-edition-limitee-the-duskbloods-cadeau-fidelite-3487176",
           "price": "489,99€",
           "discount": null,
@@ -79,7 +89,7 @@
           "score": 11
         },
         {
-          "title": "127° - Kingdom Two Crowns sur Nintendo Switch (Dématérialisé)",
+          "title": "134° - Kingdom Two Crowns sur Nintendo Switch (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/kingdom-two-crowns-sur-nintendo-switch-dematerialise-3485843?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=kingdom-two-crowns-sur-nintendo-switch-dematerialise-3485843",
           "price": "1,99€",
           "discount": null,
@@ -89,23 +99,13 @@
           "score": 11
         },
         {
-          "title": "142° - Puzzle mécanique Book Nook 3D Bois ROKR - Rue Sakura Japonaise, avec musique & LED, LKS01 (via remise au paiement, vendeur tiers)",
+          "title": "199° - Puzzle mécanique Book Nook 3D Bois ROKR - Rue Sakura Japonaise, avec musique & LED, LKS01 (via remise au paiement, vendeur tiers)",
           "link": "https://www.dealabs.com/bons-plans/puzzle-mecanique-book-nook-3d-bois-rokr-rue-sakura-japonaise-avec-musique-led-lks01-via-remise-au-paiement-vendeur-tiers-3486995?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=puzzle-mecanique-book-nook-3d-bois-rokr-rue-sakura-japonaise-avec-musique-led-lks01-via-remise-au-paiement-vendeur-tiers-3486995",
           "price": "23,99€",
           "discount": 30,
           "merchant": "Amazon",
           "source": "Dealabs",
           "published": "2026-12-16T13:13:16+00:00",
-          "score": 8
-        },
-        {
-          "title": "118° - Ghost of Yotei sur PS5",
-          "link": "https://www.dealabs.com/bons-plans/ghost-of-yotei-ps5-3487235?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ghost-of-yotei-ps5-3487235",
-          "price": "36,94€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-16T13:06:02+00:00",
           "score": 8
         }
       ]
@@ -183,16 +183,6 @@
           "score": 16
         },
         {
-          "title": "Lego Batman L'Héritage du Chevalier Noir sur Nintendo Switch 2 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/lego-batman-lheritage-du-chevalier-noir-sur-nintendo-switch-2-en-precommande-dematerialisee-3487009?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=lego-batman-lheritage-du-chevalier-noir-sur-nintendo-switch-2-en-precommande-dematerialisee-3487009",
-          "price": "41,99€",
-          "discount": null,
-          "merchant": "Nintendo",
-          "source": "Dealabs",
-          "published": "2026-12-16T07:11:58+00:00",
-          "score": 16
-        },
-        {
           "title": "Hollow Knight sur PS5 - édition Fangamer avec manuel et carte",
           "link": "https://www.dealabs.com/bons-plans/jeu-ps5-hollow-knight-physique-edition-fangamer-avec-manuel-et-carte-3487104?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=jeu-ps5-hollow-knight-physique-edition-fangamer-avec-manuel-et-carte-3487104",
           "price": "29,99€",
@@ -201,6 +191,16 @@
           "source": "Dealabs",
           "published": "2026-12-16T09:18:58+00:00",
           "score": 15
+        },
+        {
+          "title": "Super Mario Party Jamboree + Jamboree TV sur Nintendo Switch 2",
+          "link": "https://www.dealabs.com/bons-plans/super-mario-party-jamboree-jamboree-tv-nintendo-switch-2-edition-3487310?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=super-mario-party-jamboree-jamboree-tv-nintendo-switch-2-edition-3487310",
+          "price": "53,95€",
+          "discount": null,
+          "merchant": "Cdiscount",
+          "source": "Dealabs",
+          "published": "2026-12-16T13:37:10+00:00",
+          "score": 13
         }
       ]
     },
