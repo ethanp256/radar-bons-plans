@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:46:53+00:00",
+  "updated_at": "2026-12-16T07:52:28+00:00",
   "external": [
     {
       "title": "Cult of the Lamb: Definitive Edition - Switch - down 26.67% (12,00€) to 32,99€ from 44,99€",
@@ -22,43 +22,43 @@
       "score": 13
     },
     {
-      "title": "195° - OBI Energy Tracker 65% Nachlass mit heyOBI-App",
-      "link": "https://www.mydealz.de/deals/obi-energy-tracker-65-nachlass-mit-heyobi-app-2896234?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=obi-energy-tracker-65-nachlass-mit-heyobi-app-2896234",
-      "price": "10,49€",
-      "discount": 65,
-      "merchant": "OBI",
+      "title": "NIVEA SUN Lait solaire Sensiti...on grasse pour peaux sensibles - down 32.86% (4,17€) to 8,52€ from 12,69€",
+      "link": "https://fr.camelcamelcamel.com/product/B07KRM66W5",
+      "price": "4,17€",
+      "discount": 86,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-16T07:45:10+00:00",
+      "score": 12
+    },
+    {
+      "title": "159° - Bambulab P2S combo",
+      "link": "https://www.mydealz.de/deals/bambulab-p2s-combo-100eur-preisnachlass-2896317?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=bambulab-p2s-combo-100eur-preisnachlass-2896317",
+      "price": "599€",
+      "discount": 70,
+      "merchant": "Bambu Lab",
       "source": "mydealz",
-      "published": "2026-12-16T05:45:09+00:00",
+      "published": "2026-12-16T07:21:21+00:00",
       "score": 12
     },
     {
-      "title": "KODAK Step Mini imprimante Mob...cm) Photos à Dos adhésif, Noir - down 27.77% (29,22€) to 75,99€ from 105,21€",
-      "link": "https://fr.camelcamelcamel.com/product/B08C6YGH12",
-      "price": "29,22€",
-      "discount": 77,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-16T05:42:08+00:00",
+      "title": "180° - Dartpfeile RED DRAGON Darts - Javelin Spectron - 85% Wolfram - 24g - Dart",
+      "link": "https://www.mydealz.de/deals/dartpfeile-red-dragon-darts-javelin-spectron-85-wolfram-24g-2896299?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dartpfeile-red-dragon-darts-javelin-spectron-85-wolfram-24g-2896299",
+      "price": "21,24€",
+      "discount": 85,
+      "merchant": "Amazon",
+      "source": "mydealz",
+      "published": "2026-12-16T07:05:38+00:00",
       "score": 12
     },
     {
-      "title": "Ravensburger - Croque Carotte ...ns - 22385 - Version Française - down 3.54% (0,67€) to 18,23€ from 18,90€",
-      "link": "https://fr.camelcamelcamel.com/product/B0DWT95N4R",
-      "price": "0,67€",
-      "discount": 54,
+      "title": "French Avenue Vulcan Feu Eau de parfum unisexe 100 ml - down 9.86% (3,65€) to 33,35€ from 37,00€",
+      "link": "https://fr.camelcamelcamel.com/product/B0F1DG61ND",
+      "price": "3,65€",
+      "discount": 86,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-16T05:17:10+00:00",
-      "score": 12
-    },
-    {
-      "title": "Veet - Crème Décolorante Visag... et Corps - 2 Flacons de 75 Ml - down 5.91% (0,25€) to 3,98€ from 4,23€",
-      "link": "https://fr.camelcamelcamel.com/product/B00NNTEOT8",
-      "price": "0,25€",
-      "discount": 91,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-16T04:54:19+00:00",
+      "published": "2026-12-16T07:03:23+00:00",
       "score": 12
     }
   ],
@@ -69,7 +69,27 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "155° - [Prime] Écharpe multifonction tube de ski Yaniky",
+          "title": "164° - [Précommande] LEGO Star Wars 75482 - Minifigurine grand format de Luke Skywalker - 981 Pièces (128,13€ par le lot de 2)",
+          "link": "https://www.dealabs.com/bons-plans/lego-star-wars-75482-12813eur-par-2-3486892?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lego-star-wars-75482-12813eur-par-2-3486892",
+          "price": "85,42€",
+          "discount": 50,
+          "merchant": "Cdiscount",
+          "source": "Dealabs",
+          "published": "2026-12-16T07:17:59+00:00",
+          "score": 17
+        },
+        {
+          "title": "114° - No Man's Sky sur PC & Mac (Dématérialisé - Steam)",
+          "link": "https://www.dealabs.com/bons-plans/no-mans-sky-pc-mac-steam-3486488?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=no-mans-sky-pc-mac-steam-3486488",
+          "price": "11,39€",
+          "discount": 75,
+          "merchant": "G2A",
+          "source": "Dealabs",
+          "published": "2026-12-16T07:31:35+00:00",
+          "score": 12
+        },
+        {
+          "title": "170° - [Prime] Écharpe multifonction tube de ski Yaniky",
           "link": "https://www.dealabs.com/bons-plans/yaniky-echarpe-multifonction-echarpe-tube-de-ski-3486618?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=yaniky-echarpe-multifonction-echarpe-tube-de-ski-3486618",
           "price": "3,49€",
           "discount": 90,
@@ -79,7 +99,7 @@
           "score": 12
         },
         {
-          "title": "122° - Dead Island Series Bundle - Dead Island Definitive Edition + Riptide Definitive Edition + Dead Island 2 Ultimate sur PS4/PS5 (Dématérialisé)",
+          "title": "135° - Dead Island Series Bundle - Dead Island Definitive Edition + Riptide Definitive Edition + Dead Island 2 Ultimate sur PS4/PS5 (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/dead-island-series-bundle-sur-ps4ps5-a-899-eur-3-jeux-3486791?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dead-island-series-bundle-sur-ps4ps5-a-899-eur-3-jeux-3486791",
           "price": "8,99€",
           "discount": null,
@@ -87,26 +107,6 @@
           "source": "Dealabs",
           "published": "2026-12-16T05:06:11+00:00",
           "score": 10
-        },
-        {
-          "title": "120° - LEGO Jurassic World 77985 - Les Fossiles de Dinosaure : Le Tricératops",
-          "link": "https://www.dealabs.com/bons-plans/lego-jurassic-world-77985-les-fossiles-de-dinosaure-le-triceratops-3486179?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lego-jurassic-world-77985-les-fossiles-de-dinosaure-le-triceratops-3486179",
-          "price": "65,90€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-16T05:06:44+00:00",
-          "score": 7
-        },
-        {
-          "title": "147° - Batterie Bosch Professional 18V GBA 18V 5.0Ah",
-          "link": "https://www.dealabs.com/bons-plans/batterie-bosch-professional-18v-gba-18v-50ah-3486723?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=batterie-bosch-professional-18v-gba-18v-50ah-3486723",
-          "price": "51,98€",
-          "discount": 25,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-16T00:41:36+00:00",
-          "score": 7
         }
       ]
     },
@@ -115,26 +115,6 @@
       "name": "High-Tech",
       "emoji": "💻",
       "deals": [
-        {
-          "title": "Alienware Aurora R12 i7-11700F, GeForce RTX 3060 12 Go, 32 Go de RAM DDR (vendeur tiers)",
-          "link": "https://www.dealabs.com/bons-plans/alienware-aurora-r12-i7-11700f-geforce-rtx-3060-12-go-32-go-de-ram-ddr-vendeur-tiers-3486980?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=alienware-aurora-r12-i7-11700f-geforce-rtx-3060-12-go-32-go-de-ram-ddr-vendeur-tiers-3486980",
-          "price": "550,88€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-16T06:21:15+00:00",
-          "score": 12
-        },
-        {
-          "title": "Abonnement de 2 Ans à Proton VPN (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736",
-          "price": "71,76€",
-          "discount": 70,
-          "merchant": "Proton VPN",
-          "source": "Dealabs",
-          "published": "2026-12-15T18:21:40+00:00",
-          "score": 12
-        },
         {
           "title": "Support Ecran PC Bras de Moniteur 100NB Ergonomic Smoovex - pour 2 Écran de 17 à 32\", Charge 9 Kg (Vendeur Tiers)",
           "link": "https://www.dealabs.com/bons-plans/bras-de-moniteur-100nb-ergonomic-smoovex-pour-2-ecran-17-a-32-pouces-charge-9-kg-support-ecran-pc-bras-mecanique-ecran-3486955?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=bras-de-moniteur-100nb-ergonomic-smoovex-pour-2-ecran-17-a-32-pouces-charge-9-kg-support-ecran-pc-bras-mecanique-ecran-3486955",
@@ -154,6 +134,26 @@
           "source": "Dealabs",
           "published": "2026-12-15T22:03:27+00:00",
           "score": 7
+        },
+        {
+          "title": "Écouteurs sans fil Apple AirPods 5 avec Boîtier de charge sans fil",
+          "link": "https://www.dealabs.com/bons-plans/apple-airpods-5-avec-boitier-de-charge-sans-fil-3486876?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=apple-airpods-5-avec-boitier-de-charge-sans-fil-3486876",
+          "price": "148€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-15T21:42:41+00:00",
+          "score": 6
+        },
+        {
+          "title": "Casque sans fil Beats 360 - Réduction de Bruit Active, Bluetooth, Noir",
+          "link": "https://www.dealabs.com/bons-plans/casque-beats-360-noir-avec-reduction-de-bruit-active-et-bluetooth-3487014?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=casque-beats-360-noir-avec-reduction-de-bruit-active-et-bluetooth-3487014",
+          "price": "279,99€",
+          "discount": null,
+          "merchant": "Boulanger",
+          "source": "Dealabs",
+          "published": "2026-12-16T07:19:11+00:00",
+          "score": 5
         }
       ]
     },
@@ -173,16 +173,6 @@
           "score": 21
         },
         {
-          "title": "Rise Eterna War sur PS4 et PS5 (dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/rise-eterna-war-sur-ps4-et-ps5-a-099-eur-dematerialise-3486811?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=rise-eterna-war-sur-ps4-et-ps5-a-099-eur-dematerialise-3486811",
-          "price": "0,99€",
-          "discount": 90,
-          "merchant": "PlayStation Store",
-          "source": "Dealabs",
-          "published": "2026-12-15T20:18:56+00:00",
-          "score": 21
-        },
-        {
           "title": "Sonic X Shadow Generations Digital Deluxe sur PS4 / PS5 (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/sonic-x-shadow-generations-digital-deluxe-sur-ps4-et-ps5-dematerialise-3486835?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=sonic-x-shadow-generations-digital-deluxe-sur-ps4-et-ps5-dematerialise-3486835",
           "price": "14,99€",
@@ -193,14 +183,24 @@
           "score": 20
         },
         {
-          "title": "Monster Energy Supercross 2 Special Edition sur PS4 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/monster-energy-supercross-2-special-edition-sur-ps4-a-399-eur-3486815?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=monster-energy-supercross-2-special-edition-sur-ps4-a-399-eur-3486815",
-          "price": "3,99€",
-          "discount": 90,
-          "merchant": "PlayStation Store",
+          "title": "Lego Batman L'Héritage du Chevalier Noir sur Nintendo Switch 2 (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/lego-batman-lheritage-du-chevalier-noir-sur-nintendo-switch-2-en-precommande-dematerialisee-3487009?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=lego-batman-lheritage-du-chevalier-noir-sur-nintendo-switch-2-en-precommande-dematerialisee-3487009",
+          "price": "41,99€",
+          "discount": null,
+          "merchant": "Nintendo",
           "source": "Dealabs",
-          "published": "2026-12-15T20:21:09+00:00",
-          "score": 15
+          "published": "2026-12-16T07:11:58+00:00",
+          "score": 16
+        },
+        {
+          "title": "[Précommande] Fable sur PS5 et Xbox Serie X",
+          "link": "https://www.dealabs.com/bons-plans/fable-sur-ps5-et-xbox-serie-x-3486949?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=fable-sur-ps5-et-xbox-serie-x-3486949",
+          "price": "54,99€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-16T06:09:12+00:00",
+          "score": 12
         }
       ]
     },
@@ -240,13 +240,13 @@
           "score": 8
         },
         {
-          "title": "Friteuse sans huile Silvercrest Double Zone SHFDD 2600 D1 - Airfryer 9,5L, Noir",
-          "link": "https://www.dealabs.com/bons-plans/friteuse-a-air-chaud-double-zone-silvercrest-shfdd-2600-d1-95l-avec-code-3486927?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=friteuse-a-air-chaud-double-zone-silvercrest-shfdd-2600-d1-95l-avec-code-3486927",
-          "price": "74,25€",
-          "discount": 25,
-          "merchant": "Lidl",
+          "title": "Aspirateur Traineau sans sac Dyson Big Ball Turbine - 180 AW (Via 20€ sur la Carte de Fidélité)",
+          "link": "https://www.dealabs.com/bons-plans/aspirateur-traineau-sans-sac-dyson-big-ball-turbine-180-aw-via-20eur-sur-carte-fidelite-3486973?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=aspirateur-traineau-sans-sac-dyson-big-ball-turbine-180-aw-via-20eur-sur-carte-fidelite-3486973",
+          "price": "199€",
+          "discount": null,
+          "merchant": "Carrefour",
           "source": "Dealabs",
-          "published": "2026-12-16T00:26:22+00:00",
+          "published": "2026-12-16T06:51:27+00:00",
           "score": 7
         }
       ]
