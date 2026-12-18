@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-18T18:38:13+00:00",
+  "updated_at": "2026-12-18T19:38:54+00:00",
   "external": [
+    {
+      "title": "Hager Disjoncteur FI 1 pôle + N 16 A-B 30 mA ADC916D - down 22.89% (14,21€) to 47,88€ from 62,09€",
+      "link": "https://fr.camelcamelcamel.com/product/B004W7C6YK",
+      "price": "14,21€",
+      "discount": 89,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-18T19:15:05+00:00",
+      "score": 12
+    },
     {
       "title": "BRITA carafe filtrante en verr...réduit les PFAS et le calcaire - down 11.75% (7,28€) to 54,67€ from 61,95€",
       "link": "https://fr.camelcamelcamel.com/product/B0BT1F3BV2",
@@ -32,16 +42,6 @@
       "score": 12
     },
     {
-      "title": "135° - [Steam] Yakuza Kiwami 2 für 1,99€",
-      "link": "https://www.mydealz.de/deals/steam-yakuza-kiwami-2-fur-199eur-90-2897914?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=steam-yakuza-kiwami-2-fur-199eur-90-2897914",
-      "price": "1,99€",
-      "discount": 90,
-      "merchant": "Steam",
-      "source": "mydealz",
-      "published": "2026-12-18T18:04:54+00:00",
-      "score": 12
-    },
-    {
       "title": "Draper Expert 76040 Mèche tarière standard 25 mm - down 30.71% (6,52€) to 14,71€ from 21,23€",
       "link": "https://fr.camelcamelcamel.com/product/B00206SQ0S",
       "price": "6,52€",
@@ -69,17 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "200° - 50% de cagnottés sur les jouets - Ex. : LEGO Ideas Disney Pixar Luxo Jr. 21357 - E.Leclerc Pontchateau (44)",
-          "link": "https://www.dealabs.com/bons-plans/lego-et-jouets-50-en-ticket-leclerc-3488868?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lego-et-jouets-50-en-ticket-leclerc-3488868",
-          "price": "24€",
-          "discount": 50,
-          "merchant": "E.Leclerc",
-          "source": "Dealabs",
-          "published": "2026-12-18T16:53:45+00:00",
-          "score": 17
-        },
-        {
-          "title": "204° - Luigi's Mansion 2 HD sur Nintendo Switch",
+          "title": "246° - Luigi's Mansion 2 HD sur Nintendo Switch",
           "link": "https://www.dealabs.com/bons-plans/luigis-mansion-2-hd-sur-nintendo-switch-3488864?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=luigis-mansion-2-hd-sur-nintendo-switch-3488864",
           "price": "37,31€",
           "discount": null,
@@ -89,7 +79,7 @@
           "score": 11
         },
         {
-          "title": "182° - Console Nintendo Switch 2 batterie remplaçable + The Legend Of Zelda Ocarina Of Time (Version Physique)",
+          "title": "223° - Console Nintendo Switch 2 batterie remplaçable + The Legend Of Zelda Ocarina Of Time (Version Physique)",
           "link": "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-batterie-remplacable-the-legend-of-zelda-ocarina-of-time-3488859?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=console-nintendo-switch-2-batterie-remplacable-the-legend-of-zelda-ocarina-of-time-3488859",
           "price": "483,99€",
           "discount": null,
@@ -99,14 +89,24 @@
           "score": 11
         },
         {
-          "title": "128° - Console Nintendo Switch 2 - The Legend of Zelda Edition Limitée 40ème anniversaire - Batterie remplaçable (via Retrait Magasin)",
-          "link": "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-the-legend-of-zelda-edition-limitee-40eme-anniversaire-via-retrait-magasin-3488895?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=console-nintendo-switch-2-the-legend-of-zelda-edition-limitee-40eme-anniversaire-via-retrait-magasin-3488895",
-          "price": "489,99€",
+          "title": "116° - Hell is Us Edition Standard sur PS5 (Vendeur Tiers)",
+          "link": "https://www.dealabs.com/bons-plans/hell-is-us-playstation-5-jeu-action-aventure-3488619?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=hell-is-us-playstation-5-jeu-action-aventure-3488619",
+          "price": "17,90€",
           "discount": null,
-          "merchant": "Fnac",
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-12-18T16:13:51+00:00",
-          "score": 11
+          "published": "2026-12-18T18:55:25+00:00",
+          "score": 10
+        },
+        {
+          "title": "133° - Battlefield 6 Édition Standard sur PS5",
+          "link": "https://www.dealabs.com/bons-plans/battlefield-6-edition-standard-sur-ps5-3488768?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=battlefield-6-edition-standard-sur-ps5-3488768",
+          "price": "23,10€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-18T18:55:11+00:00",
+          "score": 10
         }
       ]
     },
@@ -116,14 +116,14 @@
       "emoji": "💻",
       "deals": [
         {
-          "title": "[Précommande] Pack Console PS5 + Call Of Duty Modern Warfare 4 + Casque Sans Fil Pulse",
-          "link": "https://www.dealabs.com/bons-plans/pack-playstation-5-call-of-duty-modern-warfare-4-casque-sans-fil-pulse-3488831?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=pack-playstation-5-call-of-duty-modern-warfare-4-casque-sans-fil-pulse-3488831",
-          "price": "799,97€",
+          "title": "PC Portable 13\" Apple Macbook Neo - 512 Go SSD, 8 Go RAM",
+          "link": "https://www.dealabs.com/bons-plans/macbook-neo-512go-ssd-3489029?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=macbook-neo-512go-ssd-3489029",
+          "price": "799€",
           "discount": null,
-          "merchant": "Micromania Zing",
+          "merchant": "Cdiscount",
           "source": "Dealabs",
-          "published": "2026-12-18T14:10:44+00:00",
-          "score": 13
+          "published": "2026-12-18T19:11:36+00:00",
+          "score": 12
         },
         {
           "title": "[Macif] TV 65\" LG OLED65G56LS - OLED , 4K, Avec pied",
@@ -146,14 +146,14 @@
           "score": 9
         },
         {
-          "title": "Écran gamer 27\" HyperX Omen 27q - QD-OLED, 240 Hz, 0,03ms GtG, Rotation/inclinaison/Hauteur/Pivot",
-          "link": "https://www.dealabs.com/bons-plans/ecran-gamer-27-hyperx-omen-27q-qd-oled-240-hz-003ms-gtg-rotationinclinaisonhauteurpivot-3488860?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=ecran-gamer-27-hyperx-omen-27q-qd-oled-240-hz-003ms-gtg-rotationinclinaisonhauteurpivot-3488860",
-          "price": "296€",
+          "title": "PC Portable 14\" Acer Aspire GO 14 AG14-72P-53KD - WUXGA, 60 HZ, Intel Core 5, 16 GO RAM, 512 GO SSD",
+          "link": "https://www.dealabs.com/bons-plans/pc-portable-acer-aspire-go-14-wuxga-core-5-120u-16-go-ram-512-go-ssd-3489014?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=pc-portable-acer-aspire-go-14-wuxga-core-5-120u-16-go-ram-512-go-ssd-3489014",
+          "price": "585,39€",
           "discount": null,
-          "merchant": "HyperX",
+          "merchant": "Darty",
           "source": "Dealabs",
-          "published": "2026-12-18T14:58:53+00:00",
-          "score": 9
+          "published": "2026-12-18T18:42:19+00:00",
+          "score": 8
         }
       ]
     },
@@ -210,14 +210,14 @@
       "emoji": "🏠",
       "deals": [
         {
-          "title": "Écran UST Cadre Fixe 100\" ALR 85% PET Crystal Classic - Gain 0.6, Vidéoprojecteur UST",
-          "link": "https://www.dealabs.com/bons-plans/ecran-ust-cadre-fixe-100-alr-85-pet-crystal-classic-gain-06-videoprojecteur-ust-3488575?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=ecran-ust-cadre-fixe-100-alr-85-pet-crystal-classic-gain-06-videoprojecteur-ust-3488575",
-          "price": "359,15€",
-          "discount": 85,
-          "merchant": "NothingProjector",
+          "title": "Appareil à raclette 6 personnes Princess 162725 - Ø 30 cm, 800 W, Plaque amovible antiadhésive, Coupelles compatibles lave-vaisselle",
+          "link": "https://www.dealabs.com/bons-plans/appareil-a-raclette-6-personnes-princess-162725-o-30-cm-800-w-plaque-amovible-antiadhesive-coupelles-compatibles-lave-vaisselle-3489034?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=appareil-a-raclette-6-personnes-princess-162725-o-30-cm-800-w-plaque-amovible-antiadhesive-coupelles-compatibles-lave-vaisselle-3489034",
+          "price": "21,99€",
+          "discount": 31,
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-12-18T08:01:22+00:00",
-          "score": 14
+          "published": "2026-12-18T19:18:51+00:00",
+          "score": 8
         },
         {
           "title": "Balai Aspirateur sans fil Roborock H60 Ultra - 210AW, Flexible",
@@ -240,14 +240,14 @@
           "score": 5
         },
         {
-          "title": "Poêle à bois France Turbo Lorena 8 kW",
-          "link": "https://www.dealabs.com/bons-plans/poele-a-bois-france-turbo-lorena-8-kw-3488715?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=poele-a-bois-france-turbo-lorena-8-kw-3488715",
-          "price": "949,05€",
-          "discount": 5,
-          "merchant": "Discount et Qualité",
+          "title": "10% de Réduction dès 2 articles achetés",
+          "link": "https://www.dealabs.com/codes-promo/10-des-deux-articles-sur-tefal-3489019?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=10-des-deux-articles-sur-tefal-3489019",
+          "price": "245€",
+          "discount": 10,
+          "merchant": "Tefal",
           "source": "Dealabs",
-          "published": "2026-12-18T11:20:13+00:00",
-          "score": 3
+          "published": "2026-12-18T18:53:52+00:00",
+          "score": 4
         }
       ]
     }
