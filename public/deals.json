@@ -1,36 +1,6 @@
 {
-  "updated_at": "2026-12-18T09:40:44+00:00",
+  "updated_at": "2026-12-18T10:37:59+00:00",
   "external": [
-    {
-      "title": "Pack de protection pour Nintendo Switch - down 13.34% (2,00€) to 12,99€ from 14,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B01MYS6ZSX",
-      "price": "2,00€",
-      "discount": 34,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-18T07:10:09+00:00",
-      "score": 17
-    },
-    {
-      "title": "645° - KTC H27D9 - 27\" Monitor | WQHD 2560×1440, 100Hz (OC 120Hz), IPS-Panel, HDR10, Adaptive Sync, 99% sRGB, 95% DCI-P3, 2x HDMI 2.0 & 1x DP 1.4",
-      "link": "https://www.mydealz.de/deals/ktc-h27d9-27-monitor-wqhd-25601440-100hz-oc-120hz-ips-panel-hdr10-adaptive-sync-99-srgb-95-dci-p3-2x-hdmi-20-1x-dp-14-2880301?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ktc-h27d9-27-monitor-wqhd-25601440-100hz-oc-120hz-ips-panel-hdr10-adaptive-sync-99-srgb-95-dci-p3-2x-hdmi-20-1x-dp-14-2880301",
-      "price": "95,99€",
-      "discount": 95,
-      "merchant": "Joybuy",
-      "source": "mydealz",
-      "published": "2026-12-18T08:50:03+00:00",
-      "score": 15
-    },
-    {
-      "title": "123° - [itch.io | Steam Demo] PAPERENTS – Psycho-Horrorspiel kostenlos für PC & Mac (Remake mit 95 % positiven Steam-Bewertungen)",
-      "link": "https://www.mydealz.de/deals/itchio-steam-paperents-psycho-horrorspiel-kostenlos-fur-pc-mac-remake-mit-95-positiven-steam-bewertungen-2897578?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=itchio-steam-paperents-psycho-horrorspiel-kostenlos-fur-pc-mac-remake-mit-95-positiven-steam-bewertungen-2897578",
-      "price": null,
-      "discount": 95,
-      "merchant": "itch.io",
-      "source": "mydealz",
-      "published": "2026-12-18T09:09:37+00:00",
-      "score": 14
-    },
     {
       "title": "Sony BRAVIA Theatre U – Encein...ial Sound Personaliser, HT-AN7 - down 48.62% (141,00€) to 149,00€ from 290,00€",
       "link": "https://fr.camelcamelcamel.com/product/B0D1864LXC",
@@ -42,23 +12,53 @@
       "score": 14
     },
     {
-      "title": "Zenker Moule à Pain et Cake Antiadhésif en Acier 31 cm - down 24.87% (4,70€) to 14,20€ from 18,90€",
-      "link": "https://fr.camelcamelcamel.com/product/B07B7NLL9P",
-      "price": "4,70€",
-      "discount": 87,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-18T09:31:26+00:00",
+      "title": "107° - [Steam] House Flipper (PC) für 2,45 € statt 24,50 € (-90%)",
+      "link": "https://www.mydealz.de/deals/steam-house-flipper-pc-fur-245-eur-statt-2450-eur-90-2897404?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=steam-house-flipper-pc-fur-245-eur-statt-2450-eur-90-2897404",
+      "price": "2,45€",
+      "discount": 90,
+      "merchant": "Steam",
+      "source": "mydealz",
+      "published": "2026-12-18T10:32:19+00:00",
       "score": 12
     },
     {
-      "title": "Bostik FIXPRO – Mastic Plinthe...ate – Blanc – Cartouche 290 ml - down 15.84% (1,60€) to 8,50€ from 10,10€",
-      "link": "https://fr.camelcamelcamel.com/product/B01DVK5BZE",
-      "price": "1,60€",
-      "discount": 84,
+      "title": "Panneau Chantier interdit au p...c - Rigide 330x200mm - 4160665 - down 12.52% (1,00€) to 6,99€ from 7,99€",
+      "link": "https://fr.camelcamelcamel.com/product/B007C1VA2W",
+      "price": "1,00€",
+      "discount": 52,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-18T09:25:25+00:00",
+      "published": "2026-12-18T10:05:35+00:00",
+      "score": 12
+    },
+    {
+      "title": "Service À Fondue 6 Fourchettes - MEN426N - down 9.92% (6,24€) to 56,66€ from 62,90€",
+      "link": "https://fr.camelcamelcamel.com/product/B0D2545DM2",
+      "price": "6,24€",
+      "discount": 92,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-18T10:05:11+00:00",
+      "score": 12
+    },
+    {
+      "title": "HOME DECO FACTORY Saladier en ...nguier Dune 33 cm Moderne Noir - down 8.80% (2,20€) to 22,79€ from 24,99€",
+      "link": "https://fr.camelcamelcamel.com/product/B0DH7TCDNP",
+      "price": "2,20€",
+      "discount": 80,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-18T10:03:28+00:00",
+      "score": 12
+    },
+    {
+      "title": "Paladone Tasse à café Disney e...s chaudes, thé, chocolat chaud - down 9.95% (1,30€) to 11,76€ from 13,06€",
+      "link": "https://fr.camelcamelcamel.com/product/B0DYF448XZ",
+      "price": "1,30€",
+      "discount": 95,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-18T10:01:24+00:00",
       "score": 12
     }
   ],
@@ -69,7 +69,17 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "115° - Final Fantasy Resonance sur Nintendo Switch 2",
+          "title": "120° - 80% de réduction sur tout le site - callofduty.com",
+          "link": "https://www.dealabs.com/bons-plans/80-de-reduction-sur-vetement-boutique-officielle-call-of-duty-3488250?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=80-de-reduction-sur-vetement-boutique-officielle-call-of-duty-3488250",
+          "price": "13€",
+          "discount": 80,
+          "merchant": null,
+          "source": "Dealabs",
+          "published": "2026-12-18T10:11:03+00:00",
+          "score": 12
+        },
+        {
+          "title": "127° - Final Fantasy Resonance sur Nintendo Switch 2",
           "link": "https://www.dealabs.com/bons-plans/final-fantasy-resonance-sur-nintendo-switch-2-3488423?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=final-fantasy-resonance-sur-nintendo-switch-2-3488423",
           "price": "45,28€",
           "discount": null,
@@ -79,34 +89,24 @@
           "score": 12
         },
         {
-          "title": "110° - Yoshi and the Mysterious Book sur Nintendo Switch 2",
-          "link": "https://www.dealabs.com/bons-plans/yoshi-and-the-mysterious-book-jeu-nintendo-switch-2-3488237?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=yoshi-and-the-mysterious-book-jeu-nintendo-switch-2-3488237",
-          "price": "46,49€",
+          "title": "110° - The Talos Principle: Deluxe Edition sur Nintendo Switch (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/the-talos-principle-deluxe-edition-sur-nintendo-switch-dematerialise-3488128?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=the-talos-principle-deluxe-edition-sur-nintendo-switch-dematerialise-3488128",
+          "price": "2,49€",
           "discount": null,
-          "merchant": "Cdiscount",
+          "merchant": "Nintendo",
           "source": "Dealabs",
-          "published": "2026-12-18T09:16:26+00:00",
+          "published": "2026-12-18T10:13:49+00:00",
           "score": 11
         },
         {
-          "title": "154° - Console Nintendo Switch 2 + Switch Sports Resort (batterie remplaçable par l'utilisateur)",
-          "link": "https://www.dealabs.com/bons-plans/nintendo-switch-2-console-le-jeu-switch-sports-resort-batterie-remplacable-par-lutilisateur-3488147?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nintendo-switch-2-console-le-jeu-switch-sports-resort-batterie-remplacable-par-lutilisateur-3488147",
-          "price": "459,98€",
-          "discount": null,
-          "merchant": "Amazon",
+          "title": "147° - 30% de réduction sur une sélection de sets Lego (hors marketplace)",
+          "link": "https://www.dealabs.com/bons-plans/30-sur-une-selection-de-sets-lego-3488435?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=30-sur-une-selection-de-sets-lego-3488435",
+          "price": null,
+          "discount": 30,
+          "merchant": "LDLC",
           "source": "Dealabs",
-          "published": "2026-12-18T07:03:25+00:00",
+          "published": "2026-12-18T09:56:47+00:00",
           "score": 11
-        },
-        {
-          "title": "189° - It Takes Two sur PS4 & PS5 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/it-takes-two-sur-ps4-ps5-dematerialise-3488445?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=it-takes-two-sur-ps4-ps5-dematerialise-3488445",
-          "price": "7,99€",
-          "discount": null,
-          "merchant": "PlayStation Store",
-          "source": "Dealabs",
-          "published": "2026-12-18T08:12:55+00:00",
-          "score": 10
         }
       ]
     },
@@ -136,16 +136,6 @@
           "score": 15
         },
         {
-          "title": "PC Portable 16\" Gigabyte Gaming A16 - Intel Ultra 9 185H, RTX 5070, RAM 16 Go DDR5, SSD 1 To, 165Hz QHD, Windows 11",
-          "link": "https://www.dealabs.com/bons-plans/gigabyte-gaming-a16-16-165hz-qhd-rtx-5070-intel-ultra-9-185h-3488432?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=gigabyte-gaming-a16-16-165hz-qhd-rtx-5070-intel-ultra-9-185h-3488432",
-          "price": "1 487,95€",
-          "discount": null,
-          "merchant": "Topachat",
-          "source": "Dealabs",
-          "published": "2026-12-18T00:18:02+00:00",
-          "score": 14
-        },
-        {
           "title": "Remises jusqu'à 60% sur une sélection d'appareils Ring : caméras dès 24,99€, sonnettes dès 49,99€, alarmes dès 159,99€",
           "link": "https://www.dealabs.com/bons-plans/promos-ring-jusqua-60-cameras-des-2499eur-sonnettes-des-4999eur-alarmes-des-15999eur-3488517?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=promos-ring-jusqua-60-cameras-des-2499eur-sonnettes-des-4999eur-alarmes-des-15999eur-3488517",
           "price": "24,99€",
@@ -154,6 +144,16 @@
           "source": "Dealabs",
           "published": "2026-12-18T06:51:04+00:00",
           "score": 12
+        },
+        {
+          "title": "Casque sans fil JBL Tune 680NC - Bluetooth, avec Réduction Active du Bruit",
+          "link": "https://www.dealabs.com/bons-plans/casque-sans-fil-jbl-tune-680nc-bluetooth-avec-reduction-active-du-bruit-3488673?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=casque-sans-fil-jbl-tune-680nc-bluetooth-avec-reduction-active-du-bruit-3488673",
+          "price": "59,99€",
+          "discount": null,
+          "merchant": "Fnac",
+          "source": "Dealabs",
+          "published": "2026-12-18T10:25:57+00:00",
+          "score": 7
         }
       ]
     },
@@ -183,23 +183,23 @@
           "score": 13
         },
         {
-          "title": "Radiant Silvergun sur Nintendo Switch (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/radiant-silvergun-3488637?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=radiant-silvergun-3488637",
-          "price": "6,79€",
-          "discount": null,
-          "merchant": "Nintendo",
+          "title": "Jeu VR Dungeons of Eternity sur Meta Quest 2/3/3S/Pro (dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/jeu-vr-dungeons-of-eternity-sur-meta-quest-233spro-dematerialise-495-3488676?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=jeu-vr-dungeons-of-eternity-sur-meta-quest-233spro-dematerialise-495-3488676",
+          "price": "14,99€",
+          "discount": 50,
+          "merchant": "Meta",
           "source": "Dealabs",
-          "published": "2026-12-18T09:25:05+00:00",
-          "score": 11
+          "published": "2026-12-18T10:29:31+00:00",
+          "score": 12
         },
         {
-          "title": "Ocarina Hori pour Nintendo Switch - Cultura la défense (92)",
-          "link": "https://www.dealabs.com/bons-plans/ocarina-hori-3488609?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=ocarina-hori-3488609",
-          "price": "49,99€",
+          "title": "Disgaea 7 Complete Deluxe Edition sur Nintendo Switch 2",
+          "link": "https://www.dealabs.com/bons-plans/disgaea-7-complete-deluxe-edition-sur-nintendo-switch-2-3488667?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=disgaea-7-complete-deluxe-edition-sur-nintendo-switch-2-3488667",
+          "price": "29,09€",
           "discount": null,
-          "merchant": "Cultura",
+          "merchant": "JoyBuy",
           "source": "Dealabs",
-          "published": "2026-12-18T08:50:05+00:00",
+          "published": "2026-12-18T10:21:10+00:00",
           "score": 11
         }
       ]
