@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:29:12+00:00",
+  "updated_at": "2026-12-19T06:40:11+00:00",
   "external": [
     {
       "title": "LEGO Editions La Lune de Concert d'Olivia Rodrigo 43029 - down 4.88% (2,00€) to 38,99€ from 40,99€",
@@ -10,6 +10,16 @@
       "source": "camelcamelcamel",
       "published": "2026-12-19T03:59:37+00:00",
       "score": 17
+    },
+    {
+      "title": "Amazon Basics Tringle de ridea...justable, nickel, 107 à 185 cm - down 23.54% (4,20€) to 13,64€ from 17,84€",
+      "link": "https://fr.camelcamelcamel.com/product/B09SJ5KFQ5",
+      "price": "4,20€",
+      "discount": 54,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-19T06:19:02+00:00",
+      "score": 12
     },
     {
       "title": "Lexibook, Crosslander Grue RC, RCP35 - down 16.67% (10,00€) to 49,99€ from 59,99€",
@@ -42,24 +52,14 @@
       "score": 12
     },
     {
-      "title": "VTech - Gabby et La Maison Mag... à 7 Ans - Contenu en Français - down 3.77% (0,64€) to 16,35€ from 16,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0CKWHC29R",
-      "price": "0,64€",
-      "discount": 77,
+      "title": "Stylos Stitch à Personnaliser ...atifs 25 Accessoires Dès 6 Ans - down 8.45% (1,24€) to 13,43€ from 14,67€",
+      "link": "https://fr.camelcamelcamel.com/product/B0FD42XTTH",
+      "price": "1,24€",
+      "discount": 45,
       "merchant": null,
       "source": "camelcamelcamel",
-      "published": "2026-12-19T03:57:58+00:00",
-      "score": 12
-    },
-    {
-      "title": "edding 5200 vernis clair perma...a peinture - vernis en aérosol - down 22.72% (2,27€) to 7,72€ from 9,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B06XRFCS9X",
-      "price": "2,27€",
-      "discount": 72,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-19T03:41:40+00:00",
-      "score": 12
+      "published": "2026-12-19T04:09:40+00:00",
+      "score": 11
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "154° - Darwin's Paradox! sur Nintendo Switch 2",
+          "title": "156° - Darwin's Paradox! sur Nintendo Switch 2",
           "link": "https://www.dealabs.com/bons-plans/darwins-paradox-switch-2-3488465?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=darwins-paradox-switch-2-3488465",
           "price": "9,99€",
           "discount": 60,
@@ -79,7 +79,7 @@
           "score": 21
         },
         {
-          "title": "131° - Radiant Silvergun sur Nintendo Switch (Dématérialisé)",
+          "title": "133° - Radiant Silvergun sur Nintendo Switch (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/radiant-silvergun-3488637?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=radiant-silvergun-3488637",
           "price": "6,79€",
           "discount": null,
@@ -89,7 +89,7 @@
           "score": 11
         },
         {
-          "title": "111° - Pack Nintendo Switch 1 Mario Kart 8 Deluxe - Carrefour Begles Rives D'arcins (33)",
+          "title": "116° - Pack Nintendo Switch 1 Mario Kart 8 Deluxe - Carrefour Begles Rives D'arcins (33)",
           "link": "https://www.dealabs.com/bons-plans/pack-nintendo-switch-1-mario-kart-8-deluxe-carrefour-begles-rives-darcins-33-3487898?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=pack-nintendo-switch-1-mario-kart-8-deluxe-carrefour-begles-rives-darcins-33-3487898",
           "price": "199,99€",
           "discount": null,
@@ -99,7 +99,7 @@
           "score": 11
         },
         {
-          "title": "195° - [Abonnés Switch Online] Manettes Nintendo Entertainment System (NES) pour Nintendo Switch",
+          "title": "206° - [Abonnés Switch Online] Manettes Nintendo Entertainment System (NES) pour Nintendo Switch",
           "link": "https://www.dealabs.com/bons-plans/manettes-nintendo-entertainment-system-nes-pour-nintendo-switch-3488702?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=manettes-nintendo-entertainment-system-nes-pour-nintendo-switch-3488702",
           "price": "41,99€",
           "discount": null,
@@ -146,7 +146,7 @@
           "score": 11
         },
         {
-          "title": "Ecran PC 32\" Gigabyte GO27Q32 - QD-OLED QHD Penta Tandem",
+          "title": "Ecran PC 27\" Gigabyte GO27Q32 - QD-OLED QHD Penta Tandem",
           "link": "https://www.dealabs.com/bons-plans/gigabyte-go27q32-qd-oled-qhd-penta-tandem-3489144?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=gigabyte-go27q32-qd-oled-qhd-penta-tandem-3489144",
           "price": "479,90€",
           "discount": 5,
