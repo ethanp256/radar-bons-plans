@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:37:03+00:00",
+  "updated_at": "2026-12-20T01:41:44+00:00",
   "external": [
     {
       "title": "JBL Tune 780NC Casque Circum-Auriculaire sans Fil, Noir - down 12.50% (10,00€) to 69,99€ from 79,99€",
@@ -12,14 +12,34 @@
       "score": 15
     },
     {
-      "title": "130° - Tomb Raider IV-VI Remastered Starring Lara Croft - PS5 PlayStation 5 Amazon Prime",
-      "link": "https://www.mydealz.de/deals/tomb-raider-iv-vi-remastered-starring-lara-croft-ps5-playstation-5-amazon-prime-2898566?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tomb-raider-iv-vi-remastered-starring-lara-croft-ps5-playstation-5-amazon-prime-2898566",
-      "price": "17,99€",
+      "title": "108° - Crimson Desert (PS5) PlayStation 5 Amazon Prime",
+      "link": "https://www.mydealz.de/deals/crimson-desert-ps5-playstation-5-amazon-prime-2898675?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=crimson-desert-ps5-playstation-5-amazon-prime-2898675",
+      "price": "43,19€",
       "discount": null,
       "merchant": "Amazon",
       "source": "mydealz",
-      "published": "2026-12-19T22:14:56+00:00",
+      "published": "2026-12-20T01:07:17+00:00",
       "score": 13
+    },
+    {
+      "title": "Flamingo Litière pour Chat Sil...ises odeurs - Non-agglomérante - down 49.73% (12,85€) to 12,99€ from 25,84€",
+      "link": "https://fr.camelcamelcamel.com/product/B0851M8GK1",
+      "price": "12,85€",
+      "discount": 73,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-20T01:12:38+00:00",
+      "score": 12
+    },
+    {
+      "title": "METRONIC 332177 Amplificateur ...- Alimentation Secteur - Blanc - down 10.70% (2,45€) to 20,45€ from 22,90€",
+      "link": "https://fr.camelcamelcamel.com/product/B09W9MXT3C",
+      "price": "2,45€",
+      "discount": 70,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-20T00:51:42+00:00",
+      "score": 12
     },
     {
       "title": "Sony WH-1000XM6 Casque Bluetoo...l Premium à réduction de Bruit - down 14.29% (50,00€) to 299,99€ from 349,99€",
@@ -40,26 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-20T00:15:58+00:00",
       "score": 12
-    },
-    {
-      "title": "ATM Gaming PILI PILI - Jeu de ...adeau Original - Format Voyage - down 4.79% (0,57€) to 11,33€ from 11,90€",
-      "link": "https://fr.camelcamelcamel.com/product/B0FBMDZY83",
-      "price": "0,57€",
-      "discount": 79,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-19T23:10:46+00:00",
-      "score": 12
-    },
-    {
-      "title": "WELEDA - Baume de Massage à l'...t du massage - NATRUE - 150 ml - down 16.71% (2,02€) to 10,07€ from 12,09€",
-      "link": "https://fr.camelcamelcamel.com/product/B0F1V8M2WV",
-      "price": "2,02€",
-      "discount": 71,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-19T22:30:44+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "130° - PC Portable 13\" Apple Macbook Neo - 512 Go SSD, 8 Go RAM",
+          "title": "136° - PC Portable 13\" Apple Macbook Neo - 512 Go SSD, 8 Go RAM",
           "link": "https://www.dealabs.com/bons-plans/macbook-neo-512go-ssd-3489029?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=macbook-neo-512go-ssd-3489029",
           "price": "799€",
           "discount": null,
@@ -79,7 +79,27 @@
           "score": 12
         },
         {
-          "title": "121° - Abonnement 12 mois Nintendo Switch Online Family Adhésion + Extension Pack",
+          "title": "107° - Tunic sur Nintendo Switch (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/tunic-sur-nintendo-switch-dematerialise-3489404?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tunic-sur-nintendo-switch-dematerialise-3489404",
+          "price": "13,99€",
+          "discount": null,
+          "merchant": "Nintendo",
+          "source": "Dealabs",
+          "published": "2026-12-20T01:04:14+00:00",
+          "score": 11
+        },
+        {
+          "title": "109° - Final Fantasy IX sur Nintendo Switch (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/final-fantasy-ix-sur-nintendo-switch-dematerialise-3489065?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=final-fantasy-ix-sur-nintendo-switch-dematerialise-3489065",
+          "price": "6,29€",
+          "discount": null,
+          "merchant": "Nintendo",
+          "source": "Dealabs",
+          "published": "2026-12-20T00:55:35+00:00",
+          "score": 11
+        },
+        {
+          "title": "128° - Abonnement 12 mois Nintendo Switch Online Family Adhésion + Extension Pack",
           "link": "https://www.dealabs.com/bons-plans/nintendo-switch-online-12-mois-family-adhesion-extension-pack-3488795?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nintendo-switch-online-12-mois-family-adhesion-extension-pack-3488795",
           "price": "57,59€",
           "discount": null,
@@ -87,26 +107,6 @@
           "source": "Dealabs",
           "published": "2026-12-19T22:28:28+00:00",
           "score": 11
-        },
-        {
-          "title": "131° - Manette sans fil Nintendo switch 2 pro - Auchan Hypermarché (Sélection de Magasin)",
-          "link": "https://www.dealabs.com/bons-plans/manette-sans-fil-nintendo-switch-2-pro-3488765?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=manette-sans-fil-nintendo-switch-2-pro-3488765",
-          "price": "69,99€",
-          "discount": null,
-          "merchant": "Auchan",
-          "source": "Dealabs",
-          "published": "2026-12-19T21:47:38+00:00",
-          "score": 11
-        },
-        {
-          "title": "166° - 1 mois d'abonnement au Xbox Game Pass Ultimate - Cumulable (Inclus PC Game Pass, EA Play, Cloud Gaming)",
-          "link": "https://www.dealabs.com/bons-plans/1-mois-dabonnement-au-xbox-game-pass-ultimate-cumulable-inclus-pc-game-pass-ea-play-cloud-gaming-3489670?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=1-mois-dabonnement-au-xbox-game-pass-ultimate-cumulable-inclus-pc-game-pass-ea-play-cloud-gaming-3489670",
-          "price": "13,22€",
-          "discount": null,
-          "merchant": "Amazon.co.uk",
-          "source": "Dealabs",
-          "published": "2026-12-19T22:29:45+00:00",
-          "score": 6
         }
       ]
     },
@@ -123,16 +123,6 @@
           "merchant": "JoyBuy",
           "source": "Dealabs",
           "published": "2026-12-19T23:19:38+00:00",
-          "score": 12
-        },
-        {
-          "title": "Alimentation PC Thermaltake TR2 S - 700W",
-          "link": "https://www.dealabs.com/bons-plans/alimentation-pc-thermaltake-tr2-s-700w-3489534?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=alimentation-pc-thermaltake-tr2-s-700w-3489534",
-          "price": "41,82€",
-          "discount": 85,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-19T15:32:29+00:00",
           "score": 12
         },
         {
@@ -154,6 +144,16 @@
           "source": "Dealabs",
           "published": "2026-12-19T18:42:48+00:00",
           "score": 9
+        },
+        {
+          "title": "TV 55\" Xiaomi, 4K UHD QLED, Smart TV, Google TV, Contrôle Vocal, HDR10+, Mode Game Boost 120Hz, Compatible avec Airplay & Google Cast",
+          "link": "https://www.dealabs.com/bons-plans/xiaomi-tv-55-4k-uhd-qled-smart-tv-google-tv-controle-vocal-hdr10-mode-game-boost-120hz-compatible-avec-airplay-google-cast-3489651?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=xiaomi-tv-55-4k-uhd-qled-smart-tv-google-tv-controle-vocal-hdr10-mode-game-boost-120hz-compatible-avec-airplay-google-cast-3489651",
+          "price": "379,99€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-19T19:53:48+00:00",
+          "score": 8
         }
       ]
     },
