@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-20T17:45:53+00:00",
+  "updated_at": "2026-12-20T18:41:05+00:00",
   "external": [
+    {
+      "title": "117° - Until Dawn ~ 26,99€ | PlayStation 5 (PS5) | Amazon",
+      "link": "https://www.mydealz.de/deals/until-dawn-2699eur-playstation-5-ps5-amazon-2899053?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=until-dawn-2699eur-playstation-5-ps5-amazon-2899053",
+      "price": "26,99€",
+      "discount": null,
+      "merchant": "Amazon",
+      "source": "mydealz",
+      "published": "2026-12-20T18:25:10+00:00",
+      "score": 13
+    },
+    {
+      "title": "120° - Digimon Story: Time Stranger ~ 27,85€ | PlayStation 5 (PS5) | Amazon Prime",
+      "link": "https://www.mydealz.de/deals/digimon-story-time-stranger-2785eur-playstation-5-ps5-amazon-prime-2899049?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=digimon-story-time-stranger-2785eur-playstation-5-ps5-amazon-prime-2899049",
+      "price": "27,85€",
+      "discount": null,
+      "merchant": "Amazon",
+      "source": "mydealz",
+      "published": "2026-12-20T18:06:50+00:00",
+      "score": 13
+    },
+    {
+      "title": "RIGAMIX Lapins Nains 1,5KG - down 9.65% (0,63€) to 5,90€ from 6,53€",
+      "link": "https://fr.camelcamelcamel.com/product/B0BF15TR4N",
+      "price": "0,63€",
+      "discount": 65,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-20T17:49:49+00:00",
+      "score": 12
+    },
     {
       "title": "Matelas gonflable Fiesta Pepper 195 x 99 cm - down 30.58% (3,96€) to 8,99€ from 12,95€",
       "link": "https://fr.camelcamelcamel.com/product/B095XL7HB5",
@@ -30,36 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-20T14:49:45+00:00",
       "score": 12
-    },
-    {
-      "title": "Lexibook, Naruto Sabre Interactif, RP20NA - down 9.58% (1,82€) to 17,17€ from 18,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0F79C5KQ6",
-      "price": "1,82€",
-      "discount": 58,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-20T09:17:09+00:00",
-      "score": 12
-    },
-    {
-      "title": "Blanrêve - Couette Toutes Sais...iens - 2 Personnes - 240x220cm - down 9.68% (3,00€) to 27,99€ from 30,99€",
-      "link": "https://fr.camelcamelcamel.com/product/B0BC8331WW",
-      "price": "3,00€",
-      "discount": 68,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-20T08:43:39+00:00",
-      "score": 12
-    },
-    {
-      "title": "NutriChef Friteuse à Air Doubl...é 4 L par Panier, Couleur Noir - down 7.47% (8,10€) to 100,34€ from 108,44€",
-      "link": "https://fr.camelcamelcamel.com/product/B0CWSCWVHF",
-      "price": "8,10€",
-      "discount": 47,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-20T09:57:15+00:00",
-      "score": 11
     }
   ],
   "categories": [
@@ -69,7 +69,17 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "139° - Chaussures New Balance Abzorb 2000 Jr - Tailles du 36 au 40",
+          "title": "120° - Kingdom Come: Deliverance II sur PC (Dématérialisé - Epic Games)",
+          "link": "https://www.dealabs.com/bons-plans/kingdom-come-deliverance-ii-pc-epic-games-a-1799eur-3485942?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=kingdom-come-deliverance-ii-pc-epic-games-a-1799eur-3485942",
+          "price": "17,99€",
+          "discount": 70,
+          "merchant": "Epic Games Store",
+          "source": "Dealabs",
+          "published": "2026-12-20T17:46:51+00:00",
+          "score": 12
+        },
+        {
+          "title": "158° - Chaussures New Balance Abzorb 2000 Jr - Tailles du 36 au 40",
           "link": "https://www.dealabs.com/bons-plans/new-balance-abzorb-2000-primaire-college-chaussures-3489610?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=new-balance-abzorb-2000-primaire-college-chaussures-3489610",
           "price": "70€",
           "discount": 53,
@@ -79,7 +89,7 @@
           "score": 12
         },
         {
-          "title": "144° - 100 capsules de café L'or Espresso (Via 10€ en bon d'achats)",
+          "title": "158° - 100 capsules de café L'or Espresso (Via 10€ en bon d'achats)",
           "link": "https://www.dealabs.com/bons-plans/100-capsules-de-cafe-lor-espresso-3486899?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=100-capsules-de-cafe-lor-espresso-3486899",
           "price": "10,43€",
           "discount": 60,
@@ -89,23 +99,13 @@
           "score": 12
         },
         {
-          "title": "142° - Ori and the Will of the Wisps sur Nintendo Switch (Dématérialisé)",
+          "title": "147° - Ori and the Will of the Wisps sur Nintendo Switch (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/ori-and-the-will-of-the-wisps-sur-nintendo-switch-dematerialise-3489619?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ori-and-the-will-of-the-wisps-sur-nintendo-switch-dematerialise-3489619",
           "price": "7,49€",
           "discount": null,
           "merchant": "Nintendo",
           "source": "Dealabs",
           "published": "2026-12-20T16:21:47+00:00",
-          "score": 11
-        },
-        {
-          "title": "152° - [Club Carrefour] Console Nintendo Switch 2 - Antibes (06)",
-          "link": "https://www.dealabs.com/bons-plans/nintendo-switch-2-3489923?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nintendo-switch-2-3489923",
-          "price": "399€",
-          "discount": null,
-          "merchant": "Carrefour",
-          "source": "Dealabs",
-          "published": "2026-12-20T15:49:37+00:00",
           "score": 11
         }
       ]
@@ -163,6 +163,26 @@
       "emoji": "🎮",
       "deals": [
         {
+          "title": "Big walk sur Nintendo switch 2 (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/big-walk-sur-switch-2-3490146?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=big-walk-sur-switch-2-3490146",
+          "price": "14,24€",
+          "discount": null,
+          "merchant": "Nintendo",
+          "source": "Dealabs",
+          "published": "2026-12-20T18:19:22+00:00",
+          "score": 11
+        },
+        {
+          "title": "Pack console Nintendo Switch Ring Fit Adventure (vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-ring-fit-adventure-3490137?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=pack-console-nintendo-switch-ring-fit-adventure-3490137",
+          "price": "349€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-20T18:05:40+00:00",
+          "score": 11
+        },
+        {
           "title": "Call of Duty: Modern Warfare 4 sur Nintendo Switch 2 (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/call-of-duty-modern-warfare-4-3490101?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=call-of-duty-modern-warfare-4-3490101",
           "price": "55,99€",
@@ -180,26 +200,6 @@
           "merchant": "JoyBuy",
           "source": "Dealabs",
           "published": "2026-12-20T15:46:44+00:00",
-          "score": 11
-        },
-        {
-          "title": "Children of Morta sur Nintendo Switch (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/children-of-morta-sur-nintendo-switch-dematerialise-3490041?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=children-of-morta-sur-nintendo-switch-dematerialise-3490041",
-          "price": "3,29€",
-          "discount": null,
-          "merchant": "Nintendo",
-          "source": "Dealabs",
-          "published": "2026-12-20T15:29:08+00:00",
-          "score": 11
-        },
-        {
-          "title": "Another Crab's Treasure sur Nintendo Switch 1 ou 2 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/another-crabs-treasure-sur-nintendo-switch-1-ou-2-dematerialise-3490022?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=another-crabs-treasure-sur-nintendo-switch-1-ou-2-dematerialise-3490022",
-          "price": "11,99€",
-          "discount": null,
-          "merchant": "Nintendo",
-          "source": "Dealabs",
-          "published": "2026-12-20T14:53:47+00:00",
           "score": 11
         }
       ]
