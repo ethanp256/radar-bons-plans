@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:35:53+00:00",
+  "updated_at": "2026-12-21T18:39:41+00:00",
   "external": [
     {
       "title": "MSI MPG 321URXW QD-OLED Écran Gaming 31.5\" UHD - down 11.79% (93,40€) to 699,00€ from 792,40€",
@@ -10,6 +10,16 @@
       "source": "camelcamelcamel",
       "published": "2026-12-21T11:17:02+00:00",
       "score": 19
+    },
+    {
+      "title": "146° - [Amazon] TOSY Flying Ring – Leuchtender Frisbee-Wurfring mit 36 RGB-LEDs, wasserdicht – 64 % Rabatt für 9,99 € - Prime",
+      "link": "https://www.mydealz.de/deals/amazon-tosy-flying-ring-leuchtender-frisbee-wurfring-mit-36-rgb-leds-wasserdicht-64-rabatt-fur-999-eur-2899678?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-tosy-flying-ring-leuchtender-frisbee-wurfring-mit-36-rgb-leds-wasserdicht-64-rabatt-fur-999-eur-2899678",
+      "price": "9,99€",
+      "discount": 64,
+      "merchant": "Amazon",
+      "source": "mydealz",
+      "published": "2026-12-21T17:57:53+00:00",
+      "score": 12
     },
     {
       "title": "Moulinex - Bouilloire Soleil C...ôle Température - 1,7 L - Noir - down 12.50% (5,00€) to 34,99€ from 39,99€",
@@ -50,16 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-21T12:36:46+00:00",
       "score": 12
-    },
-    {
-      "title": "Giorgio Beverly Hills Eau de T...me Florale, Spray Vaporisateur - down 3.57% (0,50€) to 13,50€ from 14,00€",
-      "link": "https://fr.camelcamelcamel.com/product/B001BKK3LO",
-      "price": "0,50€",
-      "discount": 57,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-21T12:32:03+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,43 +69,43 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "144° - Dave The Diver Nintendo Switch 2 Edition sur Nintendo Switch 1|2 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/dave-the-diver-nintendo-switch-2-edition-sur-nintendo-switch-12-dlc-egalement-en-promotion-dematerialise-3488842?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dave-the-diver-nintendo-switch-2-edition-sur-nintendo-switch-12-dlc-egalement-en-promotion-dematerialise-3488842",
-          "price": "10,99€",
+          "title": "107° - 20% cagnottés sur les Manette Dualsense Playstation 5, Manette Xbox, Lecteur PS5 & Casque VR2 - Bellaing (59)",
+          "link": "https://www.dealabs.com/bons-plans/manette-ps5-et-xbox-3490633?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=manette-ps5-et-xbox-3490633",
+          "price": null,
           "discount": 20,
-          "merchant": "Nintendo",
+          "merchant": "E.Leclerc",
           "source": "Dealabs",
-          "published": "2026-12-21T15:34:35+00:00",
+          "published": "2026-12-21T18:34:13+00:00",
+          "score": 22
+        },
+        {
+          "title": "134° - Reconditionné : Casque sans fil Soundcore Anker Space One Pro - Réduction de bruit adaptative, 60h d'autonomie (vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/soundcore-casque-space-one-pro-danker-reconditionne-remis-a-neuf-3490245?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=soundcore-casque-space-one-pro-danker-reconditionne-remis-a-neuf-3490245",
+          "price": "59,99€",
+          "discount": 50,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-21T18:06:00+00:00",
           "score": 15
         },
         {
-          "title": "140° - Inside sur Nintendo Switch (dématérialisé)",
+          "title": "179° - Console Nintendo Switch 2 avec batterie remplaçable + Mario kart world (via 120€ sur la carte) - Collegien (77)",
+          "link": "https://www.dealabs.com/bons-plans/switch-2-avec-batterie-remplacable-mario-kart-world-3490776?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=switch-2-avec-batterie-remplacable-mario-kart-world-3490776",
+          "price": "398,99€",
+          "discount": null,
+          "merchant": "Carrefour",
+          "source": "Dealabs",
+          "published": "2026-12-21T17:55:33+00:00",
+          "score": 11
+        },
+        {
+          "title": "168° - Inside sur Nintendo Switch (dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/inside-sur-nintendo-switch-dematerialise-3490668?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=inside-sur-nintendo-switch-dematerialise-3490668",
           "price": "2,29€",
           "discount": null,
           "merchant": "Nintendo",
           "source": "Dealabs",
           "published": "2026-12-21T16:39:13+00:00",
-          "score": 11
-        },
-        {
-          "title": "160° - The Legend of Zelda: Ocarina of Time Standard sur Nintendo Switch 2 (dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/the-legend-of-zelda-ocarina-of-time-standard-nintendo-switch-2-telechargement-du-codex-3490651?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=the-legend-of-zelda-ocarina-of-time-standard-nintendo-switch-2-telechargement-du-codex-3490651",
-          "price": "47,20€",
-          "discount": null,
-          "merchant": "Amazon.it",
-          "source": "Dealabs",
-          "published": "2026-12-21T16:37:21+00:00",
-          "score": 11
-        },
-        {
-          "title": "175° - Abonnement 12 mois Nintendo Switch Online + Pack d'extension (Abonnement individuel - dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/nintendo-switch-online-pack-dextension-abonnement-individuel-standard-nintendo-switch-telechargement-du-code-3490652?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nintendo-switch-online-pack-dextension-abonnement-individuel-standard-nintendo-switch-telechargement-du-code-3490652",
-          "price": "31,99€",
-          "discount": null,
-          "merchant": "Amazon.it",
-          "source": "Dealabs",
-          "published": "2026-12-21T16:15:34+00:00",
           "score": 11
         }
       ]
@@ -136,6 +136,16 @@
           "score": 13
         },
         {
+          "title": "Allume Cigare Iniu USB C 60W - Chargeur Voiture, Charge Rapide, 2 Ports (via coupon - vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/iniu-allume-cigare-usb-c-60w-chargeur-voiture-charge-rapide-2-ports-via-coupon-3490808?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=iniu-allume-cigare-usb-c-60w-chargeur-voiture-charge-rapide-2-ports-via-coupon-3490808",
+          "price": "5,26€",
+          "discount": 80,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-21T18:11:24+00:00",
+          "score": 12
+        },
+        {
           "title": "TV 55\" Hisense 55E7S - QLED 4K, 139 cm",
           "link": "https://www.dealabs.com/bons-plans/hisense-tv-qled-4k-55-139-cm-55e7s-3490787?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=hisense-tv-qled-4k-55-139-cm-55e7s-3490787",
           "price": "399,99€",
@@ -143,16 +153,6 @@
           "merchant": "Carrefour",
           "source": "Dealabs",
           "published": "2026-12-21T17:31:29+00:00",
-          "score": 12
-        },
-        {
-          "title": "Barre de son Harman Kardon Enchant 1100",
-          "link": "https://www.dealabs.com/bons-plans/barre-de-son-harman-kardon-enchant-1100-3490662?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=barre-de-son-harman-kardon-enchant-1100-3490662",
-          "price": "539,10€",
-          "discount": 85,
-          "merchant": "Boulanger",
-          "source": "Dealabs",
-          "published": "2026-12-21T14:06:05+00:00",
           "score": 12
         }
       ]
@@ -210,14 +210,14 @@
       "emoji": "🏠",
       "deals": [
         {
-          "title": "Film opaque vitrage Antrect 30 x 400 cm - anti-UV 99%, anti-regard, anti-chaleur, argent/noir, kit de pose inclus (vendeur tiers)",
-          "link": "https://www.dealabs.com/bons-plans/film-opaque-vitrage-antrect-30-x-400-cm-anti-uv-99-anti-regard-anti-chaleur-argentnoir-kit-de-pose-inclus-vendeur-tiers-3490466?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=film-opaque-vitrage-antrect-30-x-400-cm-anti-uv-99-anti-regard-anti-chaleur-argentnoir-kit-de-pose-inclus-vendeur-tiers-3490466",
-          "price": "5,46€",
-          "discount": 85,
-          "merchant": "Amazon",
+          "title": "[Lidl Plus] 30% de remise sur une sélection de décorations de Noël Livarno - Sapins, guirlandes LED, boules de Noël",
+          "link": "https://www.dealabs.com/bons-plans/lidl-plus-30-de-remise-sur-une-selection-de-decorations-de-noel-livarno-sapins-guirlandes-led-boules-de-noel-3490825?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=lidl-plus-30-de-remise-sur-une-selection-de-decorations-de-noel-livarno-sapins-guirlandes-led-boules-de-noel-3490825",
+          "price": "1,39€",
+          "discount": 30,
+          "merchant": "Lidl",
           "source": "Dealabs",
-          "published": "2026-12-21T09:02:53+00:00",
-          "score": 12
+          "published": "2026-12-21T18:38:22+00:00",
+          "score": 8
         },
         {
           "title": "Entre 11% et 36% de réduction sur une sélection de meubles de rangement enfant (En magasin)",
@@ -230,23 +230,23 @@
           "score": 7
         },
         {
-          "title": "Table extensible Nordviken, 152/223x95 cm - Ikea Velizy (78)",
-          "link": "https://www.dealabs.com/bons-plans/table-extensible-nordviken-ikea-velizy-78-3490784?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=table-extensible-nordviken-ikea-velizy-78-3490784",
-          "price": "99€",
+          "title": "Carafe isotherme Bodum Bistro - Plusieurs coloris, 1,1L",
+          "link": "https://www.dealabs.com/bons-plans/carafe-isotherme-bodum-bistro-plusieurs-coloris-11l-3490826?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=carafe-isotherme-bodum-bistro-plusieurs-coloris-11l-3490826",
+          "price": "17,95€",
           "discount": null,
-          "merchant": "IKEA",
+          "merchant": "Bodum",
           "source": "Dealabs",
-          "published": "2026-12-21T17:29:26+00:00",
+          "published": "2026-12-21T18:38:00+00:00",
           "score": 2
         },
         {
-          "title": "Plaque à induction Ciarra One CBBEH594BBFF - 59 cm",
-          "link": "https://www.dealabs.com/bons-plans/ciarra-one-plaque-a-induction-3490760?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=ciarra-one-plaque-a-induction-3490760",
-          "price": "425,39€",
+          "title": "Fontaine à Eau Bandit pour Chats - Filaire, 2,5L",
+          "link": "https://www.dealabs.com/bons-plans/bandit-fontaine-a-eau-filaire-25l-pour-chats-3490817?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=bandit-fontaine-a-eau-filaire-25l-pour-chats-3490817",
+          "price": "35,99€",
           "discount": null,
-          "merchant": "JoyBuy",
+          "merchant": "Animalis",
           "source": "Dealabs",
-          "published": "2026-12-21T16:55:53+00:00",
+          "published": "2026-12-21T18:20:46+00:00",
           "score": 2
         }
       ]
