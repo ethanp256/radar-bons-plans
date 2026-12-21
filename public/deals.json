@@ -1,28 +1,8 @@
 {
-  "updated_at": "2026-12-21T22:33:14+00:00",
+  "updated_at": "2026-12-21T23:28:58+00:00",
   "external": [
     {
-      "title": "928° - Immortals Fenyx Rising ►3,99€ / Gold Edition ►5,99€ nur für PC & Playstation | Nintendo Switch, Xbox, Steam, Epic Games | Ubisoft ab ►3,52€",
-      "link": "https://www.mydealz.de/deals/immortals-fenyx-rising-399eur-gold-edition-599eur-nur-fur-pc-adventure-xbox-nintendo-switch-steam-epic-games-ubisoft-ab-352eur-2897476?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=immortals-fenyx-rising-399eur-gold-edition-599eur-nur-fur-pc-adventure-xbox-nintendo-switch-steam-epic-games-ubisoft-ab-352eur-2897476",
-      "price": "3,99€",
-      "discount": null,
-      "merchant": "Nintendo eShop",
-      "source": "mydealz",
-      "published": "2026-12-21T21:05:19+00:00",
-      "score": 20
-    },
-    {
-      "title": "313° - HP OMEN Transcend 14 Gaming Laptop - Intel Core Ultra 7 - 255H | 32 GB RAM | RTX 5060 | 3K OLED 120 Hz | 1 TB SSD",
-      "link": "https://www.mydealz.de/deals/hp-omen-transcend-14-intel-core-ultra-7-255h-32-gb-ram-rtx-5060-2899779?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=hp-omen-transcend-14-intel-core-ultra-7-255h-32-gb-ram-rtx-5060-2899779",
-      "price": "1.529,14€",
-      "discount": null,
-      "merchant": "HP",
-      "source": "mydealz",
-      "published": "2026-12-21T20:52:46+00:00",
-      "score": 18
-    },
-    {
-      "title": "129° - [Xbox] Dead Space Digital Deluxe Edition für Xbox Series X|S – 90% Rabatt",
+      "title": "145° - [Xbox] Dead Space Digital Deluxe Edition für Xbox Series X|S – 90% Rabatt",
       "link": "https://www.mydealz.de/deals/xbox-dead-space-digital-deluxe-edition-fur-xbox-series-xs-90-rabatt-2898815?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=xbox-dead-space-digital-deluxe-edition-fur-xbox-series-xs-90-rabatt-2898815",
       "price": "8,99€",
       "discount": 90,
@@ -32,7 +12,17 @@
       "score": 16
     },
     {
-      "title": "140° - [Amazon / PC] Battlefield 6 – Standard Edition (EA-App-Key)",
+      "title": "De'Longhi Dinamica Plus ECAM38...s, Écran TFT 3,5\", 1450W, Noir - down 6.90% (44,76€) to 604,24€ from 649,00€",
+      "link": "https://fr.camelcamelcamel.com/product/B0CHYKNH5G",
+      "price": "44,76€",
+      "discount": 90,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-21T22:52:11+00:00",
+      "score": 14
+    },
+    {
+      "title": "146° - [Amazon / PC] Battlefield 6 – Standard Edition (EA-App-Key)",
       "link": "https://www.mydealz.de/deals/amazon-pc-battlefield-6-standard-edition-ea-app-key-fur-1749-eur-statt-6999-eur-75-2899777?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-pc-battlefield-6-standard-edition-ea-app-key-fur-1749-eur-statt-6999-eur-75-2899777",
       "price": "17,49€",
       "discount": 75,
@@ -60,6 +50,16 @@
       "source": "camelcamelcamel",
       "published": "2026-12-21T16:28:03+00:00",
       "score": 12
+    },
+    {
+      "title": "CRAYOLA - Color Wonder Pochoir...x Anti, Tache Bluey, dès 3 Ans - down 15.89% (4,43€) to 23,45€ from 27,88€",
+      "link": "https://fr.camelcamelcamel.com/product/B0F3Y1CXRJ",
+      "price": "4,43€",
+      "discount": 89,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-21T15:42:18+00:00",
+      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,27 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "123° - TOEM sur Nintendo Switch (Dématérialisé)",
+          "title": "129° - Cyberpunk 2077 sur PS4 et PS5 (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/cyberpunk-2077-sur-ps4-et-ps5-dematerialise-playstation-store-3490754?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=cyberpunk-2077-sur-ps4-et-ps5-dematerialise-playstation-store-3490754",
+          "price": "19,99€",
+          "discount": 60,
+          "merchant": "PlayStation Store",
+          "source": "Dealabs",
+          "published": "2026-12-21T21:56:13+00:00",
+          "score": 20
+        },
+        {
+          "title": "100° - No Man's Sky sur Nintendo Switch (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/no-mans-sky-sur-nintendo-switch-dematerialise-3490693?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=no-mans-sky-sur-nintendo-switch-dematerialise-3490693",
+          "price": "19,99€",
+          "discount": null,
+          "merchant": "Nintendo",
+          "source": "Dealabs",
+          "published": "2026-12-21T23:25:36+00:00",
+          "score": 11
+        },
+        {
+          "title": "139° - TOEM sur Nintendo Switch (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/toem-nintendo-switch-12-dematerialise-3490699?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=toem-nintendo-switch-12-dematerialise-3490699",
           "price": "1,79€",
           "discount": null,
@@ -79,7 +99,7 @@
           "score": 11
         },
         {
-          "title": "151° - Console Nintendo Switch 2 + Nintendo Switch Sports Resort + Caméra + Carte microSD Express Samsung 256 Go + Sac de sport Switch Sports",
+          "title": "161° - Console Nintendo Switch 2 + Nintendo Switch Sports Resort + Caméra + Carte microSD Express Samsung 256 Go + Sac de sport Switch Sports",
           "link": "https://www.dealabs.com/bons-plans/nintendo-switch-2-nintendo-switch-sports-resort-camera-nintendo-switch-2-carte-microsd-express-samsung-256-go-3490888?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nintendo-switch-2-nintendo-switch-sports-resort-camera-nintendo-switch-2-carte-microsd-express-samsung-256-go-3490888",
           "price": "529,99€",
           "discount": null,
@@ -87,26 +107,6 @@
           "source": "Dealabs",
           "published": "2026-12-21T21:41:42+00:00",
           "score": 11
-        },
-        {
-          "title": "119° - The Last Campfire sur Nintendo Switch (dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/the-last-campfire-3490694?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=the-last-campfire-3490694",
-          "price": "1,49€",
-          "discount": null,
-          "merchant": "Nintendo",
-          "source": "Dealabs",
-          "published": "2026-12-21T21:38:15+00:00",
-          "score": 11
-        },
-        {
-          "title": "117° - Mafia: Definitive Edition sur PS5 / PS4 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/mafia-definitive-edition-sur-ps5-ps4-dematerialise-3490879?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mafia-definitive-edition-sur-ps5-ps4-dematerialise-3490879",
-          "price": "6€",
-          "discount": null,
-          "merchant": "PlayStation Store",
-          "source": "Dealabs",
-          "published": "2026-12-21T22:23:03+00:00",
-          "score": 10
         }
       ]
     },
@@ -146,14 +146,14 @@
           "score": 12
         },
         {
-          "title": "Casque sans fil HyperX Cloud III S Wireless noir & rouge",
-          "link": "https://www.dealabs.com/bons-plans/casque-gamer-sans-fil-hyperx-cloud-iii-s-wireless-noir-rouge-3490768?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=casque-gamer-sans-fil-hyperx-cloud-iii-s-wireless-noir-rouge-3490768",
-          "price": "85,58€",
+          "title": "Ecran PC Gamer 27\" LG GX790B-B - QHD, 540Hz, 720Hz Dual Mode, OLED (Vendeur Darty)",
+          "link": "https://www.dealabs.com/bons-plans/ecran-pc-gamer-lg-27-qhd-540hz720hz-dual-mode-oled-3490910?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=ecran-pc-gamer-lg-27-qhd-540hz720hz-dual-mode-oled-3490910",
+          "price": "639,99€",
           "discount": null,
           "merchant": "Cdiscount",
           "source": "Dealabs",
-          "published": "2026-12-21T17:05:34+00:00",
-          "score": 10
+          "published": "2026-12-21T21:02:47+00:00",
+          "score": 9
         }
       ]
     },
@@ -162,6 +162,16 @@
       "name": "Gaming",
       "emoji": "🎮",
       "deals": [
+        {
+          "title": "Sélection de jeux en promotion sur Nintendo Switch 2 - Ex: Possessor(s) sur Nintendo Switch 2 (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/selection-de-jeux-en-promotion-sur-nintendo-switch-2-ex-possesors-dematerialise-3490955?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=selection-de-jeux-en-promotion-sur-nintendo-switch-2-ex-possesors-dematerialise-3490955",
+          "price": "2,99€",
+          "discount": 75,
+          "merchant": "Nintendo",
+          "source": "Dealabs",
+          "published": "2026-12-21T23:05:08+00:00",
+          "score": 21
+        },
         {
           "title": "Outer Wilds sur PS4 et PS5 (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/outer-wilds-sur-ps4-et-ps5-dematerialise-3490932?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=outer-wilds-sur-ps4-et-ps5-dematerialise-3490932",
@@ -173,34 +183,24 @@
           "score": 20
         },
         {
-          "title": "NHL 27 Édition Standard sur PS5",
-          "link": "https://www.dealabs.com/bons-plans/nhl-27-edition-standard-ps5-3490763?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=nhl-27-edition-standard-ps5-3490763",
-          "price": "31,99€",
-          "discount": 60,
+          "title": "Lego Star Wars: La Saga Skywalker Édition Galactique sur PS4/PS5 (Dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/lego-star-wars-la-saga-skywalker-edition-galactique-ps4-ps5-3490953?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=lego-star-wars-la-saga-skywalker-edition-galactique-ps4-ps5-3490953",
+          "price": "7,99€",
+          "discount": null,
           "merchant": "PlayStation Store",
           "source": "Dealabs",
-          "published": "2026-12-21T16:59:20+00:00",
-          "score": 20
+          "published": "2026-12-21T23:11:34+00:00",
+          "score": 15
         },
         {
-          "title": "Cyberpunk 2077 sur PS4 et PS5 (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/cyberpunk-2077-sur-ps4-et-ps5-dematerialise-playstation-store-3490754?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=cyberpunk-2077-sur-ps4-et-ps5-dematerialise-playstation-store-3490754",
-          "price": "19,99€",
-          "discount": 60,
+          "title": "Lego Star Wars : La Saga Skywalker sur PS4 & PS5",
+          "link": "https://www.dealabs.com/bons-plans/lego-star-wars-la-saga-skywalker-ps4-ps5-3490950?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=lego-star-wars-la-saga-skywalker-ps4-ps5-3490950",
+          "price": "5,99€",
+          "discount": null,
           "merchant": "PlayStation Store",
           "source": "Dealabs",
-          "published": "2026-12-21T16:40:59+00:00",
-          "score": 20
-        },
-        {
-          "title": "Assassin’s Creed Black Flag Resynced Édition Standard sur PS5 - Version française + Bonus de précommande",
-          "link": "https://www.dealabs.com/bons-plans/assassins-creed-black-flag-resynced-edition-standard-ps5-version-francaise-bonus-de-precommande-3490777?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=assassins-creed-black-flag-resynced-edition-standard-ps5-version-francaise-bonus-de-precommande-3490777",
-          "price": "39,99€",
-          "discount": 25,
-          "merchant": "JoyBuy",
-          "source": "Dealabs",
-          "published": "2026-12-21T17:18:14+00:00",
-          "score": 13
+          "published": "2026-12-21T23:07:26+00:00",
+          "score": 15
         }
       ]
     },
