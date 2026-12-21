@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:43:00+00:00",
+  "updated_at": "2026-12-21T16:40:48+00:00",
   "external": [
     {
       "title": "MSI MPG 321URXW QD-OLED Écran Gaming 31.5\" UHD - down 11.79% (93,40€) to 699,00€ from 792,40€",
@@ -12,14 +12,24 @@
       "score": 19
     },
     {
-      "title": "141° - Nintendo Switch 2 inkl. Mario Kart World als Card (9 % Sofort-Cashback über Shoop = 455,-€)",
-      "link": "https://www.mydealz.de/deals/nintendo-switch-2-inkl-mario-kart-world-9-sofort-cashback-uber-shoop-455-eur-2899598?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nintendo-switch-2-inkl-mario-kart-world-9-sofort-cashback-uber-shoop-455-eur-2899598",
-      "price": "499,99€",
-      "discount": 9,
-      "merchant": "OTTO",
-      "source": "mydealz",
-      "published": "2026-12-21T15:03:06+00:00",
-      "score": 14
+      "title": "Moulinex - Bouilloire Soleil C...ôle Température - 1,7 L - Noir - down 12.50% (5,00€) to 34,99€ from 39,99€",
+      "link": "https://fr.camelcamelcamel.com/product/B0FJMGRFK1",
+      "price": "5,00€",
+      "discount": 50,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-21T16:28:03+00:00",
+      "score": 12
+    },
+    {
+      "title": "CRAYOLA - Color Wonder Pochoir...x Anti, Tache Bluey, dès 3 Ans - down 15.89% (4,43€) to 23,45€ from 27,88€",
+      "link": "https://fr.camelcamelcamel.com/product/B0F3Y1CXRJ",
+      "price": "4,43€",
+      "discount": 89,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-21T15:42:18+00:00",
+      "score": 12
     },
     {
       "title": "SIEMENS - Détecteur De Fumée 5...NF Autonomie - Garantie 10 Ans - down 6.92% (2,20€) to 29,60€ from 31,80€",
@@ -50,16 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-21T12:32:03+00:00",
       "score": 12
-    },
-    {
-      "title": "Zenitech Coffret électrique éq...6 modules T1/T2 8 disjoncteurs - down 19.53% (21,11€) to 86,98€ from 108,09€",
-      "link": "https://fr.camelcamelcamel.com/product/B01N9CECAD",
-      "price": "21,11€",
-      "discount": 53,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-21T12:27:36+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "110° - Dave The Diver Nintendo Switch 2 Edition sur Nintendo Switch 1|2 (Dématérialisé)",
+          "title": "135° - Dave The Diver Nintendo Switch 2 Edition sur Nintendo Switch 1|2 (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/dave-the-diver-nintendo-switch-2-edition-sur-nintendo-switch-12-dlc-egalement-en-promotion-dematerialise-3488842?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dave-the-diver-nintendo-switch-2-edition-sur-nintendo-switch-12-dlc-egalement-en-promotion-dematerialise-3488842",
           "price": "10,99€",
           "discount": 20,
@@ -79,33 +79,33 @@
           "score": 15
         },
         {
-          "title": "108° - Limbo sur Nintendo switch ( dématérialisé)",
+          "title": "103° - The Legend of Zelda: Ocarina of Time Standard sur Nintendo Switch 2 (dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/the-legend-of-zelda-ocarina-of-time-standard-nintendo-switch-2-telechargement-du-codex-3490651?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=the-legend-of-zelda-ocarina-of-time-standard-nintendo-switch-2-telechargement-du-codex-3490651",
+          "price": "47,20€",
+          "discount": null,
+          "merchant": "Amazon.it",
+          "source": "Dealabs",
+          "published": "2026-12-21T16:37:21+00:00",
+          "score": 11
+        },
+        {
+          "title": "128° - Abonnement 12 mois Nintendo Switch Online + Pack d'extension (Abonnement individuel - dématérialisé)",
+          "link": "https://www.dealabs.com/bons-plans/nintendo-switch-online-pack-dextension-abonnement-individuel-standard-nintendo-switch-telechargement-du-code-3490652?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nintendo-switch-online-pack-dextension-abonnement-individuel-standard-nintendo-switch-telechargement-du-code-3490652",
+          "price": "31,99€",
+          "discount": null,
+          "merchant": "Amazon.it",
+          "source": "Dealabs",
+          "published": "2026-12-21T16:15:34+00:00",
+          "score": 11
+        },
+        {
+          "title": "158° - Limbo sur Nintendo switch ( dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/limbo-sur-nintendo-switch-dematerialise-3490665?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=limbo-sur-nintendo-switch-dematerialise-3490665",
           "price": "1,14€",
           "discount": null,
           "merchant": "Nintendo",
           "source": "Dealabs",
           "published": "2026-12-21T15:38:32+00:00",
-          "score": 11
-        },
-        {
-          "title": "132° - Portal: Collection Cubique (Portal 1 + Portal 2) sur Nintendo Switch (Dématérialisé)",
-          "link": "https://www.dealabs.com/bons-plans/portal-collection-cubique-sur-nintendo-switxh-3490657?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=portal-collection-cubique-sur-nintendo-switxh-3490657",
-          "price": "4,74€",
-          "discount": null,
-          "merchant": "Nintendo",
-          "source": "Dealabs",
-          "published": "2026-12-21T15:19:34+00:00",
-          "score": 11
-        },
-        {
-          "title": "251° - Devil May Cry 5 : Devil Hunter Édition sur Nintendo Switch 2",
-          "link": "https://www.dealabs.com/bons-plans/devil-may-cry-5-devil-hunter-edition-sur-switch-2-3484321?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=devil-may-cry-5-devil-hunter-edition-sur-switch-2-3484321",
-          "price": "22,61€",
-          "discount": null,
-          "merchant": "JoyBuy",
-          "source": "Dealabs",
-          "published": "2026-12-21T13:05:50+00:00",
           "score": 11
         }
       ]
@@ -116,13 +116,13 @@
       "emoji": "💻",
       "deals": [
         {
-          "title": "Casque sans fil Logitech G Astro A50 Lightspeed - avec Station, Blanc",
-          "link": "https://www.dealabs.com/bons-plans/logitech-g-astro-a50-lightspeed-casque-gaming-sans-fil-station-3490486?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=logitech-g-astro-a50-lightspeed-casque-gaming-sans-fil-station-3490486",
-          "price": "179,99€",
-          "discount": null,
+          "title": "Montre connectée Xiaomi Redmi Watch 5 Active - écran LCD 2 pouces, appels Bluetooth, noire - Amazon",
+          "link": "https://www.dealabs.com/bons-plans/montre-connectee-xiaomi-redmi-watch-5-active-ecran-lcd-2-pouces-appels-bluetooth-noire-amazon-3490743?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=montre-connectee-xiaomi-redmi-watch-5-active-ecran-lcd-2-pouces-appels-bluetooth-noire-amazon-3490743",
+          "price": "29,99€",
+          "discount": 70,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-12-21T09:21:21+00:00",
+          "published": "2026-12-21T16:23:49+00:00",
           "score": 14
         },
         {
@@ -173,6 +173,16 @@
           "score": 22
         },
         {
+          "title": "Casque gaming sans fil JBL Quantum 910P (ANC, Bluetooth 5.2 + 2.4 GHz, PC/PS5/Switch/Xbox) – Blanc",
+          "link": "https://www.dealabs.com/bons-plans/casque-gaming-sans-fil-jbl-quantum-910p-anc-bluetooth-52-24-ghz-pcps5switchxbox-blanc-3490732?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=casque-gaming-sans-fil-jbl-quantum-910p-anc-bluetooth-52-24-ghz-pcps5switchxbox-blanc-3490732",
+          "price": "146,99€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-21T16:06:38+00:00",
+          "score": 19
+        },
+        {
           "title": "Marvel Tokon Fighting Souls sur PS5",
           "link": "https://www.dealabs.com/bons-plans/marvel-tokon-fighting-souls-playstation-5-version-francaise-3490720?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=marvel-tokon-fighting-souls-playstation-5-version-francaise-3490720",
           "price": "41,94€",
@@ -181,16 +191,6 @@
           "source": "Dealabs",
           "published": "2026-12-21T15:36:01+00:00",
           "score": 16
-        },
-        {
-          "title": "Manette sans fil Sony Playstation DualSense - Blanc, pour PS5 (Via Coupon)",
-          "link": "https://www.dealabs.com/bons-plans/playstation-manette-sans-fil-dualsense-ps5-blanc-3490596?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=playstation-manette-sans-fil-dualsense-ps5-blanc-3490596",
-          "price": "64,99€",
-          "discount": null,
-          "merchant": "JoyBuy",
-          "source": "Dealabs",
-          "published": "2026-12-21T12:29:02+00:00",
-          "score": 15
         },
         {
           "title": "Dispatch sur PS5 (Dématérialisé)",
@@ -220,6 +220,16 @@
           "score": 12
         },
         {
+          "title": "Matelas -50 %",
+          "link": "https://www.dealabs.com/codes-promo/matelas-50-3490752?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=matelas-50-3490752",
+          "price": null,
+          "discount": 50,
+          "merchant": null,
+          "source": "Dealabs",
+          "published": "2026-12-21T16:38:27+00:00",
+          "score": 10
+        },
+        {
           "title": "Entre 11% et 36% de réduction sur une sélection de meubles de rangement enfant (En magasin)",
           "link": "https://www.dealabs.com/bons-plans/jusqua-36-de-reduction-sur-une-selection-de-meubles-de-rangement-enfant-ikea-trofast-3490549?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=jusqua-36-de-reduction-sur-une-selection-de-meubles-de-rangement-enfant-ikea-trofast-3490549",
           "price": null,
@@ -228,16 +238,6 @@
           "source": "Dealabs",
           "published": "2026-12-21T10:50:27+00:00",
           "score": 7
-        },
-        {
-          "title": "Détecteur de monoxyde de carbone Smartwares FGA-13091 avec écran & indicateur LED",
-          "link": "https://www.dealabs.com/bons-plans/smartwares-detecteur-de-co-capteur-10-ans-pile-10-ans-ecran-alarme-sonore-85-db-voyant-led-touche-test-boitier-abs-blanc-fga-13091-3490398?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=smartwares-detecteur-de-co-capteur-10-ans-pile-10-ans-ecran-alarme-sonore-85-db-voyant-led-touche-test-boitier-abs-blanc-fga-13091-3490398",
-          "price": "18,99€",
-          "discount": null,
-          "merchant": "Amazon",
-          "source": "Dealabs",
-          "published": "2026-12-21T06:53:36+00:00",
-          "score": 4
         },
         {
           "title": "Verseuse à pompe isotherme Silvercrest - 3 L",
