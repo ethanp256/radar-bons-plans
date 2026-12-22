@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-12-22T15:41:30+00:00",
+  "updated_at": "2026-12-22T16:42:25+00:00",
   "external": [
-    {
-      "title": "346° - Screamer Day One Edition ~ 15,99€ für PlayStation 5 (PS5) / 21,99€ für Xbox Series X | Physisch | Amazon Prime",
-      "link": "https://www.mydealz.de/deals/screamer-day-one-edition-1899eur-fur-playstation-5-ps5-2229eur-fur-xbox-series-x-physisch-amazon-prime-mediamarkt-saturn-abholung-2876598?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=screamer-day-one-edition-1899eur-fur-playstation-5-ps5-2229eur-fur-xbox-series-x-physisch-amazon-prime-mediamarkt-saturn-abholung-2876598",
-      "price": "15,99€",
-      "discount": null,
-      "merchant": "Amazon",
-      "source": "mydealz",
-      "published": "2026-12-22T14:24:29+00:00",
-      "score": 17
-    },
-    {
-      "title": "490° - [penny] 3 Packungen merci Petits für nur 2,86€ statt 8,37€ (Preisfehler)",
-      "link": "https://www.mydealz.de/deals/penny-3-packungen-merci-petits-fur-nur-286eur-statt-837eur-preisfehler-2900208?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=penny-3-packungen-merci-petits-fur-nur-286eur-statt-837eur-preisfehler-2900208",
-      "price": "2,86€",
-      "discount": 30,
-      "merchant": "PENNY",
-      "source": "mydealz",
-      "published": "2026-12-22T14:18:50+00:00",
-      "score": 14
-    },
     {
       "title": "DEWALT Set de burins SDS-Plus avec coffret, DT60330 - down 60.82% (15,52€) to 10,00€ from 25,52€",
       "link": "https://fr.camelcamelcamel.com/product/B00MPKIVFE",
@@ -60,6 +40,26 @@
       "source": "camelcamelcamel",
       "published": "2026-12-22T14:03:56+00:00",
       "score": 12
+    },
+    {
+      "title": "LOVEA Lait Corps Nourrisant Monoï de Tahiti 250ml - down 3.60% (0,17€) to 4,55€ from 4,72€",
+      "link": "https://fr.camelcamelcamel.com/product/B0B2RQ6Q3T",
+      "price": "0,17€",
+      "discount": 60,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-22T13:59:20+00:00",
+      "score": 12
+    },
+    {
+      "title": "Dorman 370-225 Lot de 50 vis d...rque Torx 1/4-20 po x 2-1/2 po - down 21.74% (11,44€) to 41,18€ from 52,62€",
+      "link": "https://fr.camelcamelcamel.com/product/B0033YHRHE",
+      "price": "11,44€",
+      "discount": 74,
+      "merchant": null,
+      "source": "camelcamelcamel",
+      "published": "2026-12-22T13:43:26+00:00",
+      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,7 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "108° - Dead Island 2 Expansion Pass sur PS5 / PS4 (Dématérialisé)",
+          "title": "134° - Dead Island 2 Expansion Pass sur PS5 / PS4 (Dématérialisé)",
           "link": "https://www.dealabs.com/bons-plans/dead-island-2-expansion-pass-sur-ps5-ps4-dematerialise-3488983?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dead-island-2-expansion-pass-sur-ps5-ps4-dematerialise-3488983",
           "price": "3,99€",
           "discount": 75,
@@ -79,7 +79,7 @@
           "score": 20
         },
         {
-          "title": "243° - 50% en avantage carte sur tout les jouets de Noël (hors lego & limité à 3 articles par carte)",
+          "title": "283° - 50% en avantage carte sur tout les jouets de Noël (hors lego & limité à 3 articles par carte)",
           "link": "https://www.dealabs.com/bons-plans/50-en-avantage-carte-sur-tout-les-jouets-de-noel-3491238?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=50-en-avantage-carte-sur-tout-les-jouets-de-noel-3491238",
           "price": null,
           "discount": 50,
@@ -89,7 +89,7 @@
           "score": 15
         },
         {
-          "title": "187° - Jeu de Société Pili Pili (via 5,95€ sur la carte)",
+          "title": "206° - Jeu de Société Pili Pili (via 5,95€ sur la carte)",
           "link": "https://www.dealabs.com/bons-plans/jeu-de-societe-pili-pili-via-595eur-sur-la-carte-3491308?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=jeu-de-societe-pili-pili-via-595eur-sur-la-carte-3491308",
           "price": "5,95€",
           "discount": 50,
@@ -99,14 +99,14 @@
           "score": 12
         },
         {
-          "title": "359° - Lego playstation 72306 (via 40€ en bon d’achat)",
-          "link": "https://www.dealabs.com/bons-plans/lego-playstation-72306-via-40-euros-en-bon-dachat-3491280?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lego-playstation-72306-via-40-euros-en-bon-dachat-3491280",
-          "price": "89,99€",
+          "title": "102° - Pack Console Nintendo Switch + Mario kart 8 Deluxe - Velizy (92)",
+          "link": "https://www.dealabs.com/bons-plans/switch1-mario-kart-3491275?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=switch1-mario-kart-3491275",
+          "price": "199,99€",
           "discount": null,
-          "merchant": "Carrefour",
+          "merchant": "Auchan",
           "source": "Dealabs",
-          "published": "2026-12-22T12:36:27+00:00",
-          "score": 12
+          "published": "2026-12-22T16:26:32+00:00",
+          "score": 11
         }
       ]
     },
@@ -136,6 +136,16 @@
           "score": 13
         },
         {
+          "title": "PC Portable 14\" ASUS Vivobook S14 S5408QAB-TM415W WUXGA",
+          "link": "https://www.dealabs.com/bons-plans/asus-vivobook-s14-s5408qab-tm415w-14-wuxga-3491434?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=asus-vivobook-s14-s5408qab-tm415w-14-wuxga-3491434",
+          "price": "399€",
+          "discount": 43,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-22T15:49:24+00:00",
+          "score": 12
+        },
+        {
           "title": "Souris Gaming sans Fil ASUS ROG Harp Ace Aim Lab Edition - 36000 DPI, 5 Boutons, Noir",
           "link": "https://www.dealabs.com/bons-plans/asus-rog-harp-ace-aim-lab-edition-souris-gaming-sans-fil-36000-dpi-5-boutons-noir-3491417?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=asus-rog-harp-ace-aim-lab-edition-souris-gaming-sans-fil-36000-dpi-5-boutons-noir-3491417",
           "price": "72,99€",
@@ -144,16 +154,6 @@
           "source": "Dealabs",
           "published": "2026-12-22T15:21:21+00:00",
           "score": 11
-        },
-        {
-          "title": "Écran PC 32\" MSI MPG 321URXW - QD-OLED, 4k, 240hz",
-          "link": "https://www.dealabs.com/bons-plans/ecran-pc-32-msi-mpg-321urxw-qd-oled-4k-240hz-3491391?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=ecran-pc-32-msi-mpg-321urxw-qd-oled-4k-240hz-3491391",
-          "price": "699€",
-          "discount": null,
-          "merchant": "JoyBuy",
-          "source": "Dealabs",
-          "published": "2026-12-22T14:26:05+00:00",
-          "score": 9
         }
       ]
     },
@@ -183,6 +183,16 @@
           "score": 14
         },
         {
+          "title": "Manette AceGamer pour Nintendo Switch 2 (Vendeur tiers)",
+          "link": "https://www.dealabs.com/bons-plans/acegamer-manette-pour-switch2-3491452?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=acegamer-manette-pour-switch2-3491452",
+          "price": "19,99€",
+          "discount": null,
+          "merchant": "Amazon",
+          "source": "Dealabs",
+          "published": "2026-12-22T16:14:24+00:00",
+          "score": 13
+        },
+        {
           "title": "Nintendo Console Switch 2 - Batterie Remplaçable (Via Coupon)",
           "link": "https://www.dealabs.com/bons-plans/nintendo-console-switch-2-batterie-remplacable-par-lutilisateur-via-coupon-3491347?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=nintendo-console-switch-2-batterie-remplacable-par-lutilisateur-via-coupon-3491347",
           "price": "409,99€",
@@ -191,16 +201,6 @@
           "source": "Dealabs",
           "published": "2026-12-22T13:18:14+00:00",
           "score": 13
-        },
-        {
-          "title": "Selections de 14 jeux Lego en promotion sur Xbox One / Series X-S (Dématérialisé) - Ex. La Grande Aventure Lego 2 (Dématérialisée)",
-          "link": "https://www.dealabs.com/bons-plans/selections-de-14-jeux-lego-en-promotion-sur-xbox-one-series-x-s-dematerialise-ex-la-grande-aventure-lego-2-3491420?utm_source=rss&utm_medium=rss&utm_campaign=group-jeux-video&utm_content=selections-de-14-jeux-lego-en-promotion-sur-xbox-one-series-x-s-dematerialise-ex-la-grande-aventure-lego-2-3491420",
-          "price": "5,99€",
-          "discount": null,
-          "merchant": "Xbox Store",
-          "source": "Dealabs",
-          "published": "2026-12-22T15:22:00+00:00",
-          "score": 11
         }
       ]
     },
