@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T22:33:58+00:00",
+  "updated_at": "2026-12-22T23:29:24+00:00",
   "external": [
     {
-      "title": "154° - CyberArena ►derzeit \"noch\" Kostenlos | Roguelike | Demnächst kostenpflichtig ab dem 29.12 | 89% Positive Rezensionen | Steam",
+      "title": "269° - CyberArena ►derzeit \"noch\" Kostenlos | Roguelike | Demnächst kostenpflichtig ab dem 29.12 | 89% Positive Rezensionen | Steam",
       "link": "https://www.mydealz.de/deals/cyberarena-derzeit-noch-kostenlos-roguelike-demnachst-kostenpflichtig-ab-dem-2912-89-positive-rezensionen-steam-2900386?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=cyberarena-derzeit-noch-kostenlos-roguelike-demnachst-kostenpflichtig-ab-dem-2912-89-positive-rezensionen-steam-2900386",
       "price": null,
       "discount": 89,
@@ -22,14 +22,24 @@
       "score": 13
     },
     {
-      "title": "385° - Elden Ring Shadow of the Erdtree Edition PS5 PlayStation 5 bei Amazon Prime – DLC, Complete Edition, Konsolenspiel, Gaming Black Friday",
-      "link": "https://www.mydealz.de/deals/elden-ring-shadows-of-the-erdtree-edition-playstation-5-amazon-prime-2883165?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=elden-ring-shadows-of-the-erdtree-edition-playstation-5-amazon-prime-2883165",
-      "price": "49,99€",
-      "discount": null,
-      "merchant": "Amazon",
+      "title": "110° - 50% auf Travel-eSIM bei Airalo",
+      "link": "https://www.mydealz.de/gutscheine/50-auf-travel-esim-bei-airalo-2900371?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=50-auf-travel-esim-bei-airalo-2900371",
+      "price": "14,50€",
+      "discount": 50,
+      "merchant": "Airalo",
       "source": "mydealz",
-      "published": "2026-12-22T21:22:37+00:00",
-      "score": 13
+      "published": "2026-12-22T22:56:47+00:00",
+      "score": 12
+    },
+    {
+      "title": "106° - [IKEA] Ausverkauf mit bis zu 50 % Rabatt – z. B. SANDMOTT Kissen 1,99 , SNÖSISKA ab 0,69 €, FAMMARP Sofa ab 649 € - Abholpreis",
+      "link": "https://www.mydealz.de/deals/ikea-ausverkauf-mit-bis-zu-50-rabatt-z-b-sandmott-kissen-199-snosiska-ab-069-eur-fammarp-sofa-ab-649-eur-2900064?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ikea-ausverkauf-mit-bis-zu-50-rabatt-z-b-sandmott-kissen-199-snosiska-ab-069-eur-fammarp-sofa-ab-649-eur-2900064",
+      "price": "1,99€",
+      "discount": 50,
+      "merchant": "IKEA",
+      "source": "mydealz",
+      "published": "2026-12-22T22:54:47+00:00",
+      "score": 12
     },
     {
       "title": "Razer BlackShark V3 Pro - Casq...luetooth - FPS - PC/Mac | Noir - down 14.53% (34,00€) to 199,99€ from 233,99€",
@@ -50,16 +60,6 @@
       "source": "camelcamelcamel",
       "published": "2026-12-22T16:44:07+00:00",
       "score": 12
-    },
-    {
-      "title": "DEWALT Set de burins SDS-Plus avec coffret, DT60330 - down 60.82% (15,52€) to 10,00€ from 25,52€",
-      "link": "https://fr.camelcamelcamel.com/product/B00MPKIVFE",
-      "price": "15,52€",
-      "discount": 82,
-      "merchant": null,
-      "source": "camelcamelcamel",
-      "published": "2026-12-22T14:51:20+00:00",
-      "score": 12
     }
   ],
   "categories": [
@@ -69,7 +69,17 @@
       "emoji": "🔥",
       "deals": [
         {
-          "title": "140° - Écran PC 24\" Gigabyte G24F2 - FHD IPS (1920 x 1080), 165 Hz (OC 180 Hz), 1 ms, 95 % DCI-P3, FreeSync Premium",
+          "title": "126° - PC - AMD Ryzen 7 5800X, 32Go Ram, 1To SSD, RX 9060 XT, Windows 11 Home",
+          "link": "https://www.dealabs.com/bons-plans/pc-gamer-amd-ryzen-7-5800x-32gb-ram-1tb-ssd-rx-9060-xt-windows-11-home-3491467?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=pc-gamer-amd-ryzen-7-5800x-32gb-ram-1tb-ssd-rx-9060-xt-windows-11-home-3491467",
+          "price": "1 381,04€",
+          "discount": null,
+          "merchant": "PcComponentes",
+          "source": "Dealabs",
+          "published": "2026-12-22T22:47:33+00:00",
+          "score": 15
+        },
+        {
+          "title": "149° - Écran PC 24\" Gigabyte G24F2 - FHD IPS (1920 x 1080), 165 Hz (OC 180 Hz), 1 ms, 95 % DCI-P3, FreeSync Premium",
           "link": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-24-gigabyte-g24f2-fhd-ips-1920-x-1080-165-hz-oc-180-hz-1-ms-95-dci-p3-freesync-premium-3490459?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ecran-pc-gaming-24-gigabyte-g24f2-fhd-ips-1920-x-1080-165-hz-oc-180-hz-1-ms-95-dci-p3-freesync-premium-3490459",
           "price": "79,95€",
           "discount": 95,
@@ -79,7 +89,7 @@
           "score": 15
         },
         {
-          "title": "110° - TV 55\" Hisense 55E7S - QLED 4K, 139 cm",
+          "title": "121° - TV 55\" Hisense 55E7S - QLED 4K, 139 cm",
           "link": "https://www.dealabs.com/bons-plans/hisense-tv-qled-4k-55-139-cm-55e7s-3490787?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=hisense-tv-qled-4k-55-139-cm-55e7s-3490787",
           "price": "399,99€",
           "discount": 25,
@@ -89,24 +99,14 @@
           "score": 12
         },
         {
-          "title": "112° - EA Sports FC 27 sur Nintendo Switch 2 (Sélection de magasins)",
-          "link": "https://www.dealabs.com/bons-plans/ea-sports-fc-27-sur-nintendo-switch-2-selection-de-magasins-3490234?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ea-sports-fc-27-sur-nintendo-switch-2-selection-de-magasins-3490234",
-          "price": "31,70€",
-          "discount": null,
-          "merchant": "Auchan",
+          "title": "145° - [Membres Confo+] Set Vaisselle 8 Pièces Porcelaine Multicolore AL X Conforama",
+          "link": "https://www.dealabs.com/bons-plans/set-vaisselle-8-pieces-porcelaine-multicolore-al-x-conforama-50-avec-la-carte-confo-retrait-en-magasin-3491178?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=set-vaisselle-8-pieces-porcelaine-multicolore-al-x-conforama-50-avec-la-carte-confo-retrait-en-magasin-3491178",
+          "price": "12,49€",
+          "discount": 50,
+          "merchant": "Conforama",
           "source": "Dealabs",
-          "published": "2026-12-22T20:01:01+00:00",
-          "score": 11
-        },
-        {
-          "title": "173° - Ecran PC 27\" ASUS ROG XG27AQDMES-R - QHD, QD-OLED, 240 Hz, HDR 10, HDMI 2.1, DP 1.4",
-          "link": "https://www.dealabs.com/bons-plans/ecran-pc-asus-rog-xg27aqdmes-r-qhd-qd-oled-240-hz-hdr-10-hdmi-21-dp-14-3491287?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ecran-pc-asus-rog-xg27aqdmes-r-qhd-qd-oled-240-hz-hdr-10-hdmi-21-dp-14-3491287",
-          "price": "339,99€",
-          "discount": null,
-          "merchant": "Boulanger",
-          "source": "Dealabs",
-          "published": "2026-12-22T20:13:15+00:00",
-          "score": 9
+          "published": "2026-12-22T21:08:32+00:00",
+          "score": 12
         }
       ]
     },
@@ -126,16 +126,6 @@
           "score": 15
         },
         {
-          "title": "PC - AMD Ryzen 7 5800X, 32Go Ram, 1To SSD, RX 9060 XT, Windows 11 Home",
-          "link": "https://www.dealabs.com/bons-plans/pc-gamer-amd-ryzen-7-5800x-32gb-ram-1tb-ssd-rx-9060-xt-windows-11-home-3491467?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=pc-gamer-amd-ryzen-7-5800x-32gb-ram-1tb-ssd-rx-9060-xt-windows-11-home-3491467",
-          "price": "1 381,04€",
-          "discount": null,
-          "merchant": "PcComponentes",
-          "source": "Dealabs",
-          "published": "2026-12-22T16:44:59+00:00",
-          "score": 15
-        },
-        {
           "title": "Lot de 4 Piles rechargeables GP AA - 2500 mAh",
           "link": "https://www.dealabs.com/bons-plans/piles-rechargeables-gp-aa-4-pieces-2500-mah-3491544?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=piles-rechargeables-gp-aa-4-pieces-2500-mah-3491544",
           "price": "3,99€",
@@ -146,14 +136,24 @@
           "score": 12
         },
         {
-          "title": "PC Portable 14\" ASUS Vivobook S14 S5408QAB-TM415W WUXGA",
-          "link": "https://www.dealabs.com/bons-plans/asus-vivobook-s14-s5408qab-tm415w-14-wuxga-3491434?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=asus-vivobook-s14-s5408qab-tm415w-14-wuxga-3491434",
-          "price": "399€",
-          "discount": 43,
+          "title": "TV 55\" Philips OLED 55OLED801 - 4K UltraHD, 120Hz, Smart TV, Titan OS, HDR10+, Dolby Atmos",
+          "link": "https://www.dealabs.com/bons-plans/tv-philips-oled-55oled801-55-4k-ultrahd-120hz-smart-tv-titan-os-hdr10-dolby-atmos-3491583?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=tv-philips-oled-55oled801-55-4k-ultrahd-120hz-smart-tv-titan-os-hdr10-dolby-atmos-3491583",
+          "price": "899€",
+          "discount": null,
+          "merchant": "PcComponentes",
+          "source": "Dealabs",
+          "published": "2026-12-22T20:33:59+00:00",
+          "score": 11
+        },
+        {
+          "title": "TV 75\" TCL 75C9K - QD-Mini LED, 4K, avec Google TV",
+          "link": "https://www.dealabs.com/bons-plans/tcl-75c9k-tv-qd-mini-led-4k-75-pouces-avec-google-tv-3491546?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=tcl-75c9k-tv-qd-mini-led-4k-75-pouces-avec-google-tv-3491546",
+          "price": "1 399,99€",
+          "discount": null,
           "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-12-22T15:49:24+00:00",
-          "score": 12
+          "published": "2026-12-22T19:11:25+00:00",
+          "score": 10
         }
       ]
     },
@@ -240,14 +240,14 @@
           "score": 12
         },
         {
-          "title": "[Membres Confo+] Set Vaisselle 8 Pièces Porcelaine Multicolore AL X Conforama",
-          "link": "https://www.dealabs.com/bons-plans/set-vaisselle-8-pieces-porcelaine-multicolore-al-x-conforama-50-avec-la-carte-confo-retrait-en-magasin-3491178?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=set-vaisselle-8-pieces-porcelaine-multicolore-al-x-conforama-50-avec-la-carte-confo-retrait-en-magasin-3491178",
-          "price": "12,49€",
-          "discount": 50,
-          "merchant": "Conforama",
+          "title": "Pommeau de Douche Economie Deau Grifema - Douchette avec 5 Modes, Douchette Douche, Salle de Bain, Universelle, Interface 1, 2",
+          "link": "https://www.dealabs.com/bons-plans/grifema-pommeau-de-douche-economie-deau-douchette-avec-5-modes-douchette-douche-salle-de-bain-universelle-interface-12-3491593?utm_source=rss&utm_medium=rss&utm_campaign=group-maison-habitat&utm_content=grifema-pommeau-de-douche-economie-deau-douchette-avec-5-modes-douchette-douche-salle-de-bain-universelle-interface-12-3491593",
+          "price": "5,69€",
+          "discount": 30,
+          "merchant": "Amazon",
           "source": "Dealabs",
-          "published": "2026-12-22T09:51:26+00:00",
-          "score": 12
+          "published": "2026-12-22T20:50:25+00:00",
+          "score": 8
         }
       ]
     }
